@@ -20,14 +20,9 @@ bytelb.net
 xuyecan1919.tech
 
 # --- link-crawl:toshiba.com.cn 2026-11-19 ---
-global.toshiba
-toshiba.com
-bmmetrix.com
 
 # --- link-crawl:tourismchina.org 2026-11-19 ---
 wixstatic.com
-parastorage.com
-tourismchina-ca.com
 
 # --- link-crawl:toutiao.com 2026-11-19 ---
 byted-static.com
@@ -38,156 +33,84 @@ byted-static.com
 awswaf.com
 
 # --- link-crawl:trade.1234567.com.cn 2026-11-19 ---
-geotrust.com
 
 # --- link-crawl:truliva.com.cn 2026-11-19 ---
 
 # --- link-crawl:tsingtao.com 2026-11-19 ---
 
 # --- link-crawl:tsite.jp 2026-11-19 ---
-vpoint.co.jp
-ccclp.co.jp
-cccbiz.jp
 adobedtm.com
-onelink.me
 
 # --- link-crawl:ttv.com.tw 2026-11-19 ---
-goldenhorse.org.tw
-ttvc.com.tw
-bootstrapcdn.com
-googlesyndication.com
-touchttv.com
-youtube-nocookie.com
-ttvshop.com
 
 # --- link-crawl:tungwah.org.hk 2026-11-19 ---
-google.com.hk
-gmpg.org
 
 # --- link-crawl:tv.surgerycast.com 2026-11-19 ---
 wanwang.xin
 
 # --- link-crawl:tvb.com 2026-11-19 ---
-tvbeventpower.com.hk
-doubleclick.net
-mytvsuper.com
-tvbanywhere.com
 neigbuy.com
-onesignal.com
 facebook.net
 
 # --- link-crawl:tvbs.com.tw 2026-11-19 ---
-trendyfood.com.tw
-tvbs.to
-vive.com
 
 # --- link-crawl:tving.com 2026-11-19 ---
-appsflyer.com
 daumcdn.net
 
 # --- link-crawl:twnic.tw 2026-11-19 ---
-gstatic.com
-x.com
 
 # --- link-crawl:u8.cn 2026-11-19 ---
-afternic.com
-dynadot.com
-sedo.com
 
 # --- link-crawl:ucloud.cn 2026-11-19 ---
 udelivrs.com
-jquery.com
 
 # --- link-crawl:udn.com 2026-11-19 ---
-linkingbooks.com.tw
-visionproject.org.tw
-google-analytics.com
-scorecardresearch.com
 line-scdn.net
-udnfunlife.com
-worldjournal.com
-cens.com
-unitas.me
-udndata.com
-bit.ly
-threads.net
-uniicreative.com
 
 # --- link-crawl:ufood.com.hk 2026-11-19 ---
-ulifestyle.com.hk
-ulapp.hk
-ugo-hk.com
 
 # --- link-crawl:uibe.edu.cn 2026-11-19 ---
 
 # --- link-crawl:uliscom.gitcafe.com 2026-11-19 ---
 
 # --- link-crawl:ulsan.go.kr 2026-11-19 ---
-me.go.kr
-enable-javascript.com
-moaform.com
 
 # --- link-crawl:um.edu.mo 2026-11-19 ---
-fontawesome.com
 
 # --- link-crawl:umeng.com 2026-11-19 ---
-alibabagroup.com
 
 # --- link-crawl:uowchk.edu.hk 2026-11-19 ---
-terminalfour.net
-direc.to
-uow.edu.au
-uowcollege.edu.au
-uowglobalenterprises.com.au
-jsdelivr.net
 
 # --- link-crawl:upyun.com 2026-11-19 ---
-github.com
 
 # --- link-crawl:ura.gov.sg 2026-11-19 ---
-wogaa.sg
 
 # --- link-crawl:ushi.cn 2026-11-19 ---
-emeritus.org
-hubspot.com
 hsforms.net
 
 # --- link-crawl:usj.edu.mo 2026-11-19 ---
-usj.mo
-mailchimp.com
-uniaissist.com
-flickr.com
 
 # --- link-crawl:ustc.edu.cn 2026-11-19 ---
 
 # --- link-crawl:utour.com 2026-11-19 ---
 
 # --- link-crawl:uwants.com 2026-11-19 ---
-n2.hk
 uidapi.com
-anymind360.com
-adsrvr.org
-yahoo.com
-youtu.be
 
 # --- link-crawl:uxin.com 2026-11-19 ---
 
 # --- link-crawl:venetianmacao.com 2026-11-19 ---
-wistia.com
 
 # --- link-crawl:vgtime.com 2026-11-19 ---
 
 # --- link-crawl:vip.com 2026-11-19 ---
 
 # --- link-crawl:vip.yingjiesheng.com 2026-11-19 ---
-51yes.com
 
 # --- link-crawl:visitbeijing.com.cn 2026-11-19 ---
 visitbeijing.or.kr
-chncpa.org
 
 # --- link-crawl:visitsingapore.com 2026-11-19 ---
-onetrust.com
 dcube.cloud
 brightcove.net
 
@@ -202,7 +125,6 @@ gcloudcache.com
 bytednsdoc.com
 
 # --- link-crawl:wadiz.kr 2026-11-19 ---
-wadiz.io
 
 # --- link-crawl:wallstreetcn.com 2026-11-19 ---
 wscn.net
@@ -210,25 +132,14 @@ wscn.net
 # --- link-crawl:wanfangdata.com.cn 2026-11-19 ---
 
 # --- link-crawl:wanghuaxiangsu.com 2026-11-19 ---
-rhspz.com
-hshdluqiao.com
-moqiangwang.com
-hsrongheng.com
-hqbpfh.com
 lanbaozhenkong.com
-jmjx0534.com
-aphulan888.com
-zjgebin.com
-hszitong.com
 hengshuitaotong.com
 
 # --- link-crawl:waterclean.cn 2026-11-19 ---
 
 # --- link-crawl:wbpic.ws.netease.com 2026-11-19 ---
-kada.com
 
 # --- link-crawl:weathernews.jp 2026-11-19 ---
-weathernews.com
 
 # --- link-crawl:wegame.com.cn 2026-11-19 ---
 
@@ -243,10 +154,8 @@ hc-cdn.com
 
 # --- link-crawl:west.cn 2026-11-19 ---
 vhostgo.com
-internic.net
 
 # --- link-crawl:westlakeomics.com 2026-11-19 ---
-nature.com
 
 # --- link-crawl:wey.com.cn 2026-11-19 ---
 
@@ -255,96 +164,46 @@ nature.com
 # --- link-crawl:whu.edu.cn 2026-11-19 ---
 
 # --- link-crawl:wk-tech.com.cn 2026-11-19 ---
-wk-tech.com
 
 # --- link-crawl:wk.yingjiesheng.com 2026-11-19 ---
-bootcdn.net
 
 # --- link-crawl:wooribank.com 2026-11-19 ---
-wfri.re.kr
-howsmyssl.com
 
 # --- link-crawl:wps.cn 2026-11-19 ---
 
 # --- link-crawl:wssc.org.cn 2026-11-19 ---
-cn-yaas.net
-wssa.net
-iwss.info
-weedscience.org
-cambridge.org
-wiley.com
 
 # --- link-crawl:wuba.com 2026-11-19 ---
 
 # --- link-crawl:www.aaic.com.cn 2026-11-19 ---
 
 # --- link-crawl:www.antumai.com 2026-11-19 ---
-xtaicopper.com
 hlcarbon.com
-china-youbeng.com
-chinayuxiang.com
-chinayuxiang.net
-ntazyz.com
-cabony.com
-jlhyth.com
-hckbb.com
-ntzhjxkj.com
 
 # --- link-crawl:www.boser.cn 2026-11-19 ---
 
 # --- link-crawl:www.bydauto.com.cn 2026-11-19 ---
-consentmanager.net
-mkms.io
 
 # --- link-crawl:www.cffex.com.cn 2026-11-19 ---
 
 # --- link-crawl:www.china-hzz.com 2026-11-19 ---
-shdy-cfc.com
-xdygroup.net
-xdygroup.cc
-jxshoes.com
-hm-dn.com
-xinshengtools.com
 hmsbty.com
-hmgecx.com
-zixianglong.com
-zcqw.com
-hmhcjb.com
-jsfeili.com
-haoyu-cn.com
-sucainiu.com
 
 # --- link-crawl:www.chsi.cn 2026-11-19 ---
 
 # --- link-crawl:www.cnyuxiang.cn 2026-11-19 ---
 hmsed.com
-nthddt.com
-ntruntai.com
-ntjjb.com
-hldtools.com
-cn-shengyineedles.com
-nt-rz.com
-lyzkby.com
-fuliduo.com
-jshmhz.com
-china-qdzy.com
 
 # --- link-crawl:www.coooto.cn 2026-11-19 ---
 
 # --- link-crawl:www.cxtxl.com 2026-11-19 ---
-jyzjbg.com
 
 # --- link-crawl:www.dintek.com.cn 2026-11-19 ---
-dintek.com.tw
 
 # --- link-crawl:www.el-range.com 2026-11-19 ---
-template-help.com
 
 # --- link-crawl:www.forever21.cn 2026-11-19 ---
-forever21.com
 shopifycdn.com
-shop.app
-shopify.com
 
 # --- link-crawl:www.hengteli.com.cn 2026-11-19 ---
 
@@ -359,20 +218,12 @@ shopify.com
 # --- link-crawl:www.igeocn.com 2026-11-19 ---
 
 # --- link-crawl:www.jpfbj.cn 2026-11-19 ---
-jpf.go.jp
-minato-jf.jp
 
 # --- link-crawl:www.lueyang.gov.cn 2026-11-19 ---
 
 # --- ip-neighbor:111.13.149.108 2026-11-19 ---
-5016.cn
-epdg.com
-holiys.com
-huaweitest.cn
-up8.space
 
 # --- ip-neighbor:120.92.211.176 2026-11-19 ---
-mysmth.net
 
 # --- ip-neighbor:101.226.4.13 2026-11-19 ---
 qihoo.com

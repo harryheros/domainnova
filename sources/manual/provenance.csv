@@ -51,6 +51,7 @@ domain,origin,origin_detail,nominated
 39.net,manual,"first extended.txt, curated by hand",2026-03-27
 3dmgame.com,manual,added by hand,2026-04-10
 4399.com,manual,"first extended.txt, curated by hand",2026-03-27
+5016.cn,ip-neighbor,111.13.149.108,2026-11-19
 51.la,manual,added by hand,2026-03-28
 51credit.com,manual,"first extended.txt, curated by hand",2026-03-27
 51cto.com,manual,added by hand,2026-03-28
@@ -460,6 +461,7 @@ enlight.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 enn.cn,manual,"first extended.txt, curated by hand",2026-03-27
 enongxian.com,ip-neighbor,220.196.85.123,2026-03-28
 enorth.com.cn,manual,added by hand,2026-04-10
+epdg.com,ip-neighbor,111.13.149.108,2026-11-19
 epeople.go.kr,link-crawl,ulsan.go.kr,2026-11-19
 epf.com.cn,ct-logs,%.cn,2026-07-01
 epson.com.cn,ct-logs,%.cn,2026-07-01
@@ -590,6 +592,7 @@ hinews.cn,manual,added by hand,2026-04-10
 hitool.top,ip-neighbor,180.76.198.77,2026-10-28
 hjsilk.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 hkbchina.com,manual,"first extended.txt, curated by hand",2026-03-27
+holiys.com,ip-neighbor,111.13.149.108,2026-11-19
 homeinns.com,manual,"first extended.txt, curated by hand",2026-03-27
 homelink.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 honeywell.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
@@ -609,6 +612,7 @@ huajun.com,manual,added by hand,2026-04-10
 huanqiu.com,manual,added by hand,2026-04-10
 huaweicloud.com,ct-logs,Huawei,2026-03-28
 huaweimarine.com,ct-logs,Huawei,2026-03-28
+huaweitest.cn,ip-neighbor,111.13.149.108,2026-11-19
 huiyuan.com,manual,"first extended.txt, curated by hand",2026-03-27
 huoche.net,manual,added by hand,2026-04-10
 hupu.com,manual,added by hand,2026-03-28
@@ -866,6 +870,7 @@ myhard.com,ip-neighbor,120.48.6.179,2026-10-01
 myhostadmin.net,link-crawl,west.cn,2026-11-19
 myhsw.cn,link-crawl,www.hsw.cn,2026-11-19
 myqcloud.com,manual,added by hand,2026-03-28
+mysmth.net,ip-neighbor,120.92.211.176,2026-11-19
 mysolostar.com.cn,ct-logs,%.cn,2026-07-01
 myvisionlink.cn,ct-logs,%.cn,2026-07-01
 nameschina.com,link-crawl,wey.com.cn,2026-11-19
@@ -1226,6 +1231,7 @@ uni-power.com.cn,ct-logs,%.cn,2026-07-01
 uni-president.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 unipec.com.cn,ct-logs,%.cn,2026-07-01
 uniqlo.com.tw,manual,added by hand,2026-04-21
+up8.space,ip-neighbor,111.13.149.108,2026-11-19
 upa.or.kr,link-crawl,ulsan.go.kr,2026-11-19
 uri.re.kr,link-crawl,ulsan.go.kr,2026-11-19
 usamedicine.com.cn,ct-logs,%.cn,2026-07-01

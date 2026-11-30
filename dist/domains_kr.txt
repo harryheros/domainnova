@@ -1,6 +1,6 @@
 # DomainNova - KR domains
-# Generated: 2026-11-23T22:11:33Z
-# Count: 832
+# Generated: 2026-11-30T01:58:48Z
+# Count: 831
 110.go.kr
 11st.co.kr
 120dasan.or.kr
@@ -832,4 +832,3 @@ yonsei.ac.kr
 youthculturepass.or.kr
 yp21.go.kr
 zeus.go.kr
-zinemoa.co.kr

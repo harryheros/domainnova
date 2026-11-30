@@ -1486,3 +1486,11 @@ zhugeio.com
 zol-img.com.cn
 zxsun.cn
 zzzcms.com
+
+# ===== Auto-promoted 2026-11-30 =====
+5016.cn
+epdg.com
+holiys.com
+huaweitest.cn
+mysmth.net
+up8.space

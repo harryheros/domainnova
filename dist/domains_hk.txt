@@ -1,6 +1,6 @@
 # DomainNova - HK domains
-# Generated: 2026-11-23T22:11:33Z
-# Count: 209
+# Generated: 2026-11-30T01:58:48Z
+# Count: 210
 163.net
 163vip.com
 313.com
@@ -121,6 +121,7 @@ isd.gov.hk
 jardines.com
 jd.hk
 jdonline.com.hk
+jiankang.com
 jiazhao.com
 job853.com
 jobsdb.com

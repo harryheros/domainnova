@@ -1,14 +1,14 @@
 {
-  "total_domains": 6747,
-  "dist_domains": 5056,
+  "total_domains": 6731,
+  "dist_domains": 5059,
   "seed_domains": 1309,
   "extended_domains": 1434,
-  "discovery_domains": 4004,
+  "discovery_domains": 3988,
   "score_bands": {
-    "cn_dns": 2911,
-    "cn_tld": 298,
+    "cn_dns": 2916,
+    "cn_tld": 296,
     "seed_forced": 1847,
-    "non_cn": 1691
+    "non_cn": 1672
   },
   "source_counts": {
     "seed_cn": 578,
@@ -19,20 +19,20 @@
     "seed_kr": 162,
     "seed_sg": 73,
     "extended": 1434,
-    "discovery": 4004
+    "discovery": 3988
   },
   "buckets": {
     "cn": {
       "included": 3274,
       "gray": 0,
-      "no_signal": 7,
-      "total": 3281
+      "no_signal": 6,
+      "total": 3280
     },
     "hk": {
-      "included": 209,
+      "included": 210,
       "gray": 0,
       "no_signal": 44,
-      "total": 253
+      "total": 254
     },
     "mo": {
       "included": 82,
@@ -43,43 +43,43 @@
     "tw": {
       "included": 263,
       "gray": 0,
-      "no_signal": 170,
-      "total": 433
+      "no_signal": 169,
+      "total": 432
     },
     "jp": {
-      "included": 280,
+      "included": 279,
       "gray": 0,
-      "no_signal": 132,
+      "no_signal": 133,
       "total": 412
     },
     "kr": {
-      "included": 832,
+      "included": 831,
       "gray": 0,
-      "no_signal": 67,
-      "total": 899
+      "no_signal": 63,
+      "total": 894
     },
     "sg": {
-      "included": 116,
+      "included": 120,
       "gray": 0,
-      "no_signal": 92,
-      "total": 208
+      "no_signal": 90,
+      "total": 210
     },
-    "unclassified": 1176
+    "unclassified": 1164
   },
   "resolver": {
-    "own": 6321,
-    "public": 16,
-    "fallback": 3,
-    "unresolved": 407
+    "own": 6328,
+    "public": 14,
+    "fallback": 4,
+    "unresolved": 385
   },
-  "generated_at": "2026-11-23T22:11:33Z",
-  "auto_purged": 0,
-  "auto_promoted": 0,
-  "auto_dead_removed": 16,
+  "generated_at": "2026-11-30T01:58:48Z",
+  "auto_purged": 143,
+  "auto_promoted": 6,
+  "auto_dead_removed": 0,
   "processing_errors": 0,
-  "sticky_retained": 173,
+  "sticky_retained": 88,
   "workers": 20,
-  "discovery_checked": 4004,
+  "discovery_checked": 3988,
   "seeds_needing_review": 1,
   "state_restored": {
     "domains_csv": true,
@@ -92,8 +92,7 @@
       "180.163.151.0/24",
       "202.101.48.0/24",
       "220.181.174.0/24",
-      "52.131.37.0/24",
-      "58.63.233.0/24"
+      "52.131.37.0/24"
     ],
     "demoted": [
       "265.com"
@@ -125,11 +124,11 @@
       "KR": 0,
       "SG": 0
     },
-    "checked": 1238,
+    "checked": 1233,
     "seeds": {
       "HK": {
         "checked": 126,
-        "local": 59
+        "local": 58
       },
       "MO": {
         "checked": 76,
@@ -141,7 +140,7 @@
       },
       "JP": {
         "checked": 155,
-        "local": 40
+        "local": 39
       },
       "KR": {
         "checked": 162,
@@ -154,7 +153,8 @@
     },
     "seed_verdicts": {
       "HK": {
-        "not-local": 67
+        "not-local": 67,
+        "unresolved": 1
       },
       "MO": {
         "not-local": 33,
@@ -165,7 +165,7 @@
         "unresolved": 1
       },
       "JP": {
-        "not-local": 115
+        "not-local": 116
       },
       "KR": {
         "not-local": 52
@@ -182,6 +182,9 @@
           "aswatson.com",
           "baby-kingdom.com",
           "bastillepost.com"
+        ],
+        "unresolved": [
+          "ctfe.com"
         ]
       },
       "MO": {
@@ -240,8 +243,8 @@
       }
     },
     "verdicts": {
-      "not-local": 452,
-      "unresolved": 43,
+      "not-local": 457,
+      "unresolved": 33,
       "cn-view-elsewhere": 12
     },
     "controls": {

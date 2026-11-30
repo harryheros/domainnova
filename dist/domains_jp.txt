@@ -1,6 +1,6 @@
 # DomainNova - JP domains
-# Generated: 2026-11-23T22:11:33Z
-# Count: 280
+# Generated: 2026-11-30T01:58:48Z
+# Count: 279
 2023rokpisummit.kr
 2026wbc.jp
 4gamer.net
@@ -169,7 +169,6 @@ oricon.co.jp
 osaka-u.ac.jp
 otsukastone.co.jp
 panasonic.jp
-park24.co.jp
 pasoken.or.jp
 placehold.jp
 pmda.go.jp
