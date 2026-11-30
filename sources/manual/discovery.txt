@@ -5194,3 +5194,269 @@ qhupdate.com
 
 # --- link-crawl:technews.tw 2026-11-23 ---
 oup.com
+
+# --- link-crawl:stheadline.com 2026-11-30 ---
+bit.ly
+
+# --- link-crawl:streetdirectory.com 2026-11-30 ---
+streetdirectory.com.my
+
+# --- link-crawl:sutd.edu.sg 2026-11-30 ---
+onesignal.com
+
+# --- link-crawl:tech.gov.sg 2026-11-30 ---
+wogaa.sg
+
+# --- link-crawl:todayonline.com 2026-11-30 ---
+threads.net
+
+# --- link-crawl:tvb.com 2026-11-30 ---
+tvbeventpower.com.hk
+mytvsuper.com
+tvbanywhere.com
+
+# --- link-crawl:tvbs.com.tw 2026-11-30 ---
+trendyfood.com.tw
+tvbs.to
+vive.com
+
+# --- link-crawl:udn.com 2026-11-30 ---
+linkingbooks.com.tw
+visionproject.org.tw
+scorecardresearch.com
+worldjournal.com
+cens.com
+unitas.me
+udnfunlife.com
+udndata.com
+uniicreative.com
+
+# --- link-crawl:uowchk.edu.hk 2026-11-30 ---
+terminalfour.net
+direc.to
+uow.edu.au
+uowcollege.edu.au
+uowdubai.ac.ae
+uowglobalenterprises.com.au
+uow.edu.my
+
+# --- link-crawl:usj.edu.mo 2026-11-30 ---
+usj.mo
+mailchimp.com
+uniaissist.com
+flickr.com
+
+# --- link-crawl:uwants.com 2026-11-30 ---
+n2.hk
+anymind360.com
+adsrvr.org
+yahoo.com
+youtu.be
+
+# --- link-crawl:venetianmacao.com 2026-11-30 ---
+wistia.com
+
+# --- link-crawl:visitsingapore.com 2026-11-30 ---
+onetrust.com
+
+# --- link-crawl:yahoo.com.hk 2026-11-30 ---
+yimg.com
+taboola.com
+oath.com
+betterme-magazine.com
+olo-magazine.com
+yahooinc.com
+
+# --- link-crawl:yahoo.com.tw 2026-11-30 ---
+wakool.net
+
+# --- link-crawl:yata.hk 2026-11-30 ---
+americanexpress.com
+aspnetcdn.com
+
+# --- link-crawl:yesstyle.com 2026-11-30 ---
+trackjs.com
+debugbear.com
+moengage.com
+yesasiaholdings.com
+asianbeautywholesale.com
+
+# --- link-crawl:za.group 2026-11-30 ---
+zaticdn.com
+zatech.com
+
+# --- link-crawl:zaobao.com.sg 2026-11-30 ---
+crwdcntrl.net
+zbstatic5.com
+
+# --- link-crawl:bnext.com.tw 2026-11-30 ---
+bnex.tw
+
+# --- link-crawl:china-hxwj.com 2026-11-30 ---
+rszdh.cn
+nthddt.com
+hmtpty.com
+real-visa.com
+dhcarbon.com
+qichecarbon.com
+dianjicarbon.com
+ntruntai.com
+ntjjb.com
+cabony.com
+hldtools.com
+china-hzz.com
+hm-chitiao.com
+antumai.com
+hckbb.com
+cnhcty.com
+hmhcjb.com
+nthttx.com
+hmhnjx.com
+nttfty.com
+tongyongcarbon.com
+szzkb.com
+jshmhz.com
+haoyu-cn.com
+shdy-cfc.com
+
+# --- link-crawl:chinadaily.com.cn 2026-11-30 ---
+gozhangye.com.cn
+scia.com.cn
+bbnjxiamen.cn
+xiangxizhou.net.cn
+scoedu.cn
+chinaopticsvalley.com
+gowuxi.com
+ca-pgc.org
+
+# --- link-crawl:chinahr.com 2026-11-30 ---
+chinasme.cn
+58wos.com.cn
+
+# --- link-crawl:chiphell.com 2026-11-30 ---
+discuz.vip
+
+# --- link-crawl:chowtaifook.com 2026-11-30 ---
+ctfdam.com
+
+# --- link-crawl:cits.com.cn 2026-11-30 ---
+ourtour.com
+
+# --- link-crawl:city.yokohama.lg.jp 2026-11-30 ---
+kazenoheritage.jp
+suido-pro.kanagawa.jp
+
+# --- link-crawl:cn-huahai.com 2026-11-30 ---
+5moban.com
+ntazyz.com
+china-youbeng.com
+china-qdzy.com
+z11x.com
+z12x.com
+z13x.com
+z14x.com
+z16x.com
+sh-mengtian.com
+jlhyth.com
+ntzhjxkj.com
+syangtech.com
+hmhsjx.com
+china-hz.com
+hairuibo.com
+hmhjgl.com
+ybjxzz.com
+rxzksb.com
+js-bolt.com
+
+# --- link-crawl:compshare.cn 2026-11-30 ---
+oxwork.cn
+
+# --- link-crawl:costco.com.tw 2026-11-30 ---
+costco.com.mx
+costco.co.nz
+
+# --- link-crawl:cssn.cn 2026-11-30 ---
+csstoday.cn
+ncpssd.cn
+founderfx.cn
+hprc.org.cn
+theorychina.org.cn
+sklib.cn
+csstoday.net
+
+# --- link-crawl:csu.edu.cn 2026-11-30 ---
+sciencenet.cn
+
+# --- link-crawl:czbank.com 2026-11-30 ---
+jquery.com
+
+# --- link-crawl:daegu.go.kr 2026-11-30 ---
+jung.daegu.kr
+dong.daegu.kr
+dgs.go.kr
+nam.daegu.kr
+buk.daegu.kr
+suseong.kr
+dalseo.daegu.kr
+dalseong.daegu.kr
+eais.go.kr
+localdata.kr
+gis.go.kr
+dgfc.or.kr
+dgparking.or.kr
+dww.kr
+study.daegu.kr
+dge.go.kr
+daegucidcp.kr
+agromarket.kr
+sbiz.or.kr
+enviagro.go.kr
+floodmap.go.kr
+lh.or.kr
+ngii.go.kr
+gojobs.go.kr
+rims.go.kr
+surveys.kr
+counterscam112.go.kr
+dghealth.or.kr
+ev.or.kr
+dgwater.go.kr
+dpfc.or.kr
+dtro.or.kr
+dudc.or.kr
+dafco.or.kr
+exco.co.kr
+daegumc.co.kr
+ttg.co.kr
+dip.or.kr
+dgfca.or.kr
+dpi.re.kr
+gunwi.go.kr
+junggucouncil.daegu.kr
+donggucl.daegu.kr
+dgscouncil.go.kr
+bukgucouncil.daegu.kr
+dalseocouncil.daegu.kr
+dalseong.go.kr
+gwcouncil.kr
+purmee.kr
+plainkorean.kr
+investkorea.org
+modooground.com
+ttp.org
+beautyindaegu.com
+medicitydaegu.com
+daegucitytour.com
+
+# --- link-crawl:daohang.com 2026-11-30 ---
+internic.net
+
+# --- link-crawl:daum.net 2026-11-30 ---
+enable-javascript.com
+
+# --- link-crawl:debc.or.kr 2026-11-30 ---
+youtube-nocookie.com
+
+# --- link-crawl:define.com.cn 2026-11-30 ---
+sedo.com
+afternic.com

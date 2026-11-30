@@ -1,5 +1,5 @@
 # DomainNova - HK domains
-# Generated: 2026-11-30T01:58:48Z
+# Generated: 2026-11-30T10:59:50Z
 # Count: 210
 163.net
 163vip.com
@@ -181,7 +181,6 @@ theclub.com.hk
 three.com.hk
 tmall.hk
 tom.com
-tulaoshi.com
 tungwah.org.hk
 tvb.com
 twc.edu.hk
@@ -210,4 +209,5 @@ yata.hk
 yesstyle.com
 ys137.com
 za.group
+zatech.com
 zz123.com

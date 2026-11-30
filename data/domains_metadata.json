@@ -65878,5 +65878,1905 @@
     "category": "uncategorized",
     "origin": "link-crawl",
     "origin_detail": "technews.tw"
+  },
+  {
+    "domain": "bit.ly",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "stheadline.com"
+  },
+  {
+    "domain": "streetdirectory.com.my",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "streetdirectory.com"
+  },
+  {
+    "domain": "onesignal.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "sutd.edu.sg"
+  },
+  {
+    "domain": "wogaa.sg",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "tech.gov.sg"
+  },
+  {
+    "domain": "threads.net",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "todayonline.com"
+  },
+  {
+    "domain": "tvbeventpower.com.hk",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "tvb.com"
+  },
+  {
+    "domain": "mytvsuper.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "tvb.com"
+  },
+  {
+    "domain": "tvbanywhere.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "tvb.com"
+  },
+  {
+    "domain": "trendyfood.com.tw",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "tvbs.com.tw"
+  },
+  {
+    "domain": "tvbs.to",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "tvbs.com.tw"
+  },
+  {
+    "domain": "vive.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "tvbs.com.tw"
+  },
+  {
+    "domain": "linkingbooks.com.tw",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "visionproject.org.tw",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "scorecardresearch.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "worldjournal.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "cens.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "unitas.me",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "udnfunlife.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "udndata.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "uniicreative.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "udn.com"
+  },
+  {
+    "domain": "terminalfour.net",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uowchk.edu.hk"
+  },
+  {
+    "domain": "direc.to",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uowchk.edu.hk"
+  },
+  {
+    "domain": "uow.edu.au",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uowchk.edu.hk"
+  },
+  {
+    "domain": "uowcollege.edu.au",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uowchk.edu.hk"
+  },
+  {
+    "domain": "uowdubai.ac.ae",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uowchk.edu.hk"
+  },
+  {
+    "domain": "uowglobalenterprises.com.au",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uowchk.edu.hk"
+  },
+  {
+    "domain": "uow.edu.my",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uowchk.edu.hk"
+  },
+  {
+    "domain": "usj.mo",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "usj.edu.mo"
+  },
+  {
+    "domain": "mailchimp.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "usj.edu.mo"
+  },
+  {
+    "domain": "uniaissist.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "usj.edu.mo"
+  },
+  {
+    "domain": "flickr.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "usj.edu.mo"
+  },
+  {
+    "domain": "n2.hk",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uwants.com"
+  },
+  {
+    "domain": "anymind360.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uwants.com"
+  },
+  {
+    "domain": "adsrvr.org",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uwants.com"
+  },
+  {
+    "domain": "yahoo.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uwants.com"
+  },
+  {
+    "domain": "youtu.be",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "uwants.com"
+  },
+  {
+    "domain": "wistia.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "venetianmacao.com"
+  },
+  {
+    "domain": "onetrust.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "visitsingapore.com"
+  },
+  {
+    "domain": "yimg.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yahoo.com.hk"
+  },
+  {
+    "domain": "taboola.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yahoo.com.hk"
+  },
+  {
+    "domain": "oath.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yahoo.com.hk"
+  },
+  {
+    "domain": "betterme-magazine.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yahoo.com.hk"
+  },
+  {
+    "domain": "olo-magazine.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yahoo.com.hk"
+  },
+  {
+    "domain": "yahooinc.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yahoo.com.hk"
+  },
+  {
+    "domain": "wakool.net",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yahoo.com.tw"
+  },
+  {
+    "domain": "americanexpress.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yata.hk"
+  },
+  {
+    "domain": "aspnetcdn.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yata.hk"
+  },
+  {
+    "domain": "trackjs.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yesstyle.com"
+  },
+  {
+    "domain": "debugbear.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yesstyle.com"
+  },
+  {
+    "domain": "moengage.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yesstyle.com"
+  },
+  {
+    "domain": "yesasiaholdings.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yesstyle.com"
+  },
+  {
+    "domain": "asianbeautywholesale.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "yesstyle.com"
+  },
+  {
+    "domain": "zaticdn.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "za.group"
+  },
+  {
+    "domain": "zatech.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "za.group"
+  },
+  {
+    "domain": "crwdcntrl.net",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "zaobao.com.sg"
+  },
+  {
+    "domain": "zbstatic5.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "zaobao.com.sg"
+  },
+  {
+    "domain": "bnex.tw",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "bnext.com.tw"
+  },
+  {
+    "domain": "rszdh.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "nthddt.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "hmtpty.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "real-visa.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "dhcarbon.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "qichecarbon.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "dianjicarbon.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "ntruntai.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "ntjjb.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "cabony.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "hldtools.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "china-hzz.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "hm-chitiao.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "antumai.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "hckbb.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "cnhcty.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "hmhcjb.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "nthttx.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "hmhnjx.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "nttfty.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "tongyongcarbon.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "szzkb.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "jshmhz.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "haoyu-cn.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "shdy-cfc.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "china-hxwj.com"
+  },
+  {
+    "domain": "gozhangye.com.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinadaily.com.cn"
+  },
+  {
+    "domain": "scia.com.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinadaily.com.cn"
+  },
+  {
+    "domain": "bbnjxiamen.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinadaily.com.cn"
+  },
+  {
+    "domain": "xiangxizhou.net.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinadaily.com.cn"
+  },
+  {
+    "domain": "scoedu.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinadaily.com.cn"
+  },
+  {
+    "domain": "chinaopticsvalley.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinadaily.com.cn"
+  },
+  {
+    "domain": "gowuxi.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinadaily.com.cn"
+  },
+  {
+    "domain": "ca-pgc.org",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinadaily.com.cn"
+  },
+  {
+    "domain": "chinasme.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinahr.com"
+  },
+  {
+    "domain": "58wos.com.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chinahr.com"
+  },
+  {
+    "domain": "discuz.vip",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chiphell.com"
+  },
+  {
+    "domain": "ctfdam.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "chowtaifook.com"
+  },
+  {
+    "domain": "ourtour.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cits.com.cn"
+  },
+  {
+    "domain": "kazenoheritage.jp",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "city.yokohama.lg.jp"
+  },
+  {
+    "domain": "suido-pro.kanagawa.jp",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "city.yokohama.lg.jp"
+  },
+  {
+    "domain": "5moban.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "ntazyz.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "china-youbeng.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "china-qdzy.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "z11x.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "z12x.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "z13x.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "z14x.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "z16x.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "sh-mengtian.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "jlhyth.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "ntzhjxkj.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "syangtech.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "hmhsjx.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "china-hz.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "hairuibo.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "hmhjgl.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "ybjxzz.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "rxzksb.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "js-bolt.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cn-huahai.com"
+  },
+  {
+    "domain": "oxwork.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "compshare.cn"
+  },
+  {
+    "domain": "costco.com.mx",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "costco.com.tw"
+  },
+  {
+    "domain": "costco.co.nz",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "costco.com.tw"
+  },
+  {
+    "domain": "csstoday.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cssn.cn"
+  },
+  {
+    "domain": "ncpssd.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cssn.cn"
+  },
+  {
+    "domain": "founderfx.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cssn.cn"
+  },
+  {
+    "domain": "hprc.org.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cssn.cn"
+  },
+  {
+    "domain": "theorychina.org.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cssn.cn"
+  },
+  {
+    "domain": "sklib.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cssn.cn"
+  },
+  {
+    "domain": "csstoday.net",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "cssn.cn"
+  },
+  {
+    "domain": "sciencenet.cn",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "csu.edu.cn"
+  },
+  {
+    "domain": "jquery.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "czbank.com"
+  },
+  {
+    "domain": "jung.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dong.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dgs.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "nam.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "buk.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "suseong.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dalseo.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dalseong.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "eais.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "localdata.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "gis.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dgfc.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dgparking.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dww.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "study.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dge.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "daegucidcp.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "agromarket.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "sbiz.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "enviagro.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "floodmap.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "lh.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "ngii.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "gojobs.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "rims.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "surveys.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "counterscam112.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dghealth.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "ev.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dgwater.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dpfc.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dtro.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dudc.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dafco.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "exco.co.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "daegumc.co.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "ttg.co.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dip.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dgfca.or.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dpi.re.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "gunwi.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "junggucouncil.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "donggucl.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dgscouncil.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "bukgucouncil.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dalseocouncil.daegu.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "dalseong.go.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "gwcouncil.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "purmee.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "plainkorean.kr",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "investkorea.org",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "modooground.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "ttp.org",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "beautyindaegu.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "medicitydaegu.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "daegucitytour.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daegu.go.kr"
+  },
+  {
+    "domain": "internic.net",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daohang.com"
+  },
+  {
+    "domain": "enable-javascript.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "daum.net"
+  },
+  {
+    "domain": "youtube-nocookie.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "debc.or.kr"
+  },
+  {
+    "domain": "sedo.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "define.com.cn"
+  },
+  {
+    "domain": "afternic.com",
+    "source": "discovery",
+    "section": "Unsectioned",
+    "ecosystem": "unknown",
+    "entity": "Unknown",
+    "category": "uncategorized",
+    "origin": "link-crawl",
+    "origin_detail": "define.com.cn"
   }
 ]

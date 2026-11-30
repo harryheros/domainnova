@@ -1,6 +1,6 @@
 # DomainNova - JP domains
-# Generated: 2026-11-30T01:58:48Z
-# Count: 279
+# Generated: 2026-11-30T10:59:50Z
+# Count: 280
 2023rokpisummit.kr
 2026wbc.jp
 4gamer.net
@@ -212,6 +212,7 @@ soumu.go.jp
 sponichi.co.jp
 square-enix.co.jp
 st-hatena.com
+suido-pro.kanagawa.jp
 suntory.co.jp
 suumo.jp
 tabelog.com
