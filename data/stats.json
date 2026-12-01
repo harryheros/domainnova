@@ -1,14 +1,14 @@
 {
   "total_domains": 6778,
-  "dist_domains": 5145,
+  "dist_domains": 5147,
   "seed_domains": 1309,
   "extended_domains": 1440,
   "discovery_domains": 4029,
   "score_bands": {
     "cn_dns": 2947,
     "cn_tld": 297,
-    "seed_forced": 1901,
-    "non_cn": 1633
+    "seed_forced": 1903,
+    "non_cn": 1631
   },
   "source_counts": {
     "seed_cn": 578,
@@ -29,10 +29,10 @@
       "total": 3313
     },
     "hk": {
-      "included": 210,
+      "included": 211,
       "gray": 0,
       "no_signal": 41,
-      "total": 251
+      "total": 252
     },
     "mo": {
       "included": 82,
@@ -59,25 +59,25 @@
       "total": 948
     },
     "sg": {
-      "included": 117,
+      "included": 118,
       "gray": 0,
-      "no_signal": 90,
+      "no_signal": 89,
       "total": 207
     },
-    "unclassified": 1134
+    "unclassified": 1133
   },
   "resolver": {
-    "own": 6327,
-    "public": 51,
-    "fallback": 10,
-    "unresolved": 390
+    "own": 6372,
+    "public": 16,
+    "fallback": 3,
+    "unresolved": 387
   },
-  "generated_at": "2026-11-30T10:59:50Z",
+  "generated_at": "2026-12-01T01:14:27Z",
   "auto_purged": 0,
   "auto_promoted": 0,
-  "auto_dead_removed": 0,
+  "auto_dead_removed": 1,
   "processing_errors": 0,
-  "sticky_retained": 170,
+  "sticky_retained": 167,
   "workers": 20,
   "discovery_checked": 4029,
   "seeds_needing_review": 1,
@@ -89,7 +89,6 @@
   "foreign_edge": {
     "networks": [
       "113.108.239.0/24",
-      "180.163.150.0/24",
       "180.163.151.0/24",
       "202.101.48.0/24",
       "220.181.174.0/24",
@@ -129,7 +128,7 @@
     "seeds": {
       "HK": {
         "checked": 126,
-        "local": 57
+        "local": 58
       },
       "MO": {
         "checked": 76,
@@ -154,7 +153,7 @@
     },
     "seed_verdicts": {
       "HK": {
-        "not-local": 68,
+        "not-local": 67,
         "unresolved": 1
       },
       "MO": {
@@ -168,7 +167,8 @@
         "not-local": 116
       },
       "KR": {
-        "not-local": 52
+        "not-local": 51,
+        "unresolved": 1
       },
       "SG": {
         "not-local": 70
@@ -227,6 +227,9 @@
           "baemin.com",
           "banksalad.com",
           "bunjang.co.kr"
+        ],
+        "unresolved": [
+          "ygentertainment.com"
         ]
       },
       "SG": {

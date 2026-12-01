@@ -49695,14 +49695,6 @@
   category:  uncategorized
   origin:    link-crawl
   origin_detail: mylink.com.tw
-- domain:    vidol.tv
-  source:    discovery
-  section:   Unsectioned
-  ecosystem: unknown
-  entity:    Unknown
-  category:  uncategorized
-  origin:    link-crawl
-  origin_detail: mylink.com.tw
 - domain:    imdb.com
   source:    discovery
   section:   Unsectioned
