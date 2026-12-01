@@ -341,7 +341,30 @@ def fetch_cn_cidrs(session: requests.Session) -> List[ipaddress.IPv4Network]:
         except ValueError:
             continue
     log(f"[+] Loaded {len(networks)} CN CIDRs")
+    floor = IPNOVA_MIN_LINES_PER_BUCKET.get("CN", IPNOVA_MIN_LINES)
+    if len(networks) < floor:
+        # v3.9.3: CN.txt had no floor of its own (the region fetch's check
+        # for CN was overridden by this list), so a truncated file passed.
+        raise RuntimeError(
+            f"ipnova CN.txt has only {len(networks)} networks (< {floor}); "
+            "not building with an incomplete region list")
     return networks
+
+
+def require_region_lists(region_cidrs: dict[str, list[ipaddress.IPv4Network]]) -> None:
+    """Stop the build when a region's IPNova list did not load.
+
+    A region without its networks gives every domain there no DNS signal:
+    3.9.2 published that region's list with only its seeds (KR 886 -> about
+    162 domains) and counted the week as a failure for its discovery
+    domains, resetting their promotion streaks. Without this build the
+    published lists and the pipeline state stay as they are, the failure
+    notice opens an issue, and the next run tries again."""
+    missing = [b for b in REGION_ORDER if not region_cidrs.get(b)]
+    if missing:
+        raise RuntimeError(
+            "ipnova region list(s) unavailable or incomplete: "
+            f"{', '.join(missing)}; nothing published this run")
 
 
 # ---------------------------------------------------------------------------
@@ -2725,12 +2748,14 @@ def build(repo_root: Path) -> None:
 
     # P1 Step 5: multi-region lookup. Reuses the CN networks already fetched
     # above to avoid double download; HK/MO/TW are fetched fresh via ipnova.
-    # Failure of any non-CN region degrades that bucket to empty (logged WARN);
-    # CN failure is logged ERROR but build continues. See PROPOSAL §3.2.
+    # A region whose list fails (fetch or sanity floor) stops the build
+    # (v3.9.3; before, the bucket was degraded to empty and the build went
+    # on, publishing that region with its seeds only).
     region_cidrs_extra = fetch_region_cidrs(session)
     # Override CN with the already-loaded list (single source of truth, also
     # avoids a redundant HTTP call when CN.txt is the same upstream URL).
     region_cidrs_extra["CN"] = cn_networks
+    require_region_lists(region_cidrs_extra)
     region_lookup = build_region_lookup(region_cidrs_extra)
 
     # P1 Step 7: seed health check. Samples each seed file and verifies

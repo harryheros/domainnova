@@ -7,6 +7,7 @@ The full method behind the weekly build. The [README](../README.md) has the shor
 - **Our own resolver first**, when one is set up (see [Run it yourself](../README.md#run-it-yourself)): it asks each domain's own name servers with a rotating EDNS Client Subnet of Chinese carrier networks, so results match what users in the region see, without querying DNS servers in China. A failed first try is repeated once (a lossy path to the name servers).
 - **Public resolvers** with client subnet support (Google, Quad9) answer only when ours has no address.
 - **`www.<domain>`** is checked when the bare name has no record, which is common for government sites.
+- **IPNova ranges**: each address is placed by the seven regions' [IPNova](https://github.com/harryheros/ipnova) lists. If one of them cannot be downloaded or looks truncated, the build stops and publishes nothing, rather than a list for that region with its seeds only; the next run tries again.
 - **Resolver counts**: `data/stats.json` → `resolver` counts the domains answered by our own resolver (`own`), a public resolver (`public`) or the last-resort fallback (`fallback`) in the latest build (per domain in a local run's `data/domains.csv`).
 
 ### On trial: the regional view
@@ -41,7 +42,7 @@ weekly build: resolve → match IPNova ranges → score → dist/
 Two agents add candidates each week.
 
 - **Reverse IP** (HackerTarget, or the ViewDNS API when a key is set): the other domains on the in-region addresses of seed domains, up to 100 a week. The 50 lookups a week are shared between regions, with more than their share for HK, MO, SG and TW, and shared-hosting IPs (20 or more unrelated domains) are skipped.
-- **Link crawl**: the links on the home pages of a rotating slice of known sites, up to 500 a week (robots.txt honoured, one request per site). A third of the pages read each week are HK, MO, SG and TW seeds, and regional ccTLDs are queued scarcest region first.
+- **Link crawl**: the links on the home pages of a rotating slice of known sites, up to 500 a week (robots.txt honoured as RFC 9309 says, so a site whose robots.txt answers with a server error is skipped; one request per site). A third of the pages read each week are HK, MO, SG and TW seeds, and regional ccTLDs are queued scarcest region first.
 
 ### What is refused
 

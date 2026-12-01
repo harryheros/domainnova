@@ -19,8 +19,9 @@ PAGES_PER_RUN), so the smaller regions' own sites are read every few weeks
 instead of every two months.
 
 Etiquette:
-  - robots.txt is honoured for "/" (no robots.txt, or an unreadable one,
-    means allowed, as usual)
+  - robots.txt is honoured for "/" as RFC 9309 says: none (4xx), or one
+    that cannot be parsed, means allowed; a server error (5xx) or no
+    answer at all means disallowed (v3.9.3; before, both meant allowed)
   - one request per site per run (plus robots.txt), at most 1 MB read,
     a few sites at a time, the agents' User-Agent with a contact URL
 
@@ -108,12 +109,18 @@ def prioritise(domains: Iterable[str]) -> List[str]:
 
 
 def _allowed(session, site: str) -> bool:
-    """robots.txt over https, or over http when https does not answer."""
+    """robots.txt over https, or over http when https does not answer.
+
+    RFC 9309 2.3.1: a robots.txt that is unavailable (4xx) allows
+    everything; one that is unreachable (a 5xx, or no answer over either
+    scheme) means the crawler must assume complete disallow."""
     for scheme in ("https", "http"):
         try:
             r = session.get(f"{scheme}://{site}/robots.txt", timeout=TIMEOUT, allow_redirects=True)
         except Exception:
             continue
+        if r.status_code >= 500:
+            return False
         if r.status_code != 200:
             return True
         rp = robotparser.RobotFileParser()
@@ -122,7 +129,7 @@ def _allowed(session, site: str) -> bool:
         except Exception:
             return True  # an unreadable robots.txt means allowed, as usual
         return rp.can_fetch(USER_AGENT, f"{scheme}://{site}/")
-    return True
+    return False
 
 
 def _read(session, url: str) -> Optional[str]:

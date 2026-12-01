@@ -98,6 +98,10 @@ there is no supply-chain risk that would warrant tag pinning.
    - **HTTP failure** → log WARN; bucket degraded to empty.
 3. Any single-bucket degradation does not abort the build. A CN
    degradation logs ERROR (largest impact on the existing pipeline).
+   **Superseded in v3.9.3:** a degraded bucket now stops the build
+   (`require_region_lists`), and CN.txt has the same floor. Publishing
+   on would leave that region with its seeds only (KR 886 → about 162
+   domains) and reset its discovery domains' promotion streaks.
 
 Sticky cache policy: Option B, in-memory only, no persistence.
 Degraded buckets recover on the next build run automatically.

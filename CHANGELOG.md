@@ -4,6 +4,22 @@ Releases, newest first. The weekly data updates are the
 `chore: auto-update` commits; current statistics are in
 [data/stats.json](./data/stats.json).
 
+## 3.9.3 (2026-12-01)
+
+- **A missing IPNova region list stops the build.** When one region's list
+  could not be downloaded (or was cut short), the build treated the region
+  as having no networks and published anyway: that region's list kept only
+  its seeds (KR would have gone from 886 domains to about 162), and its
+  discovery domains lost their promotion streaks. The build now stops
+  before anything is written; the published lists and the pipeline state
+  stay as they were, the failure notice opens an issue, and the next run
+  tries again. `CN.txt` now has the same size floor as the other regions.
+- **robots.txt as RFC 9309 says**: the link crawl treated a robots.txt
+  that answered with a server error (5xx), or a site that did not answer
+  at all, as allowing everything. Both now mean the site is skipped; a
+  missing robots.txt (4xx) still allows it.
+- Tests: `sources/scripts/test_v393_fixes.py`.
+
 ## 3.9.2 (2026-11-23)
 
 - **Data versions are pinned by commit, not by tag.** 3.9.0 tagged every
