@@ -1,6 +1,6 @@
 {
   "seed_cn": {
-    "count": 578,
+    "count": 577,
     "duplicates": [],
     "invalid": [],
     "unsectioned": []
@@ -42,7 +42,7 @@
     "unsectioned": []
   },
   "extended": {
-    "count": 1440,
+    "count": 1439,
     "duplicates": [],
     "invalid": [],
     "unsectioned": [
@@ -112,7 +112,6 @@
       "alibaba.cn",
       "alicdn.net",
       "alicloudccp.com",
-      "aliexpress.com",
       "alimama.com",
       "alipaydns.com",
       "alitrip.com",

@@ -1,32 +1,32 @@
 {
-  "total_domains": 6778,
-  "dist_domains": 5147,
-  "seed_domains": 1309,
-  "extended_domains": 1440,
-  "discovery_domains": 4029,
+  "total_domains": 6775,
+  "dist_domains": 5142,
+  "seed_domains": 1308,
+  "extended_domains": 1439,
+  "discovery_domains": 4028,
   "score_bands": {
-    "cn_dns": 2947,
-    "cn_tld": 297,
-    "seed_forced": 1903,
-    "non_cn": 1631
+    "cn_dns": 2944,
+    "cn_tld": 296,
+    "seed_forced": 1902,
+    "non_cn": 1633
   },
   "source_counts": {
-    "seed_cn": 578,
+    "seed_cn": 577,
     "seed_hk": 126,
     "seed_mo": 76,
     "seed_tw": 139,
     "seed_jp": 155,
     "seed_kr": 162,
     "seed_sg": 73,
-    "extended": 1440,
-    "discovery": 4029
+    "extended": 1439,
+    "discovery": 4028
   },
   "buckets": {
     "cn": {
-      "included": 3306,
+      "included": 3301,
       "gray": 0,
-      "no_signal": 7,
-      "total": 3313
+      "no_signal": 9,
+      "total": 3310
     },
     "hk": {
       "included": 211,
@@ -61,25 +61,25 @@
     "sg": {
       "included": 118,
       "gray": 0,
-      "no_signal": 89,
-      "total": 207
+      "no_signal": 90,
+      "total": 208
     },
-    "unclassified": 1133
+    "unclassified": 1132
   },
   "resolver": {
-    "own": 6372,
-    "public": 16,
-    "fallback": 3,
-    "unresolved": 387
+    "own": 6354,
+    "public": 31,
+    "fallback": 6,
+    "unresolved": 384
   },
-  "generated_at": "2026-12-01T01:14:27Z",
+  "generated_at": "2026-12-02T14:47:16Z",
   "auto_purged": 0,
   "auto_promoted": 0,
-  "auto_dead_removed": 1,
+  "auto_dead_removed": 0,
   "processing_errors": 0,
-  "sticky_retained": 167,
+  "sticky_retained": 166,
   "workers": 20,
-  "discovery_checked": 4029,
+  "discovery_checked": 4028,
   "seeds_needing_review": 1,
   "state_restored": {
     "domains_csv": true,
@@ -89,13 +89,21 @@
   "foreign_edge": {
     "networks": [
       "113.108.239.0/24",
+      "180.163.150.0/24",
       "180.163.151.0/24",
       "202.101.48.0/24",
       "220.181.174.0/24",
-      "52.130.75.0/24"
+      "52.131.37.0/24",
+      "58.63.233.0/24"
     ],
     "demoted": [
       "265.com"
+    ]
+  },
+  "offshore": {
+    "demoted": [
+      "iq.com",
+      "wetv.vip"
     ]
   },
   "local_view": {
@@ -128,15 +136,15 @@
     "seeds": {
       "HK": {
         "checked": 126,
-        "local": 58
+        "local": 57
       },
       "MO": {
         "checked": 76,
-        "local": 39
+        "local": 40
       },
       "TW": {
         "checked": 139,
-        "local": 90
+        "local": 87
       },
       "JP": {
         "checked": 155,
@@ -153,22 +161,22 @@
     },
     "seed_verdicts": {
       "HK": {
-        "not-local": 67,
+        "not-local": 68,
         "unresolved": 1
       },
       "MO": {
         "not-local": 33,
-        "follows-asker": 4
+        "follows-asker": 3
       },
       "TW": {
-        "not-local": 49
+        "not-local": 50,
+        "unresolved": 2
       },
       "JP": {
         "not-local": 116
       },
       "KR": {
-        "not-local": 51,
-        "unresolved": 1
+        "not-local": 52
       },
       "SG": {
         "not-local": 70
@@ -198,7 +206,6 @@
         "follows-asker": [
           "dsat.gov.mo",
           "dsi.gov.mo",
-          "gcs.gov.mo",
           "iam.gov.mo"
         ]
       },
@@ -209,6 +216,10 @@
           "acer.com",
           "bnext.com.tw",
           "bot.com.tw"
+        ],
+        "unresolved": [
+          "matsu.gov.tw",
+          "twse.com.tw"
         ]
       },
       "JP": {
@@ -227,9 +238,6 @@
           "baemin.com",
           "banksalad.com",
           "bunjang.co.kr"
-        ],
-        "unresolved": [
-          "ygentertainment.com"
         ]
       },
       "SG": {

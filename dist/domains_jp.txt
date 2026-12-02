@@ -1,5 +1,5 @@
 # DomainNova - JP domains
-# Generated: 2026-12-01T01:14:27Z
+# Generated: 2026-12-02T14:47:16Z
 # Count: 280
 2023rokpisummit.kr
 2026wbc.jp

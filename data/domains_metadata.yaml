@@ -2815,14 +2815,6 @@
   category:  uncategorized
   origin:    manual
   origin_detail: 
-- domain:    bilibili.tv
-  source:    seed_cn
-  section:   Social & Video
-  ecosystem: unknown
-  entity:    Unknown
-  category:  uncategorized
-  origin:    manual
-  origin_detail: 
 - domain:    xiaohongshu.com
   source:    seed_cn
   section:   Social & Video
@@ -10992,14 +10984,6 @@
   origin:    manual
   origin_detail: first extended.txt, curated by hand
 - domain:    alicloudccp.com
-  source:    extended
-  section:   Unsectioned
-  ecosystem: unknown
-  entity:    Unknown
-  category:  uncategorized
-  origin:    manual
-  origin_detail: added by hand
-- domain:    aliexpress.com
   source:    extended
   section:   Unsectioned
   ecosystem: unknown

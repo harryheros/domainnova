@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-01T01:04:49Z",
+  "checked_at": "2026-12-02T14:37:34Z",
   "results": {
     "seed_cn.txt": {
       "region": "CN",
       "sampled": 20,
-      "consistent": 15,
-      "rate": 0.7895,
+      "consistent": 20,
+      "rate": 1.0,
       "status": "ok",
-      "resolved": 19,
-      "resolve_rate": 0.95,
+      "resolved": 20,
+      "resolve_rate": 1.0,
       "resolve_status": "ok",
       "identity_overrides": 0,
-      "dns_consistent": 15,
-      "via_www": 2
+      "dns_consistent": 20,
+      "via_www": 5
     },
     "seed_hk.txt": {
       "region": "HK",
@@ -25,33 +25,33 @@
       "resolve_status": "ok",
       "identity_overrides": 13,
       "dns_consistent": 1,
-      "via_www": 1
+      "via_www": 3
     },
     "seed_mo.txt": {
       "region": "MO",
       "sampled": 20,
-      "consistent": 17,
-      "rate": 0.85,
+      "consistent": 15,
+      "rate": 0.75,
       "status": "ok",
       "resolved": 20,
       "resolve_rate": 1.0,
       "resolve_status": "ok",
-      "identity_overrides": 14,
-      "dns_consistent": 3,
-      "via_www": 3
+      "identity_overrides": 13,
+      "dns_consistent": 2,
+      "via_www": 7
     },
     "seed_tw.txt": {
       "region": "TW",
       "sampled": 20,
-      "consistent": 17,
-      "rate": 0.85,
+      "consistent": 19,
+      "rate": 0.95,
       "status": "ok",
       "resolved": 20,
       "resolve_rate": 1.0,
       "resolve_status": "ok",
-      "identity_overrides": 14,
-      "dns_consistent": 3,
-      "via_www": 8
+      "identity_overrides": 19,
+      "dns_consistent": 0,
+      "via_www": 9
     },
     "seed_jp.txt": {
       "region": "JP",
@@ -82,15 +82,15 @@
     "seed_sg.txt": {
       "region": "SG",
       "sampled": 20,
-      "consistent": 16,
-      "rate": 0.8,
+      "consistent": 14,
+      "rate": 0.7,
       "status": "ok",
       "resolved": 20,
       "resolve_rate": 1.0,
       "resolve_status": "ok",
-      "identity_overrides": 16,
+      "identity_overrides": 14,
       "dns_consistent": 0,
-      "via_www": 1
+      "via_www": 0
     }
   }
 }
