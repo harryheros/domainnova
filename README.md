@@ -2,7 +2,7 @@
 
 > Dataset of domains hosted on Asia-Pacific infrastructure, discovered, verified and retired every week.
 
-[![Version](https://img.shields.io/badge/version-v3.9.3-blue.svg)](https://github.com/harryheros/domainnova/releases)
+[![Version](https://img.shields.io/badge/version-v3.9.4-blue.svg)](https://github.com/harryheros/domainnova/releases)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](#license)
 [![Weekly build](https://github.com/harryheros/domainnova/actions/workflows/update.yml/badge.svg)](https://github.com/harryheros/domainnova/actions/workflows/update.yml)
 [![Data quality](https://img.shields.io/badge/data-quality%20report-brightgreen)](data/QUALITY.md)
@@ -63,7 +63,7 @@ Every Monday the build resolves every domain, matches its addresses to IPNova's 
 
 - **Resolving**: our own resolver first, which asks each domain's own name servers with a client subnet of Chinese carrier networks; public resolvers (Google, Quad9) only when it has no address; `www.<domain>` when the bare name has no record.
 - **Three tiers**: hand-curated seeds, a reliable extended list, and discovery candidates found each week by reverse-IP lookups and a link crawl.
-- **What is refused**: public suffixes, names under free subdomain and hosting services, adult, gambling and throwaway names, and global services answering from in-region edges.
+- **What is refused**: public suffixes, names under free subdomain and hosting services, adult, gambling and throwaway names, global services answering from in-region edges, and overseas products of Chinese companies (`sources/manual/seed_offshore.txt`).
 - **Promotion**: a candidate moves to the extended list after passing in 4 different weeks; one that fails 5 times is removed.
 - **Provenance**: every domain records how it was first found (`origin`), and removals are logged with their reason in [`sources/manual/removed.csv`](sources/manual/removed.csv).
 - **On trial**: a regional view that asks each region's names as a client in that region. Nothing from it is published yet; its results are on the quality page.

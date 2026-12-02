@@ -403,7 +403,6 @@ weibo.cn
 zhihu.com
 bilibili.com
 bilibili.net
-bilibili.tv
 xiaohongshu.com
 xhscdn.com
 kuaishou.com

@@ -8,6 +8,9 @@ Checks:
   - cross-region duplicates between regional seed files
   - syntactic validity for each domain label (RFC 1123)
   - domains not under any named section header
+  - entries of seed_cn, extended and the regional seeds that are, or sit
+    under, a seed_offshore.txt domain (v3.9.4: the build keeps those out of
+    every region list, so such an entry would be dropped without notice)
 
 Output: JSON to stdout  +  data/manual_source_validation.json
 
@@ -95,6 +98,15 @@ def load_domain_set(path: Path) -> set[str]:
     return items
 
 
+def offshore_parent(domain: str, offshore: set[str]) -> str | None:
+    """The offshore entry that domain is, or sits under."""
+    labels = domain.split(".")
+    for i in range(len(labels) - 1):
+        if ".".join(labels[i:]) in offshore:
+            return ".".join(labels[i:])
+    return None
+
+
 def main() -> None:
     all_files = {**CORE_FILES, **REGIONAL_FILES}
     parsed = {name: parse(path) for name, path in all_files.items()}
@@ -122,6 +134,16 @@ def main() -> None:
         if conflict:
             cn_regional_conflicts[f"seed_cn ∩ {name}"] = conflict
 
+    # Entries on, or under, the offshore list (seed_offshore.txt)
+    offshore = regional_sets.get("seed_offshore", set())
+    offshore_conflicts: dict[str, list[str]] = {}
+    for name, path in all_files.items():
+        if name == "seed_offshore":
+            continue
+        hits = sorted(d for d in load_domain_set(path) if offshore_parent(d, offshore))
+        if hits:
+            offshore_conflicts[name] = hits
+
     result = {
         "seed_cn":                    parsed.get("seed_cn", {}),
         "extended":                parsed.get("extended", {}),
@@ -129,6 +151,7 @@ def main() -> None:
         "cross_source_overlap":    overlaps,
         "cross_region_duplicates": cross_region,
         "cn_regional_conflicts":   cn_regional_conflicts,
+        "offshore_conflicts":      offshore_conflicts,
     }
 
     output = json.dumps(result, ensure_ascii=False, indent=2)
@@ -147,6 +170,7 @@ def main() -> None:
         or any(v.get("invalid")    for v in result["regional"].values())
         or bool(cross_region)
         or bool(cn_regional_conflicts)
+        or bool(offshore_conflicts)
     )
 
     if overlaps:
@@ -156,6 +180,9 @@ def main() -> None:
         print(f"\n[!] Cross-region duplicates found: {cross_region}", file=sys.stderr)
     if cn_regional_conflicts:
         print(f"\n[!] CN seed conflicts with regional seeds: {cn_regional_conflicts}", file=sys.stderr)
+    if offshore_conflicts:
+        print(f"\n[!] On or under the offshore list (never published): {offshore_conflicts}",
+              file=sys.stderr)
     if has_errors:
         print("\n[!] Validation found errors – see above.", file=sys.stderr)
         sys.exit(1)

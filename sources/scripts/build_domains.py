@@ -2697,6 +2697,33 @@ def apply_foreign_edge_filter(
     return demoted, foreign
 
 
+def offshore_match(domain: str, offshore: set) -> str | None:
+    """The seed_offshore.txt entry that `domain` is, or sits under."""
+    labels = domain.split(".")
+    for i in range(len(labels) - 1):
+        parent = ".".join(labels[i:])
+        if parent in offshore:
+            return parent
+    return None
+
+
+def apply_offshore_filter(rows: list[DomainRecord], offshore: set) -> list[str]:
+    """Set score 0 on non-seed rows that are, or sit under, a
+    seed_offshore.txt domain: overseas products of PRC companies. Asked as
+    a mainland client, some answer from mainland servers (wetv.vip, iq.com),
+    so the DNS check alone would publish them in CN. Seeds are left to
+    validate_manual_sources.py, which fails on such a conflict. Returns the
+    demoted domains that would otherwise have been published."""
+    demoted: list[str] = []
+    for r in rows:
+        if r.source.startswith("seed_") or not offshore_match(r.domain, offshore):
+            continue
+        if r.bucket in REGION_ORDER and r.score >= INCLUDE_THRESHOLD:
+            demoted.append(r.domain)
+        r.score = 0
+    return sorted(demoted)
+
+
 def run_local_view(repo_root: Path, rows: List[DomainRecord],
                    region_cidrs: Dict[str, List[ipaddress.IPv4Network]],
                    region_lookup: RegionLookup, week: Optional[str] = None) -> dict:
@@ -2819,6 +2846,14 @@ def build(repo_root: Path) -> None:
             f"in-region edges ({len(foreign_nets)} /24s), not published: "
             f"{', '.join(sorted(foreign_demoted)[:20])}")
 
+    # Overseas products of PRC companies are not regional services, wherever
+    # they answer mainland clients from (v3.9.4; 3.9.3 never read the file).
+    offshore = set(load_file_domains(repo_root / "sources" / "manual" / "seed_offshore.txt"))
+    offshore_demoted = apply_offshore_filter(rows, offshore)
+    if offshore_demoted:
+        log(f"[+] {len(offshore_demoted)} domains on the offshore list, not published: "
+            f"{', '.join(offshore_demoted[:20])}")
+
     # Discovery lifecycle
     purged, promoted = manage_discovery_lifecycle(repo_root, rows)
     if purged:
@@ -2855,6 +2890,7 @@ def build(repo_root: Path) -> None:
         "rescue_disabled":    _rescue_disabled,
         "foreign_edge":       {"networks": sorted(foreign_nets),
                                "demoted": sorted(foreign_demoted)},
+        "offshore":           {"demoted": offshore_demoted},
         "local_view":         local_view,
     }, bucket_counts=bucket_counts)
 
