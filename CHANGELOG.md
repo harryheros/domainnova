@@ -6,27 +6,20 @@ Releases, newest first. The weekly data updates are the
 
 ## 3.9.4 (2026-12-02)
 
-- **Overseas products of Chinese companies are no longer published in
-  CN.** Asked as a client in China, some of them answer from mainland
-  servers: `wetv.vip` (WeTV, Tencent Video's international edition)
-  resolves to Tencent Cloud addresses in China Telecom's ranges, and the
-  bare `iq.com` (iQIYI's international edition) to a mainland data
-  center, so the DNS check placed both in CN. Such products are listed in
-  `sources/manual/seed_offshore.txt`, but only the discovery agents and
-  the manual check read that file; the build did not, so `aliexpress.com`,
-  listed there and in `extended.txt`, was published in CN as well. The
-  build now publishes no domain on the offshore list, nor any domain
-  under one, in any region, and the quality page lists those it held back
-  (`data/stats.json` → `offshore`).
-- **The manual check fails on a conflict with the offshore list**: an
-  entry of `seed_cn.txt`, `extended.txt` or a regional seed list that is,
-  or sits under, an offshore domain would otherwise be dropped without
-  notice.
-- **Lists**: `wetv.vip`, `wetvinfo.com`, `iq.com` and `bilibili.tv`
-  (Bilibili's international site) added to the offshore list;
-  `aliexpress.com` removed from `extended.txt` and `bilibili.tv` from
-  `seed_cn.txt`. `wetv.vip` and `iq.com` stay in `discovery.txt` until
-  the discovery rules remove them, unpublished meanwhile.
+- **International editions are not published in any region.** Some
+  services built for users outside the regions covered here answer
+  clients in China from servers in mainland China, so the DNS check
+  placed them in CN. `sources/manual/seed_offshore.txt` lists such
+  domains, but only the discovery agents and the manual check read that
+  file; the build did not, so a domain on it that was also in
+  `extended.txt` was published in CN. The build now publishes no domain
+  on the list, nor any domain under one, in any region, and the quality
+  page counts those it held back (`data/stats.json` → `offshore`).
+- **The manual check fails on a conflict with that list**: an entry of
+  `seed_cn.txt`, `extended.txt` or a regional seed list that is, or sits
+  under, a domain on it would otherwise be dropped without notice.
+- **Lists**: four domains added to `seed_offshore.txt`; one entry each
+  removed from `extended.txt` and `seed_cn.txt`, being on it.
 - Tests: `sources/scripts/test_v394_offshore.py`.
 
 ## 3.9.3 (2026-12-01)

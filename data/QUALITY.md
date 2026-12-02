@@ -49,11 +49,11 @@ Each build resolves sentinel domains of global services; the /24 networks where 
 - Networks: 7 (`113.108.239.0/24`, `180.163.150.0/24`, `180.163.151.0/24`, `202.101.48.0/24`, `220.181.174.0/24`, `52.131.37.0/24`, `58.63.233.0/24`)
 - Domains held back: 1 (`265.com`)
 
-## Overseas products of Chinese companies
+## International editions
 
-Domains in `sources/manual/seed_offshore.txt`, such as overseas editions of Chinese apps, are not published in any region, nor are their subdomains. Asked as a client in China, some of them answer from mainland servers, so the DNS check alone would place them in CN.
+Domains in `sources/manual/seed_offshore.txt`, services built for users outside the regions covered here, are not published in any region, nor are their subdomains. Asked as a client in China, some of them answer from servers in mainland China, so the DNS check alone would place them in CN.
 
-- Domains held back: 2 (`iq.com`, `wetv.vip`)
+- Domains held back: 2
 
 ## Seed health
 

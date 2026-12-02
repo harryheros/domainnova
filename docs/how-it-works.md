@@ -54,7 +54,7 @@ Every candidate is reduced to its registrable name by the [Public Suffix List](h
 
 Global services that answer from in-region edges (found each build through sentinel domains of Google, LinkedIn, Meta and X) are not counted as regional.
 
-Overseas products of Chinese companies, such as overseas editions of Chinese apps and international e-commerce, are listed by hand in [`sources/manual/seed_offshore.txt`](../sources/manual/seed_offshore.txt). Asked as a client in China, some of them answer from mainland servers (WeTV's `wetv.vip`, for one), so the DNS check alone would place them in CN. The build publishes none of them, nor their subdomains, in any region, and lists those it held back on the quality page; `validate_manual_sources.py` fails when another hand-curated list has one.
+International editions, services built for users outside the regions covered here, are listed by hand in [`sources/manual/seed_offshore.txt`](../sources/manual/seed_offshore.txt). Asked as a client in China, some of them answer from servers in mainland China, so the DNS check alone would place them in CN. The build publishes none of them, nor their subdomains, in any region, and counts those it held back on the quality page; `validate_manual_sources.py` fails when another hand-curated list has one.
 
 ### Promotion
 

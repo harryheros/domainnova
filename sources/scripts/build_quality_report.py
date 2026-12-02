@@ -148,12 +148,12 @@ def build(root: Path = ROOT) -> str:
           f"- Domains held back: {len(demoted)}" + (f" ({', '.join(f'`{d}`' for d in demoted)})" if demoted else "")]
 
     off = stats.get("offshore", {}).get("demoted", [])
-    L += ["", "## Overseas products of Chinese companies", "",
-          ("Domains in `sources/manual/seed_offshore.txt`, such as overseas editions of "
-          "Chinese apps, are not published in any region, nor are their subdomains. Asked "
-          "as a client in China, some of them answer from mainland servers, so the DNS "
-          "check alone would place them in CN."), "",
-          f"- Domains held back: {len(off)}" + (f" ({', '.join(f'`{d}`' for d in off)})" if off else "")]
+    L += ["", "## International editions", "",
+          ("Domains in `sources/manual/seed_offshore.txt`, services built for users outside "
+          "the regions covered here, are not published in any region, nor are their "
+          "subdomains. Asked as a client in China, some of them answer from servers in "
+          "mainland China, so the DNS check alone would place them in CN."), "",
+          f"- Domains held back: {len(off)}"]
 
     L += ["", "## Seed health", "",
           ("A sample of every seed list is checked against IPNova each build. *In region* "

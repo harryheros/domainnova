@@ -2709,9 +2709,10 @@ def offshore_match(domain: str, offshore: set) -> str | None:
 
 def apply_offshore_filter(rows: list[DomainRecord], offshore: set) -> list[str]:
     """Set score 0 on non-seed rows that are, or sit under, a
-    seed_offshore.txt domain: overseas products of PRC companies. Asked as
-    a mainland client, some answer from mainland servers (wetv.vip, iq.com),
-    so the DNS check alone would publish them in CN. Seeds are left to
+    seed_offshore.txt domain: international editions, built for users
+    outside the regions covered here. Asked as a client in China, some
+    answer from servers in mainland China, so the DNS check alone would
+    publish them in CN. Seeds are left to
     validate_manual_sources.py, which fails on such a conflict. Returns the
     demoted domains that would otherwise have been published."""
     demoted: list[str] = []
@@ -2846,8 +2847,8 @@ def build(repo_root: Path) -> None:
             f"in-region edges ({len(foreign_nets)} /24s), not published: "
             f"{', '.join(sorted(foreign_demoted)[:20])}")
 
-    # Overseas products of PRC companies are not regional services, wherever
-    # they answer mainland clients from (v3.9.4; 3.9.3 never read the file).
+    # International editions are not regional services, wherever they
+    # answer clients in China from (v3.9.4; 3.9.3 never read the file).
     offshore = set(load_file_domains(repo_root / "sources" / "manual" / "seed_offshore.txt"))
     offshore_demoted = apply_offshore_filter(rows, offshore)
     if offshore_demoted:

@@ -1,12 +1,11 @@
 # ===== DomainNova - Seed Domains (Offshore / International) =====
-# Products of PRC companies built for users outside the mainland: overseas
-# editions of Chinese apps and video services, international e-commerce,
-# corporate sites abroad. This is not a region list: the build publishes
-# none of these domains, nor their subdomains, in any region (v3.9.4).
-# Asked as a mainland client, some of them answer from mainland servers
-# (wetv.vip, iq.com), so the DNS check alone would put them in CN.
-# validate_manual_sources.py fails when another manual list has one, and
-# the discovery agents do not nominate them.
+# International editions: services built for users outside the regions
+# DomainNova covers. This is not a region list: the build publishes none
+# of these domains, nor their subdomains, in any region (v3.9.4). Asked as
+# a client in China, some of them answer from servers in mainland China,
+# so the DNS check alone would put them in CN. validate_manual_sources.py
+# fails when another manual list has one, and the discovery agents do not
+# nominate them.
 
 # --- Social / Messaging ---
 bytedance.com

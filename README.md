@@ -63,7 +63,7 @@ Every Monday the build resolves every domain, matches its addresses to IPNova's 
 
 - **Resolving**: our own resolver first, which asks each domain's own name servers with a client subnet of Chinese carrier networks; public resolvers (Google, Quad9) only when it has no address; `www.<domain>` when the bare name has no record.
 - **Three tiers**: hand-curated seeds, a reliable extended list, and discovery candidates found each week by reverse-IP lookups and a link crawl.
-- **What is refused**: public suffixes, names under free subdomain and hosting services, adult, gambling and throwaway names, global services answering from in-region edges, and overseas products of Chinese companies (`sources/manual/seed_offshore.txt`).
+- **What is refused**: public suffixes, names under free subdomain and hosting services, adult, gambling and throwaway names, global services answering from in-region edges, and international editions listed in `sources/manual/seed_offshore.txt`.
 - **Promotion**: a candidate moves to the extended list after passing in 4 different weeks; one that fails 5 times is removed.
 - **Provenance**: every domain records how it was first found (`origin`), and removals are logged with their reason in [`sources/manual/removed.csv`](sources/manual/removed.csv).
 - **On trial**: a regional view that asks each region's names as a client in that region. Nothing from it is published yet; its results are on the quality page.
