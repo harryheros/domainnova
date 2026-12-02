@@ -67,17 +67,17 @@
     "unclassified": 1132
   },
   "resolver": {
-    "own": 6354,
-    "public": 31,
+    "own": 6356,
+    "public": 29,
     "fallback": 6,
     "unresolved": 384
   },
-  "generated_at": "2026-12-02T14:47:16Z",
+  "generated_at": "2026-12-02T15:17:56Z",
   "auto_purged": 0,
   "auto_promoted": 0,
   "auto_dead_removed": 0,
   "processing_errors": 0,
-  "sticky_retained": 166,
+  "sticky_retained": 167,
   "workers": 20,
   "discovery_checked": 4028,
   "seeds_needing_review": 1,
@@ -89,12 +89,10 @@
   "foreign_edge": {
     "networks": [
       "113.108.239.0/24",
-      "180.163.150.0/24",
       "180.163.151.0/24",
       "202.101.48.0/24",
       "220.181.174.0/24",
-      "52.131.37.0/24",
-      "58.63.233.0/24"
+      "52.130.75.0/24"
     ],
     "demoted": [
       "265.com"
@@ -144,7 +142,7 @@
       },
       "TW": {
         "checked": 139,
-        "local": 87
+        "local": 88
       },
       "JP": {
         "checked": 155,
@@ -170,7 +168,7 @@
       },
       "TW": {
         "not-local": 50,
-        "unresolved": 2
+        "unresolved": 1
       },
       "JP": {
         "not-local": 116
@@ -218,8 +216,7 @@
           "bot.com.tw"
         ],
         "unresolved": [
-          "matsu.gov.tw",
-          "twse.com.tw"
+          "matsu.gov.tw"
         ]
       },
       "JP": {

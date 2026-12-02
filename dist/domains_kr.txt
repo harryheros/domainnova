@@ -1,5 +1,5 @@
 # DomainNova - KR domains
-# Generated: 2026-12-02T14:47:16Z
+# Generated: 2026-12-02T15:17:56Z
 # Count: 886
 110.go.kr
 11st.co.kr

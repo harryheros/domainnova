@@ -1,5 +1,5 @@
 # DomainNova - SG domains
-# Generated: 2026-12-02T14:47:16Z
+# Generated: 2026-12-02T15:17:56Z
 # Count: 118
 8world.com
 99.co
@@ -43,6 +43,7 @@ innity.com
 iras.gov.sg
 jobstreet.com.sg
 judiciary.gov.sg
+kalebooster.com
 lazada.sg
 londonermacao.com
 lta.gov.sg
@@ -81,7 +82,6 @@ sandsresortsmacao.com
 sandsrewards.com
 sbstransit.com.sg
 scdf.gov.sg
-sensemartgo.com
 sentosa.com.sg
 sgix.sg
 sgnic.sg
