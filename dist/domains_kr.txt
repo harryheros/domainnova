@@ -1,6 +1,6 @@
 # DomainNova - KR domains
-# Generated: 2026-12-02T15:17:56Z
-# Count: 886
+# Generated: 2026-12-07T10:55:39Z
+# Count: 905
 110.go.kr
 11st.co.kr
 120dasan.or.kr
@@ -27,9 +27,11 @@ ansan.go.kr
 anseong.go.kr
 anyang.go.kr
 arte.co.kr
+assembly.go.kr
 auction.co.kr
 baemin.com
 bai.go.kr
+balance.go.kr
 band.us
 banksalad.com
 beautyindaegu.com
@@ -170,9 +172,12 @@ evaluation.go.kr
 ex.co.kr
 exco.co.kr
 export119.go.kr
+fdp.or.kr
 fez.go.kr
 finnq.com
+fipa.or.kr
 fira.or.kr
+fishway.go.kr
 floodmap.go.kr
 foodsafetykorea.go.kr
 forest.go.kr
@@ -191,6 +196,7 @@ gangnam.go.kr
 gangseo.seoul.kr
 gaok.or.kr
 garak.co.kr
+garok.or.kr
 gb.go.kr
 gbis.go.kr
 gbsa.or.kr
@@ -471,6 +477,7 @@ kidp.or.kr
 kihasa.re.kr
 kintex.com
 kinxcdn.com
+kiost.ac.kr
 kipo.go.kr
 kips.kr
 kisa.kr
@@ -481,6 +488,7 @@ kjscf.or.kr
 klac.or.kr
 kma.go.kr
 kmcc.go.kr
+kmi.re.kr
 knmh.go.kr
 knoc.co.kr
 knto.or.kr
@@ -489,6 +497,7 @@ kocef.org
 kocoal.or.kr
 koda1458.kr
 koddi.or.kr
+koem.or.kr
 kofia.or.kr
 kogas-tech.or.kr
 kogas.or.kr
@@ -509,8 +518,10 @@ korean.go.kr
 koreanair.com
 koreancenter.or.kr
 koreanextweb.kr
+koreapolarportal.or.kr
 koreapost.go.kr
 koreasmartcard.com
+korfish.or.kr
 koroad.or.kr
 kosha.or.kr
 koshahub.or.kr
@@ -543,6 +554,7 @@ kyobobook.co.kr
 labors.or.kr
 laiis.go.kr
 law.go.kr
+lccak.or.kr
 lfmall.co.kr
 lg.co.kr
 lgbr.co.kr
@@ -607,6 +619,7 @@ money-plus.co.kr
 motie.go.kr
 motir.go.kr
 mpb.go.kr
+mpccak.or.kr
 mpm.go.kr
 mpva.go.kr
 msit.go.kr
@@ -619,6 +632,7 @@ naacc.go.kr
 najumh.go.kr
 nam.daegu.kr
 namdong.go.kr
+namk.or.kr
 namu.wiki
 naqs.go.kr
 narastat.kr
@@ -642,6 +656,7 @@ ngii.go.kr
 nhbank.com
 nhis.or.kr
 nibp.kr
+nifs.go.kr
 nikom.or.kr
 nis.go.kr
 nlobbygo.kr
@@ -658,6 +673,7 @@ nssc.go.kr
 nst.re.kr
 nts.go.kr
 nyj.go.kr
+ofhi.go.kr
 oico.co.kr
 oka.go.kr
 oliveyoung.co.kr
@@ -715,6 +731,7 @@ sdm.go.kr
 seec.or.kr
 sejong.go.kr
 sejongpac.or.kr
+sekh.or.kr
 seniorro.or.kr
 seocho.go.kr
 seohae.go.kr
@@ -770,6 +787,7 @@ snu.or.kr
 snua.or.kr
 snumall.com
 snumoa.org
+socialenterprise.or.kr
 socialservice.or.kr
 songpa.go.kr
 sooplive.co.kr
@@ -786,6 +804,7 @@ startup-plus.kr
 stj.or.kr
 sto.or.kr
 study.daegu.kr
+suhyup.co.kr
 surveys.kr
 suseong.kr
 suwanenergy.co.kr

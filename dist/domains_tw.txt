@@ -1,6 +1,6 @@
 # DomainNova - TW domains
-# Generated: 2026-12-02T15:17:56Z
-# Count: 264
+# Generated: 2026-12-07T10:55:39Z
+# Count: 268
 100.com.tw
 104.com.tw
 1111.com.tw
@@ -19,6 +19,7 @@ acer.com
 addcn.com
 addcn.com.tw
 afasale.tw
+ali-nsa.net
 aptg.com.tw
 asus.com
 attnt.org.tw
@@ -109,6 +110,7 @@ kgi.com
 kia.gov.tw
 kingbus.com.tw
 kinmen.gov.tw
+kinmen.org.tw
 kkbox.com
 kkday.com
 kktix.com
@@ -217,10 +219,12 @@ tasker.com.tw
 tavis.tw
 tca.org.tw
 tcb-bank.com.tw
+tcn.tw
 teema.org.tw
 thsrc.com.tw
 tkec.com.tw
 tku.edu.tw
+tm-safety.info
 tmrt.com.tw
 tpipas.org.tw
 trust.org.tw

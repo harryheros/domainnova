@@ -1,14 +1,14 @@
 {
-  "total_domains": 6775,
-  "dist_domains": 5142,
+  "total_domains": 6847,
+  "dist_domains": 5186,
   "seed_domains": 1308,
   "extended_domains": 1439,
-  "discovery_domains": 4028,
+  "discovery_domains": 4100,
   "score_bands": {
-    "cn_dns": 2944,
-    "cn_tld": 296,
-    "seed_forced": 1902,
-    "non_cn": 1633
+    "cn_dns": 2953,
+    "cn_tld": 298,
+    "seed_forced": 1935,
+    "non_cn": 1661
   },
   "source_counts": {
     "seed_cn": 577,
@@ -19,67 +19,67 @@
     "seed_kr": 162,
     "seed_sg": 73,
     "extended": 1439,
-    "discovery": 4028
+    "discovery": 4100
   },
   "buckets": {
     "cn": {
-      "included": 3301,
+      "included": 3312,
       "gray": 0,
-      "no_signal": 9,
-      "total": 3310
+      "no_signal": 7,
+      "total": 3319
     },
     "hk": {
-      "included": 211,
+      "included": 212,
       "gray": 0,
-      "no_signal": 41,
-      "total": 252
+      "no_signal": 42,
+      "total": 254
     },
     "mo": {
-      "included": 82,
+      "included": 85,
       "gray": 0,
       "no_signal": 3,
-      "total": 85
+      "total": 88
     },
     "tw": {
-      "included": 264,
+      "included": 268,
       "gray": 0,
-      "no_signal": 167,
-      "total": 431
+      "no_signal": 166,
+      "total": 434
     },
     "jp": {
-      "included": 280,
+      "included": 279,
       "gray": 0,
-      "no_signal": 129,
+      "no_signal": 130,
       "total": 409
     },
     "kr": {
-      "included": 886,
+      "included": 905,
       "gray": 0,
-      "no_signal": 62,
-      "total": 948
+      "no_signal": 66,
+      "total": 971
     },
     "sg": {
-      "included": 118,
+      "included": 125,
       "gray": 0,
       "no_signal": 90,
-      "total": 208
+      "total": 215
     },
-    "unclassified": 1132
+    "unclassified": 1157
   },
   "resolver": {
-    "own": 6356,
-    "public": 29,
-    "fallback": 6,
-    "unresolved": 384
+    "own": 6427,
+    "public": 21,
+    "fallback": 5,
+    "unresolved": 394
   },
-  "generated_at": "2026-12-02T15:17:56Z",
-  "auto_purged": 0,
-  "auto_promoted": 0,
+  "generated_at": "2026-12-07T10:55:39Z",
+  "auto_purged": 24,
+  "auto_promoted": 2399,
   "auto_dead_removed": 0,
   "processing_errors": 0,
-  "sticky_retained": 167,
+  "sticky_retained": 166,
   "workers": 20,
-  "discovery_checked": 4028,
+  "discovery_checked": 4100,
   "seeds_needing_review": 1,
   "state_restored": {
     "domains_csv": true,
@@ -92,7 +92,8 @@
       "180.163.151.0/24",
       "202.101.48.0/24",
       "220.181.174.0/24",
-      "52.130.75.0/24"
+      "52.131.37.0/24",
+      "58.63.233.0/24"
     ],
     "demoted": [
       "265.com"
@@ -130,11 +131,11 @@
       "KR": 0,
       "SG": 0
     },
-    "checked": 1223,
+    "checked": 1230,
     "seeds": {
       "HK": {
         "checked": 126,
-        "local": 57
+        "local": 56
       },
       "MO": {
         "checked": 76,
@@ -142,7 +143,7 @@
       },
       "TW": {
         "checked": 139,
-        "local": 88
+        "local": 87
       },
       "JP": {
         "checked": 155,
@@ -159,7 +160,7 @@
     },
     "seed_verdicts": {
       "HK": {
-        "not-local": 68,
+        "not-local": 69,
         "unresolved": 1
       },
       "MO": {
@@ -168,7 +169,8 @@
       },
       "TW": {
         "not-local": 50,
-        "unresolved": 1
+        "unresolved": 1,
+        "follows-asker": 1
       },
       "JP": {
         "not-local": 116
@@ -217,6 +219,9 @@
         ],
         "unresolved": [
           "matsu.gov.tw"
+        ],
+        "follows-asker": [
+          "shopee.tw"
         ]
       },
       "JP": {
@@ -248,8 +253,8 @@
       }
     },
     "verdicts": {
-      "not-local": 446,
-      "unresolved": 34,
+      "not-local": 449,
+      "unresolved": 38,
       "cn-view-elsewhere": 12
     },
     "controls": {

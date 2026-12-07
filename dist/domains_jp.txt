@@ -1,6 +1,6 @@
 # DomainNova - JP domains
-# Generated: 2026-12-02T15:17:56Z
-# Count: 280
+# Generated: 2026-12-07T10:55:39Z
+# Count: 279
 2023rokpisummit.kr
 2026wbc.jp
 4gamer.net
@@ -225,7 +225,6 @@ timesbiz.jp
 timescar.jp
 timesclub.jp
 timesmobi.co.jp
-timespay.jp
 timessupport.co.jp
 titech.ac.jp
 tohoku.ac.jp

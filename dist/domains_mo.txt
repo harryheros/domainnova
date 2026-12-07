@@ -1,6 +1,6 @@
 # DomainNova - MO domains
-# Generated: 2026-12-02T15:17:56Z
-# Count: 82
+# Generated: 2026-12-07T10:55:39Z
+# Count: 85
 abm.org.mo
 al.gov.mo
 amcm.gov.mo
@@ -42,6 +42,7 @@ icm.gov.mo
 iftm.edu.mo
 ipim.gov.mo
 ipm.edu.mo
+ipm.mo
 macaobbs.com
 macaodaily.com
 macaonews.org
@@ -63,6 +64,8 @@ mfood.mo
 mif.com.mo
 mlm.com.mo
 monic.mo
+mpi.edu.mo
+mpi.mo
 mpu.edu.mo
 mtel.mo
 must.edu.mo

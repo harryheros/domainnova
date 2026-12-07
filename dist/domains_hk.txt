@@ -1,6 +1,6 @@
 # DomainNova - HK domains
-# Generated: 2026-12-02T15:17:56Z
-# Count: 211
+# Generated: 2026-12-07T10:55:39Z
+# Count: 212
 163.net
 163vip.com
 313.com
@@ -116,6 +116,7 @@ hsbc.com.hk
 huoche.net
 hxblzt.com
 hyab.gov.hk
+icac.hk
 icac.org.hk
 info.gov.hk
 isd.gov.hk
@@ -126,6 +127,7 @@ jiankang.com
 jiazhao.com
 job853.com
 jobsdb.com
+jun2020.com
 jytsdkj.com
 kboxgame.com
 klook.com
@@ -201,7 +203,6 @@ winbaicai.com
 winglungbank.com
 wse.org
 xiaohei.com
-xpcha.com
 xsjk.net
 xtep.com.hk
 yadvertising.com.hk

@@ -1,6 +1,6 @@
 # DomainNova - SG domains
-# Generated: 2026-12-02T15:17:56Z
-# Count: 118
+# Generated: 2026-12-07T10:55:39Z
+# Count: 125
 8world.com
 99.co
 9939.com
@@ -12,7 +12,6 @@ antom.com
 bettrfinance.com
 boloniglobal.com
 caas.gov.sg
-carnivalcinemas.sg
 carousell.com
 carousell.sg
 changiairport.com
@@ -44,7 +43,14 @@ iras.gov.sg
 jobstreet.com.sg
 judiciary.gov.sg
 kalebooster.com
+lazada.co.id
+lazada.co.th
+lazada.com
+lazada.com.my
+lazada.com.ph
 lazada.sg
+lazada.vn
+lazlogistics.sg
 londonermacao.com
 lta.gov.sg
 m1.com.sg
@@ -100,6 +106,8 @@ smu.edu.sg
 spgroup.com.sg
 sphdigital.com.sg
 starhub.com
+starteamec.com
+stnn.cc
 straitstimes.com
 streetdirectory.com
 sutd.edu.sg
@@ -107,7 +115,6 @@ tailg.com
 tech.gov.sg
 tencentcloud.com
 theplazamacao.com
-tibetology.ac.cn
 tibetpermit.com
 tibettour.com
 todayonline.com
