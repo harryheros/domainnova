@@ -1,5 +1,5 @@
 # DomainNova - JP domains
-# Generated: 2026-12-07T10:55:39Z
+# Generated: 2026-12-14T16:45:50Z
 # Count: 279
 2023rokpisummit.kr
 2026wbc.jp
@@ -10,6 +10,7 @@ ameba.jp
 ana.co.jp
 anadf.com
 anime-manga.jp
+aobagakuen.or.jp
 asahi.com
 asahishimbun-saiyou.com
 au.com
@@ -221,7 +222,6 @@ taisyokustep.co.jp
 takashimaya.co.jp
 tbs.co.jp
 tepco.co.jp
-timesbiz.jp
 timescar.jp
 timesclub.jp
 timesmobi.co.jp

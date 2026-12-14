@@ -1,12 +1,13 @@
 # DomainNova - MO domains
-# Generated: 2026-12-07T10:55:39Z
-# Count: 85
+# Generated: 2026-12-14T16:45:50Z
+# Count: 87
 abm.org.mo
 al.gov.mo
 amcm.gov.mo
 bcm.com.mo
 bnu.com.mo
 bocmacau.com
+camacau.com
 ccac.org.mo
 cem-macau.com
 chengpou.com.mo
@@ -84,5 +85,6 @@ transmac.com.mo
 um.edu.mo
 umac.mo
 usj.edu.mo
+utm.edu.mo
 venetianmacao.com
 yp.mo

@@ -1,5 +1,5 @@
 {
-  "total": 6823,
+  "total": 6366,
   "by_source": {
     "seed_cn": 577,
     "seed_hk": 126,
@@ -8,17 +8,17 @@
     "seed_jp": 155,
     "seed_kr": 162,
     "seed_sg": 73,
-    "extended": 3838,
-    "discovery": 1677
+    "extended": 3911,
+    "discovery": 1147
   },
   "by_origin": {
-    "link-crawl": 4295,
+    "link-crawl": 3832,
     "manual": 2081,
-    "ip-neighbor": 279,
+    "ip-neighbor": 285,
     "ct-logs": 168
   },
   "by_ecosystem": {
-    "unknown": 5870,
+    "unknown": 5413,
     "infrastructure-kr": 162,
     "infrastructure-jp": 155,
     "infrastructure-tw": 139,
@@ -44,7 +44,7 @@
     "developer-platforms": 4
   },
   "by_category": {
-    "uncategorized": 5870,
+    "uncategorized": 5413,
     "infrastructure": 731,
     "platform": 85,
     "government": 37,

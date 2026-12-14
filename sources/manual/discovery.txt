@@ -209,148 +209,56 @@ hmsed.com
 # --- ip-neighbor:103.107.217.28 2026-11-19 ---
 
 # --- link-crawl:softbank.jp 2026-11-19 ---
-linemo.jp
 naver.jp
 
 # --- link-crawl:softonic.cn 2026-11-19 ---
-softonic.jp
-softonic.kr
-privacy-center.org
-sftcdn.net
-softonic-ar.com
-softonic.com
-softonic-id.com
-softonic.nl
-softonic.pl
-softonic.ru
-softonic.se
-softonic-th.com
-yandex.ru
-clarity.ms
-t.me
 
 # --- link-crawl:sony.co.jp 2026-11-19 ---
-sony.jp
 nuro.jp
-cookielaw.org
-fonts.net
-marsflag.com
-sony.com
-sony.eu
-note.com
-socdm.com
 
 # --- link-crawl:sooplive.co.kr 2026-11-19 ---
 
 # --- link-crawl:souche.com 2026-11-19 ---
 
 # --- link-crawl:southcn.com 2026-11-19 ---
-nfpeople.com
 
 # --- link-crawl:spgroup.com.sg 2026-11-19 ---
-spservices.sg
-spmobility.sg
-spdigital.sg
-brightsparks.com.sg
-edutechonline.com
-jemena.com.au
 
 # --- link-crawl:sse.org.cn 2026-11-19 ---
 
 # --- link-crawl:starbucks.com.cn 2026-11-19 ---
-sentry-cdn.com
 
 # --- link-crawl:starhub.com 2026-11-19 ---
-starhubtvplus.com
 
 # --- link-crawl:starteam.sg 2026-11-19 ---
-bookfo.com
-fresns.org
 starteamec.com
 
 # --- link-crawl:stheadline.com 2026-11-19 ---
-thestandard.com.hk
-pcmarket.com.hk
-jobmarket.com.hk
-eduplus.hk
-sthlstatic.com
-chartbeat.com
-andbeyond.media
-my-magazine.me
-ohpama.com
-singtaonewscorp.com
-me-qr.com
 
 # --- link-crawl:stockstar.com 2026-11-19 ---
-investing.com
 
 # --- link-crawl:storm.mg 2026-11-19 ---
-threads.com
 
 # --- link-crawl:straitstimes.com 2026-11-19 ---
-straitstimes.com.sg
-sph.com.sg
-stclassifieds.sg
-businesstimes.com.sg
-beritaharian.sg
-tamilmurasu.com.sg
-stomp.sg
 sphlabs.com
-visualwebsiteoptimizer.com
-sphdigital.com
 boltdns.net
 
 # --- link-crawl:streetdirectory.com 2026-11-19 ---
-adpushup.com
 sdimgs.com
-thesgfrstore.com
-streetdirectory.me
-street-directory.com
-singaporejobsdb.com
 
 # --- link-crawl:suning.com 2026-11-19 ---
 
 # --- link-crawl:sunmi.com 2026-11-19 ---
-sunmi.tech
 
 # --- link-crawl:sunra.com 2026-11-19 ---
-typekit.net
-bandcamp.com
-sundazed.com
-strut-records.co.uk
-hamilton.edu
-wikipedia.org
-presspop.toys
-fantagraphics.com
-amazon.com
-thebeliever.net
-example7.com
-ayeaton.com
 
 # --- link-crawl:sunwoda.com 2026-11-19 ---
-sunwodaenergy.com
 sunwinon.com
 
 # --- link-crawl:sutd.edu.sg 2026-11-19 ---
-42singapore.sg
-parsely.com
 microsoftcrmportals.com
-goo.gl
-curator.io
 
 # --- link-crawl:suumo.jp 2026-11-19 ---
-suumocounter.jp
-recruit.co.jp
-toranet.jp
-hatalike.jp
-recruit-dc.co.jp
-rikunabi-yakuzaishi.jp
-studysapuri.jp
-tempodas.com
-r-agent.com
-froma.com
-indeed.com
-hokench.com
 
 # --- link-crawl:svolt.cn 2026-11-19 ---
 
@@ -359,21 +267,15 @@ hokench.com
 # --- link-crawl:sysu.edu.cn 2026-11-19 ---
 
 # --- link-crawl:taetea.com 2026-11-19 ---
-spaceship-cdn.com
-spaceship.com
 
 # --- link-crawl:tailg.com.cn 2026-11-19 ---
 
 # --- link-crawl:taishinbank.com.tw 2026-11-19 ---
-tsbk.tw
 taishinholdings.com.tw
-taishinart.org.tw
-taishincharity.org.tw
 
 # --- link-crawl:taiwanmobile.com 2026-11-19 ---
 
 # --- link-crawl:takungpao.com 2026-11-19 ---
-tkww.hk
 
 # --- link-crawl:talkingdata.com 2026-11-19 ---
 
@@ -383,85 +285,46 @@ tao.co
 # --- link-crawl:tapd.cn 2026-11-19 ---
 
 # --- link-crawl:tcl.com 2026-11-19 ---
-trustarc.com
-klaviyo.com
 shopifysvc.com
-pinterest.com
 
 # --- link-crawl:tech.gov.sg 2026-11-19 ---
-myworkdayjobs.com
 
 # --- link-crawl:technews.tw 2026-11-19 ---
-w.org
-flipboard.com
-feedly.com
 
 # --- link-crawl:temu.com 2026-11-19 ---
 kwcdn.com
 
 # --- link-crawl:tencentvideo.com 2026-11-19 ---
-abovedomains.com
 
 # --- link-crawl:tenda.com.cn 2026-11-19 ---
 
 # --- link-crawl:tgbus.com 2026-11-19 ---
-gusaifei.com
 
 # --- link-crawl:thecorner.com.cn 2026-11-19 ---
-thecorner.com
-cloudinary.com
 
 # --- link-crawl:thenewslens.com 2026-11-19 ---
-chtf.org.tw
-inkmaginecms.com
-smartocto.com
-tnlmediagene.com
-tnlmedia.com
-ctbcantidrug.org
-skimresources.com
 
 # --- link-crawl:tianjimedia.com 2026-11-19 ---
 
 # --- link-crawl:tibettravel.org 2026-11-19 ---
 wistia.net
-lonelyplanet.com
-tripadvisor.com
-forbes.com
-huffingtonpost.com
-onestep4ward.com
-roughguides.com
-tibetway.com
-tibetrundreisen.com
-travelchinaguide.com
-trustpilot.com
 
 # --- link-crawl:tieyou.com 2026-11-19 ---
 haiyunx.com
 tulaoshi.com
 hc360.com
 99114.com
-che.com
-keyunzhan.com
 lvping.com
-yododo.com
-mipang.com
-tech-food.com
 mtv123.com
-huochepiao.com
 
 # --- link-crawl:tiktok.com 2026-11-19 ---
 tiktokcdn-us.com
 
 # --- link-crawl:timescar.jp 2026-11-19 ---
-bedore.jp
-btimes.jp
 timespay.jp
 park24.co.jp
 
 # --- link-crawl:tiseagles.cn 2026-11-19 ---
-usefathom.com
-lifeplusworldwide.com
-cognia.org
 
 # --- link-crawl:tistory.com 2026-11-19 ---
 
@@ -469,36 +332,17 @@ cognia.org
 naverncp.com
 
 # --- link-crawl:tmtpost.com 2026-11-19 ---
-chaindd.online
-medium.com
 
 # --- link-crawl:todayonline.com 2026-11-19 ---
-mediacorp.sg
-vulnerability-disclosure.com
-addtoany.com
-embed.ly
 
 # --- link-crawl:tokyo-np.co.jp 2026-11-19 ---
-adingo.jp
-topmuseum.jp
 tokyo-np.jp
-chunichi.co.jp
-47news.jp
-dragons.jp
 unitag.jp
 opecloud.com
 
 # --- link-crawl:tongji-hospital.com 2026-11-19 ---
-adobe.com
 
 # --- link-crawl:wellaprofessionals.cn 2026-11-19 ---
-wella.co.jp
-wella.com
-bynder.com
-professionalstore.com
-wellacompany.com
-salonprofessional.pl
-wellaprofessionals.cz
 
 # --- ip-neighbor:183.194.243.128 2026-11-19 ---
 
@@ -514,7 +358,6 @@ kstv.com
 # --- ip-neighbor:202.130.245.42 2026-11-19 ---
 
 # --- ip-neighbor:103.151.151.134 2026-11-19 ---
-biliintl.com
 
 # --- ip-neighbor:122.14.229.128 2026-11-19 ---
 
@@ -529,9 +372,6 @@ hujing-dme.com
 # --- link-crawl:10jqka.com.cn 2026-11-19 ---
 
 # --- link-crawl:1111.com.tw 2026-11-19 ---
-technice.com.tw
-1111opt.com.tw
-yesing.com
 
 # --- link-crawl:120ask.com 2026-11-19 ---
 
@@ -540,7 +380,6 @@ yesing.com
 # --- link-crawl:1234567.com.cn 2026-11-19 ---
 
 # --- link-crawl:126.net 2026-11-19 ---
-gcs-web.com
 
 # --- link-crawl:163.net 2026-11-19 ---
 
@@ -552,24 +391,17 @@ gcs-web.com
 mochiwang.com
 
 # --- link-crawl:17u.cn 2026-11-19 ---
-hopegoo.com
-cdyou.net
 ctcnn.com
-youbian.com
 
 # --- link-crawl:18.com.cn 2026-11-19 ---
 
 # --- link-crawl:2144.cn 2026-11-19 ---
-07073.com
 eeyy.com
-wanga.me
 265g.com
-kanjuqing.com
 
 # --- link-crawl:21jingji.com 2026-11-19 ---
 
 # --- link-crawl:22.cn 2026-11-19 ---
-maxcdn.com
 
 # --- link-crawl:2345.com 2026-11-19 ---
 rcwl.com
@@ -587,30 +419,22 @@ keanwork.com
 
 # --- link-crawl:361sport.com 2026-11-19 ---
 convbox.ai
-freshworks.com
-goaffpro.app
 
 # --- link-crawl:37wan.com 2026-11-19 ---
 qqtn.com
 
 # --- link-crawl:39.net 2026-11-19 ---
-39health.com.tw
-ilsichina.org
 
 # --- link-crawl:3dmgame.com 2026-11-19 ---
-steampowered.com
 steamstatic.com
 
 # --- link-crawl:3hk.hk 2026-11-19 ---
 
 # --- link-crawl:4.cn 2026-11-19 ---
-domaining.com
 
 # --- link-crawl:4399.com 2026-11-19 ---
 
 # --- link-crawl:518.com.tw 2026-11-19 ---
-ieye.cc
-dunsregistered.com
 
 # --- link-crawl:56.com 2026-11-19 ---
 
@@ -623,26 +447,13 @@ dunsregistered.com
 # --- link-crawl:7k7k.com 2026-11-19 ---
 
 # --- link-crawl:8world.com 2026-11-19 ---
-mewatch.sg
-melisten.sg
-omny.fm
-beyondwords.io
 
 # --- link-crawl:9377.com 2026-11-19 ---
 9377d.com
 
 # --- link-crawl:95566.com 2026-11-19 ---
-godaddy.com
-gkj.com
 
 # --- link-crawl:99.co 2026-11-19 ---
-srx.com.sg
-prismic.io
-cloudflareinsights.com
-segment.com
-clevertap.com
-rumah123.com
-theasianparent.com
 
 # --- link-crawl:9game.cn 2026-11-19 ---
 kalebooster.com
@@ -661,12 +472,10 @@ kalebooster.com
 
 # --- link-crawl:aicoin.com 2026-11-19 ---
 aicoinstorge.com
-discord.gg
 
 # --- link-crawl:aizhan.com 2026-11-19 ---
 
 # --- link-crawl:aleenote.cn 2026-11-19 ---
-polyfill-fastly.io
 
 # --- link-crawl:ali213.net 2026-11-19 ---
 ali213.hk
@@ -676,39 +485,20 @@ ali213.hk
 # --- link-crawl:alinotes.cn 2026-11-19 ---
 
 # --- link-crawl:alipayhk.com 2026-11-19 ---
-seedfoundation.hk
-alipayhk.co
 
 # --- link-crawl:alipayplus.com 2026-11-19 ---
-worldfirst.com
 
 # --- link-crawl:aliyun.com 2026-11-19 ---
-qwenwork.ai
-discord.com
 
 # --- link-crawl:amazon.cn 2026-11-19 ---
 ssl-images-amazon.com
 
 # --- link-crawl:ameba.jp 2026-11-19 ---
-dokusho-ojikan.jp
 amca.jp
-syapp.jp
-r25.jp
-winticket.jp
-ameblo.jp
-d-money.jp
-pigg-party.com
 pigg-u.com
-abema.tv
-awa.fm
-amebaownd.com
 
 # --- link-crawl:ana.co.jp 2026-11-19 ---
-astyle.jp
 yimg.jp
-abc.jp
-chooose.today
-staralliance.com
 tiqcdn.com
 
 # --- link-crawl:angelgroup.com.cn 2026-11-19 ---
@@ -716,20 +506,9 @@ tiqcdn.com
 # --- link-crawl:anjuke.com 2026-11-19 ---
 
 # --- link-crawl:ant.design 2026-11-19 ---
-eggjs.org
-youmind.com
-tractian.com
-lobehub.com
-coderabbit.ai
-umijs.org
-stackoverflow.com
-antv.vision
 
 # --- link-crawl:anta.com 2026-11-19 ---
-addevent.com
 gorgias.chat
-9gtb.com
-gorgias.help
 
 # --- link-crawl:aoyou.com 2026-11-19 ---
 cytsbiz.com
@@ -740,182 +519,105 @@ fpwap.com
 romzhijia.net
 bkill.com
 orsoon.com
-40407.com
 9u8u.com
-hdpfans.com
-gezila.com
 973.com
 
 # --- link-crawl:asahi.com 2026-11-19 ---
-asahicom.jp
-cnn.co.jp
-huffingtonpost.jp
-gakujo.ne.jp
-oshihaku.jp
-cxense.com
-outbrain.com
 ytimg.com
-cnet.com
-buzzfeed.com
-moov.ooo
-asahi-mullion.com
-kojinren.com
 
 # --- link-crawl:asus.com 2026-11-19 ---
-asus.click
 
 # --- link-crawl:au.com 2026-11-19 ---
-auone.jp
-sportsbull.jp
-povo.jp
-ponta-pharmacy.com
-go.link
 
 # --- link-crawl:auction.co.kr 2026-11-19 ---
 
 # --- link-crawl:autohome.com.cn 2026-11-19 ---
-athmapp.com
 265.com
 
 # --- link-crawl:baishancloud.com 2026-11-19 ---
 thefastimg.com
-edgenext.com
 
 # --- link-crawl:baixing.com 2026-11-19 ---
 
 # --- link-crawl:band.us 2026-11-19 ---
 
 # --- link-crawl:bandainamco.co.jp 2026-11-19 ---
-sunrise-inc.co.jp
 
 # --- link-crawl:baomihua.com 2026-11-19 ---
 
 # --- link-crawl:beisen.com 2026-11-19 ---
 
 # --- link-crawl:benefitcosmetics.com.cn 2026-11-19 ---
-benefitcosmetics.com
-ketchcdn.com
-dynamicyield.com
-freecaster.com
-benefitbrows.com
-cquotient.com
 
 # --- link-crawl:benlai.com 2026-11-19 ---
 
 # --- link-crawl:bfsu.edu.cn 2026-11-19 ---
 
 # --- link-crawl:bhc.co.kr 2026-11-19 ---
-abr.ge
 
 # --- link-crawl:bilibili.tv 2026-11-19 ---
 bstarstatic.com
 
 # --- link-crawl:bing.com.cn 2026-11-19 ---
-msn.com
-outlook.com
-microsoft365.com
-onenote.com
-office.com
-live.com
 
 # --- link-crawl:bit.edu.cn 2026-11-19 ---
 
 # --- link-crawl:bitauto.com 2026-11-19 ---
-bitauto.hk
-bitauto.my
 
 # --- link-crawl:bjnews.com.cn 2026-11-19 ---
 
 # --- link-crawl:bnext.com.tw 2026-11-19 ---
-bnextmedia.com.tw
 hicloud.net.tw
 learnin.tw
-futurecommerce.tw
-meettaipei.tw
-managertoday.com.tw
-shoppingdesign.com.tw
-meetgreatersouth.tw
-bhuntr.com
-shopbnextmedia.com
 
 # --- link-crawl:boloni.com.cn 2026-11-19 ---
 
 # --- link-crawl:bona.com 2026-11-19 ---
-cookiebot.com
 
 # --- link-crawl:bookschina.com 2026-11-19 ---
 
 # --- link-crawl:bosideng.com 2026-11-19 ---
 
 # --- link-crawl:bthotels.com 2026-11-19 ---
-hostinger.com
-icann.org
-domainagents.com
-mintsnuffsecure.com
-vimeo.com
-preroll.com
-vibe.co
-amzn.to
-purechat.com
 
 # --- link-crawl:btime.com 2026-11-19 ---
 
 # --- link-crawl:businesstoday.com.tw 2026-11-19 ---
-compass-fit.jp
-tenmax.io
-btoday.cc
-supr.link
-page.link
 
 # --- link-crawl:businessweekly.com.tw 2026-11-19 ---
-nginx.org
-nginx.com
 
 # --- link-crawl:bytedance.com 2026-11-19 ---
 feishucdn.com
-joinbytedance.com
 
 # --- link-crawl:cac.gov.cn 2026-11-19 ---
 
 # --- link-crawl:cae.cn 2026-11-19 ---
 
 # --- link-crawl:caixin.com 2026-11-19 ---
-sports-idea.com
-caixinglobal.com
-woodpeckerfoundation.org
 wusuobuneng.com
 
 # --- link-crawl:canon.jp 2026-11-19 ---
 jp.canon
-global.canon
 
 # --- link-crawl:caocao.com.cn 2026-11-19 ---
 
 # --- link-crawl:capcut.com 2026-11-19 ---
 capcutcdn-us.com
-pippit.ai
 ibytedtos.com
 
 # --- link-crawl:capitalonline.net 2026-11-19 ---
-cdsglobalcloud.com
 
 # --- link-crawl:cas.cn 2026-11-19 ---
 
 # --- link-crawl:cathaybk.com.tw 2026-11-19 ---
-cathay-cube.com.tw
 
 # --- link-crawl:cathaypacific.com 2026-11-19 ---
-branch.io
-queue-it.net
-asiamiles.com
-formstack.com
 
 # --- link-crawl:catl.com 2026-11-19 ---
 
 # --- link-crawl:cctv.com 2026-11-19 ---
 
 # --- link-crawl:ccwu.cc 2026-11-19 ---
-dnshe.com
 
 # --- link-crawl:cdnaaa.com 2026-11-19 ---
 7moor-fs1.com
@@ -925,112 +627,60 @@ dnshe.com
 # --- link-crawl:cfund.com.cn 2026-11-19 ---
 
 # --- link-crawl:cgtn.com 2026-11-19 ---
-quora.com
 
 # --- link-crawl:chando.com.cn 2026-11-19 ---
 
 # --- link-crawl:changba.com 2026-11-19 ---
 changbaimg.com
-windowsphone.com
 
 # --- link-crawl:changhong.com 2026-11-19 ---
 kydls.com
 
 # --- link-crawl:changiairport.com 2026-11-19 ---
-jewelchangiairport.com
-crowneplaza.com
-yotelair.com
-ishopchangi.com
-worldairportsurvey.com
-scene7.com
 
 # --- link-crawl:changyou.com 2026-11-19 ---
 
 # --- link-crawl:channelnewsasia.com 2026-11-19 ---
-jsdeliver.net
-cna.id
 
 # --- link-crawl:china.com.cn 2026-11-19 ---
 
 # --- link-crawl:chinabyte.com 2026-11-19 ---
 
 # --- link-crawl:chinacache.com 2026-11-19 ---
-24-astute.com
 hs-scripts.com
 
 # --- link-crawl:chinadaily.com.cn 2026-11-19 ---
-chinadailyasia.com
-chinadailyhk.com
-dknews.kz
-thedailycpec.com
-newsvoice.se
-prensa-latina.cu
 
 # --- link-crawl:chinahighlights.com 2026-11-19 ---
-chinahighlights.jp
 japanhighlights.com
 highlightstravel.com
-trustindex.io
-worldtravelawards.com
-pata.org
-cnn.com
-bbc.com
-nytimes.com
-australiangeographic.com.au
-timeoutdubai.com
-responsibletravel.com
-travelstride.com
 thailandhighlights.com
-chinahighlightstravel.de
-chinahighlights.fr
-chinahighlights.es
-chinahighlights.it
-chinahighlights.ru
 
 # --- link-crawl:chinasilk.com 2026-11-19 ---
 
 # --- link-crawl:chinaso.com 2026-11-19 ---
 
 # --- link-crawl:chinatimes.com 2026-11-19 ---
-captureapp.xyz
-forms.gle
-reurl.cc
 
 # --- link-crawl:chinatour.com 2026-11-19 ---
-canvasjs.com
-tumblr.com
 
 # --- link-crawl:chinaz.com 2026-11-19 ---
-wenku365.com
 
 # --- link-crawl:chosun.com 2026-11-19 ---
-evgnet.com
-claude.ai
 
 # --- link-crawl:chowtaifook.com 2026-11-19 ---
-heartsonfire.hk
-rolex.com
-ctfjewellerygroup.com
 
 # --- link-crawl:chuangkit.com 2026-11-19 ---
-ahrefs.com
 
 # --- link-crawl:chunmi.com 2026-11-19 ---
 
 # --- link-crawl:citibank.com.hk 2026-11-19 ---
 
 # --- link-crawl:city.sapporo.jp 2026-11-19 ---
-readspeaker.com
-sapporo.travel
 gijiroku.com
 
 # --- link-crawl:city.yokohama.lg.jp 2026-11-19 ---
-expo2027yokohama.or.jp
-furusato-yokohama.jp
 yokohama.jp
-tsutaeru.cloud
-artnavi.yokohama
-seiwarea.com
 
 # --- link-crawl:cloud.189.cn 2026-11-19 ---
 
@@ -1041,9 +691,6 @@ seiwarea.com
 # --- link-crawl:cmfchina.com 2026-11-19 ---
 
 # --- link-crawl:cna.com.tw 2026-11-19 ---
-google.com.tw
-focustaiwan.tw
-newsworld.com.tw
 
 # --- link-crawl:cnblogs.com 2026-11-19 ---
 
@@ -1055,76 +702,38 @@ fjta.com
 # --- link-crawl:cnr.cn 2026-11-19 ---
 
 # --- link-crawl:cnyes.com 2026-11-19 ---
-anuegroup.com.tw
-anuesec.com
-cnyes.cool
-litv.tv
 
 # --- link-crawl:coding.net 2026-11-19 ---
 
 # --- link-crawl:comfortdelgro.com 2026-11-19 ---
-cloudflarestream.com
 
 # --- link-crawl:comic.qq.com 2026-11-19 ---
 
 # --- link-crawl:costco.com.tw 2026-11-19 ---
-costco.co.jp
-costco.co.kr
-contentstack.com
-costco.com.au
-costco.ca
-costco.fr
-costco.is
-costco.es
-costco.se
-costco.co.uk
-costco.com
 
 # --- link-crawl:cotaiwaterjet.com 2026-11-19 ---
-tripadvisor.co.uk
-marinabaysands.com
 
 # --- link-crawl:cpttm.org.mo 2026-11-19 ---
-gs1mo.org
-mz-lab.com
 
 # --- link-crawl:cqu.edu.cn 2026-11-19 ---
 
 # --- link-crawl:cqvip.com 2026-11-19 ---
 
 # --- link-crawl:cri.cn 2026-11-19 ---
-gbtimes.com
 
 # --- link-crawl:crrc.com.cn 2026-11-19 ---
-who.int
 
 # --- link-crawl:cs.com.cn 2026-11-19 ---
 
 # --- link-crawl:cscss.com.cn 2026-11-19 ---
-qahe.org
 
 # --- link-crawl:csl.com.hk 2026-11-19 ---
-cyberdefender.hk
-mewe.com
 
 # --- link-crawl:csu.edu.cn 2026-11-19 ---
-harvard.edu
-yale.edu
 
 # --- link-crawl:ctgoodjobs.hk 2026-11-19 ---
-caringcompany.org.hk
 
 # --- link-crawl:ctitv.com.tw 2026-11-19 ---
-ctinews.com
-loveparents.org
-dailymotion.com
-melbetzerkalo-new.ru
-1xbet-international.net
-1xbetplay.live
-gamminators.com
-wtf55.online
-aviator-online.co
-islakdonerturkiye.com
 
 # --- link-crawl:ctrip.com 2026-11-19 ---
 tripcdn.com
@@ -1134,90 +743,51 @@ tripcdn.com
 # --- link-crawl:ctyun.cn 2026-11-19 ---
 
 # --- link-crawl:cuhkmc.hk 2026-11-19 ---
-wa.me
-sharepoint.com
 
 # --- link-crawl:cumt.edu.cn 2026-11-19 ---
 
 # --- link-crawl:czbank.com 2026-11-19 ---
 
 # --- link-crawl:daangn.com 2026-11-19 ---
-karrotmarket.com
 gcp-karroter.net
-krrt.io
-daangnpay.com
 
 # --- link-crawl:dahongpao.com.cn 2026-11-19 ---
 
 # --- link-crawl:danawa.com 2026-11-19 ---
-etlandmall.co.kr
-enuri.com
-plto.com
 danuri.io
-ohou.se
-tstation.com
-dongwonmall.com
-lottemartzetta.com
-halfclub.com
 
 # --- link-crawl:dangdang.com 2026-11-19 ---
 
 # --- link-crawl:daohang.com 2026-11-19 ---
-archive.org
 
 # --- link-crawl:daoxiangcun.com 2026-11-19 ---
 
 # --- link-crawl:dbs.com.hk 2026-11-19 ---
-dbs.com
-dbsvonline.com
 
 # --- link-crawl:dcinside.com 2026-11-19 ---
 
 # --- link-crawl:define.com.cn 2026-11-19 ---
-atom.com
-dnjournal.com
 
 # --- link-crawl:dict.cn 2026-11-19 ---
-d-adasia.com
-rubiconproject.com
 
 # --- link-crawl:didialift.com 2026-11-19 ---
 
 # --- link-crawl:diditaxi.com.cn 2026-11-19 ---
 
 # --- link-crawl:digital.go.jp 2026-11-19 ---
-note.jp
-gbiz-id.go.jp
-p-portal.go.jp
 
 # --- link-crawl:directel.com.mo 2026-11-19 ---
 
 # --- link-crawl:directhr.cn 2026-11-19 ---
-directhr.de
-directhrthailand.com
-directhrvietnam.com
-spotify.com
-php.net
 
 # --- link-crawl:dmm.com 2026-11-19 ---
-royal-catch.jp
-p-smith.com
-dmm-extension.com
-navismithapis-cdn.com
-tossy.com
-kariyushi-aquarium.com
 mycalinks.io
-imgix.net
-dmm-corp.com
 
 # --- link-crawl:dnf.qq.com 2026-11-19 ---
-abstractfonts.com
 
 # --- link-crawl:dns.com.cn 2026-11-19 ---
-browsehappy.com
 
 # --- link-crawl:dns.la 2026-11-19 ---
-sudun.com
 
 # --- link-crawl:doc88.com 2026-11-19 ---
 
@@ -1232,38 +802,17 @@ bytetos.com
 bytescm.com
 
 # --- link-crawl:doosan.com 2026-11-19 ---
-hancomm.co.kr
-doosanenerbility.com
-doosanbobcat.com
-doosanmottrol.com
-doosan-iv.com
-doosanfuelcell.com
-doosanrobotics.com
-doosanmobility.com
-hyaxiom.com
-oricom.com
-doosanbears.com
-doosancuvex.com
-doosanelectronics.com
 doosanfuelcellpower.com
-doosandigitalinnovation.com
-doota-mall.com
-yonkang.org
-doosanartcenter.com
 
 # --- link-crawl:douban.com 2026-11-19 ---
 doubanio.com
 
 # --- link-crawl:douyu.com 2026-11-19 ---
-mozilla.org
 
 # --- link-crawl:drivergenius.com 2026-11-19 ---
 dasuancai.com
 xiazaiba.com
-cnitonline.com
 9553.com
-xitongcheng.com
-zhuantilan.com
 
 # --- link-crawl:duokan.com 2026-11-19 ---
 
@@ -1271,7 +820,6 @@ zhuantilan.com
 
 # --- link-crawl:dzwww.com 2026-11-19 ---
 xihaiannews.com
-jiaodong.net
 
 # --- link-crawl:eastday.com 2026-11-19 ---
 shanghai-taiwan.org
@@ -1279,44 +827,24 @@ shanghai-taiwan.org
 # --- link-crawl:eb.com.cn 2026-11-19 ---
 
 # --- link-crawl:ecovacs.com 2026-11-19 ---
-ecovacscommercial.com
-userway.org
 
 # --- link-crawl:edaily.co.kr 2026-11-19 ---
 
 # --- link-crawl:ele.to 2026-11-19 ---
 
 # --- link-crawl:electrolux.com.cn 2026-11-19 ---
-electrolux.com.sg
-electroluxgroup.com
-electrolux.com
 
 # --- link-crawl:elong.com 2026-11-19 ---
-norton.com
 
 # --- link-crawl:emerson.com.cn 2026-11-19 ---
-emerson.co.jp
-emerson.kr
-emerson.com
-on24.com
-pharmamanufacturing.com
-emersonautomationexperts.com
-emersonexchange365.com
-oraclecloud.com
 
 # --- link-crawl:ename.net 2026-11-19 ---
 
 # --- link-crawl:enorth.com.cn 2026-11-19 ---
 
 # --- link-crawl:eposcard.co.jp 2026-11-19 ---
-0101.co.jp
 
 # --- link-crawl:esdlife.com 2026-11-19 ---
-taleo.net
-healthyd.com
-welloft.com
-furmomo.com
-everjoyclub.com
 
 # --- link-crawl:etao.com 2026-11-19 ---
 
@@ -1326,31 +854,16 @@ everjoyclub.com
 cacafly.net
 
 # --- link-crawl:eztravel.com.tw 2026-11-19 ---
-cdn-eztravel.com.tw
-join-eztravel.com
 
 # --- link-crawl:fairprice.com.sg 2026-11-19 ---
-nedigital.sg
-fairpricegroup.com.sg
-link.sg
-ntucenterprise.sg
 o-s.io
 
 # --- link-crawl:family.com.tw 2026-11-19 ---
-famiport.com.tw
-famipets.tw
-famifun.com.tw
-bbqchicken.com.tw
-ootoya.com.tw
-fopi.com.tw
 
 # --- link-crawl:familydoctor.com.cn 2026-11-19 ---
 gucheng.com
-hegd.com
-gzsysxh.com
 jianfei.com
 izhufu.com
-zhzyw.org
 jiankang.com
 
 # --- link-crawl:fang.com 2026-11-19 ---
@@ -1359,42 +872,23 @@ jiankang.com
 
 # --- link-crawl:feishu.cn 2026-11-19 ---
 larksuitecdn.com
-en25.com
-intercom.io
 
 # --- link-crawl:fengniao.com 2026-11-19 ---
 
 # --- link-crawl:fg001.com 2026-11-19 ---
-dudusou.com
-waasoo.com
 allyes.com
-zaobao.com
-muzhiwan.com
-nba.com
-taodangpu.com
-needahand.org
-happy8.com
-yykc.com
-yymp3.com
-7pk.com
 huacolor.com
-gmail.com
 55bbs.com
 kaixin001.com
-123kmm.com
 shijue.me
 xungou.com
 
 # --- link-crawl:fh21.com.cn 2026-11-19 ---
-fh21health.com.tw
 fh21static.com
 
 # --- link-crawl:fiberhome.com 2026-11-19 ---
 
 # --- link-crawl:fiyta.com 2026-11-19 ---
-506.io
-judge.me
-xcottons.com
 
 # --- link-crawl:fjsen.com 2026-11-19 ---
 fjgb.com
@@ -1403,16 +897,10 @@ dnxf.com
 # --- link-crawl:flyme.cn 2026-11-19 ---
 
 # --- link-crawl:foodpanda.com.tw 2026-11-19 ---
-foodora.com
-deliveryhero.io
-dhmedia.io
 
 # --- link-crawl:ford.com.cn 2026-11-19 ---
-ford.com
 
 # --- link-crawl:forever21.cn 2026-11-19 ---
-config-security.com
-kmail-lists.com
 
 # --- link-crawl:forgame.com 2026-11-19 ---
 
@@ -1421,13 +909,6 @@ zencdn.net
 fotileglobal.com
 
 # --- link-crawl:ftv.com.tw 2026-11-19 ---
-ftvnews.com.tw
-pure17go.com.tw
-tvt.com.tw
-ftvmall.com.tw
-edtech.tw
-4gtv.tv
-amazing-pingtung.com
 
 # --- link-crawl:fudan.edu.cn 2026-11-19 ---
 age06.com
@@ -1437,7 +918,6 @@ age06.com
 # --- link-crawl:fun.tv 2026-11-19 ---
 
 # --- link-crawl:gac.com.cn 2026-11-19 ---
-gacsrilanka.com
 
 # --- link-crawl:galaxyentertainment.com 2026-11-19 ---
 
@@ -1445,18 +925,13 @@ gacsrilanka.com
 
 # --- link-crawl:gamersky.com 2026-11-19 ---
 gamersky.hk
-playdestinyrising.com
 
 # --- link-crawl:geekpark.net 2026-11-19 ---
 
 # --- link-crawl:geetest.com 2026-11-19 ---
-dribbble.com
-figma.com
 
 # --- link-crawl:gg.go.kr 2026-11-19 ---
-recovery-hospital.or.kr
 pass.or.kr
-president.go.kr
 
 # --- link-crawl:gitcode.com 2026-11-19 ---
 
@@ -1465,9 +940,6 @@ president.go.kr
 # --- link-crawl:gitee.com 2026-11-19 ---
 
 # --- link-crawl:gleneagles.hk 2026-11-19 ---
-gleneagles-healthcare.com.hk
-parkwaylabservices.hk
-ihhhealthcare.com
 
 # --- link-crawl:gmw.cn 2026-11-19 ---
 
@@ -1478,11 +950,8 @@ ihhhealthcare.com
 # --- link-crawl:gotion.com.cn 2026-11-19 ---
 
 # --- link-crawl:gov.mo 2026-11-19 ---
-wh.mo
 
 # --- link-crawl:grab.com 2026-11-19 ---
-grab.careers
-oxfordeconomics.com
 
 # --- link-crawl:greatwall.com.cn 2026-11-19 ---
 
@@ -1490,107 +959,44 @@ oxfordeconomics.com
 
 # --- link-crawl:guokr.com 2026-11-19 ---
 pensieve.chat
-ravenjs.com
 
 # --- link-crawl:gwangju.go.kr 2026-11-19 ---
-gjyouthcenter.kr
 creativekorea.or.kr
-518.org
 
 # --- link-crawl:haier.com 2026-11-19 ---
-haier.com.au
-haier-europe.com
-haierhvac.eu
-haierappliances.com
 
 # --- link-crawl:hanabank.com 2026-11-19 ---
 recruiter.co.kr
-hanamembership.com
-bsigroup.com
-1qbank.com
 
 # --- link-crawl:hangseng.com 2026-11-19 ---
-hsbc.com
-appdynamics.com
 
 # --- link-crawl:hanjin.com 2026-11-19 ---
-hanjinoneclick.co.kr
-hanjinkal.co.kr
-kas.co.kr
-hoottown.com
-k-fashionswoop.com
-pctc21.com
-jinair.com
-ehanex.com
-ehanexmall.com
 
 # --- link-crawl:hankyu-travel.com 2026-11-19 ---
-skygate.co.jp
-stclab.com
 
 # --- link-crawl:hankyung.com 2026-11-19 ---
-artetv.co.kr
-fortunehills.co.kr
-aiceltech.com
-bloomingbit.io
 
 # --- link-crawl:harvest.com.cn 2026-11-19 ---
-minshuo.net
 
 # --- link-crawl:hatena.ne.jp 2026-11-19 ---
-nicovideo.jp
-kurasushi.co.jp
-news.jp
-gqjapan.jp
-itmedia.co.jp
-classmethod.jp
-hatelabo.jp
-rakuten-sec.co.jp
-hatenacorp.jp
-soredoko.jp
-kyash.co
-gigazine.net
-togetter.com
-livedoor.com
-nikkansports.com
-zenn.dev
-imaoto.com
-washilog.com
-web.nhk
-yapcjapan.org
-fatenumberfor.com
-sakuyaoi.com
-cozy-nest.net
 
 # --- link-crawl:hbbank.com.cn 2026-11-19 ---
 
 # --- link-crawl:hexun.com 2026-11-19 ---
 
 # --- link-crawl:hinet.net 2026-11-19 ---
-cht.tw
-ttida.org.tw
 
 # --- link-crawl:hinews.cn 2026-11-19 ---
 
 # --- link-crawl:hitachi.co.jp 2026-11-19 ---
-hitachi-ch.co.jp
-hitachi-ip.co.jp
-hitachi-gls.co.jp
-hbs.co.jp
 
 # --- link-crawl:hkapa.edu 2026-11-19 ---
 
 # --- link-crawl:hkct.edu.hk 2026-11-19 ---
-hkctpts.edu.hk
-hkctsvt.edu.hk
-hkctdae.edu.hk
-hkctdyj.edu.hk
 
 # --- link-crawl:hkexpress.com 2026-11-19 ---
-axa.com.hk
 
 # --- link-crawl:hkolympic.org 2026-11-19 ---
-fila.com.hk
 
 # --- link-crawl:hktvmall.com 2026-11-19 ---
 
@@ -1612,24 +1018,16 @@ homeplus.kr
 # --- link-crawl:hust.edu.cn 2026-11-19 ---
 
 # --- link-crawl:icook.tw 2026-11-19 ---
-igood.tw
-roomie.tw
-businessinsider.tw
 
 # --- link-crawl:ifanr.com 2026-11-19 ---
 
 # --- link-crawl:ifoodie.tw 2026-11-19 ---
-banbi.tw
-blogspot.tw
 
 # --- link-crawl:ilovegoogle.cn 2026-11-19 ---
 
 # --- link-crawl:incheon.go.kr 2026-11-19 ---
-incheonmarathon.or.kr
-incheonoriginal.kr
 
 # --- link-crawl:incheonairport.kr 2026-11-19 ---
-hosting.kr
 
 # --- link-crawl:inspur.com 2026-11-19 ---
 
@@ -1646,11 +1044,6 @@ hosting.kr
 # --- link-crawl:jac.com.cn 2026-11-19 ---
 
 # --- link-crawl:japan.go.jp 2026-11-19 ---
-jnto.go.jp
-bousai.go.jp
-fdma.go.jp
-e-stat.go.jp
-japaneselawtranslation.go.jp
 
 # --- link-crawl:jd.hk 2026-11-19 ---
 
@@ -1663,43 +1056,30 @@ japaneselawtranslation.go.jp
 # --- link-crawl:jprs.jp 2026-11-19 ---
 
 # --- link-crawl:jr-central.co.jp 2026-11-19 ---
-expy.jp
 
 # --- link-crawl:jrj.com.cn 2026-11-19 ---
 
 # --- link-crawl:jtb.co.jp 2026-11-19 ---
-aplus.co.jp
-jtbcorp.jp
 
 # --- link-crawl:jtbc.co.kr 2026-11-19 ---
 
 # --- link-crawl:kbcard.com 2026-11-19 ---
-kbam.co.kr
-kbcapital.co.kr
-kds.co.kr
 
 # --- link-crawl:kcar.com 2026-11-19 ---
-dmcmedia.co.kr
 onetag.co.kr
 
 # --- link-crawl:kddi.com 2026-11-19 ---
-j-wave.co.jp
-syncsearch.jp
 
 # --- link-crawl:kimi.com 2026-11-19 ---
 
 # --- link-crawl:kisa.or.kr 2026-11-19 ---
-event-us.kr
 
 # --- link-crawl:kist.re.kr 2026-11-19 ---
 zinemoa.co.kr
-hongneung.re.kr
 
 # --- link-crawl:kongfz.com 2026-11-19 ---
 
 # --- link-crawl:korea.kr 2026-11-19 ---
-livere.co.kr
-aichallenge4all.or.kr
 
 # --- link-crawl:kostat.go.kr 2026-11-19 ---
 
@@ -1714,14 +1094,7 @@ aichallenge4all.or.kr
 # --- link-crawl:lexin.com 2026-11-19 ---
 
 # --- link-crawl:lg.co.kr 2026-11-19 ---
-siliconworks.co.kr
-lghausys.co.kr
-uplus.co.kr
-lgcns.co.kr
-kbl.or.kr
-lg.or.kr
 lgsh.co.kr
-lgblog.co.kr
 
 # --- link-crawl:lge.co.kr 2026-11-19 ---
 
@@ -1730,34 +1103,22 @@ lgblog.co.kr
 # --- link-crawl:lining.com 2026-11-19 ---
 
 # --- link-crawl:ln.edu.hk 2026-11-19 ---
-rgcgateway.hk
-digital-accessibility.hk
 
 # --- link-crawl:ludashi.com 2026-11-19 ---
 
 # --- link-crawl:luyuan.cn 2026-11-19 ---
 
 # --- link-crawl:macaonews.org 2026-11-19 ---
-thebay.mo
 
 # --- link-crawl:mainichi.jp 2026-11-19 ---
-webpush.jp
-mainichi.co.jp
-meijinsen.jp
-tanosenior.jp
 
 # --- link-crawl:mama.cn 2026-11-19 ---
 
 # --- link-crawl:mcdonalds.co.jp 2026-11-19 ---
-mcd-holdings.co.jp
 
 # --- link-crawl:mee.gov.cn 2026-11-19 ---
 
 # --- link-crawl:megabank.com.tw 2026-11-19 ---
-megaholdings.com.tw
-emega.com.tw
-megabills.com.tw
-megacharity.org.tw
 
 # --- link-crawl:meitu.com 2026-11-19 ---
 
@@ -1774,20 +1135,16 @@ megacharity.org.tw
 # --- link-crawl:minimaxi.com 2026-11-19 ---
 
 # --- link-crawl:mirrormedia.mg 2026-11-19 ---
-readr.tw
 
 # --- link-crawl:mizuho.co.jp 2026-11-19 ---
 
 # --- link-crawl:mk.co.kr 2026-11-19 ---
-tripplus.co.kr
 
 # --- link-crawl:mnews.tw 2026-11-19 ---
-oen.tw
 
 # --- link-crawl:modao.cc 2026-11-19 ---
 
 # --- link-crawl:moef.go.kr 2026-11-19 ---
-kpfis.or.kr
 
 # --- link-crawl:mohw.go.kr 2026-11-19 ---
 hrc.kr
@@ -1799,9 +1156,6 @@ gdoc.go.kr
 
 # --- link-crawl:mt.co.kr 2026-11-19 ---
 mtgroup.kr
-unicornfactory.co.kr
-mtcorp.co.kr
-ssukssak.co.kr
 
 # --- link-crawl:mwr.gov.cn 2026-11-19 ---
 
@@ -1810,115 +1164,30 @@ ssukssak.co.kr
 # --- link-crawl:mydrivers.com 2026-11-19 ---
 
 # --- link-crawl:mylink.com.tw 2026-11-19 ---
-ebc.net.tw
-enews.com.tw
-taronews.tw
-ithome.com.tw
-mymusic.net.tw
-cts.com.tw
-garageplay.tw
-linetv.tw
-friday.tw
-gacc.org.tw
-agentm.tw
-obdesign.com.tw
-sogi.com.tw
-findprice.com.tw
-ezprice.com.tw
-goodlife.tw
-lativ.com.tw
-momomall.com.tw
-pazzo.com.tw
-wonderfulfood.com.tw
-popdaily.com.tw
-parenting.com.tw
-life.com.tw
-u-car.com.tw
-mamibuy.com.tw
-apk.tw
-vogue.com.tw
-gq.com.tw
-commonhealth.com.tw
-cutaway.com.tw
-colatour.com.tw
-fashionguide.com.tw
-s3.com.tw
-marieclaire.com.tw
-trivago.com.tw
-gvm.com.tw
-settour.com.tw
-backpackers.com.tw
 fhm.com.tw
-i-fit.com.tw
-ytower.com.tw
-tripadvisor.com.tw
-airbnb.com.tw
-heho.com.tw
-warnermusic.com.tw
-ticket.com.tw
-artsticket.com.tw
-kham.com.tw
-cheers.com.tw
-gaming.com.tw
-gamebase.com.tw
 segataiwan.com.tw
-nintendo.tw
-atri.org.tw
-ldplayer.tw
-sportscience.com.tw
-tymetro.com.tw
 taiwanlottery.com.tw
-abccar.com.tw
-yottau.com.tw
-347.com.tw
-funtime.com.tw
-foodpicks.tw
-wabay.tw
-brothers.tw
-hbogoasia.tw
-histock.tw
-money101.com.tw
-cwlearning.com.tw
-citytalk.tw
-cthouse.com.tw
-etwarm.com.tw
-edh.tw
-kingnet.com.tw
 
 # --- link-crawl:nbd.com.cn 2026-11-19 ---
 
 # --- link-crawl:nea.gov.sg 2026-11-19 ---
-publichygienecouncil.sg
 
 # --- link-crawl:nec.go.kr 2026-11-19 ---
 
 # --- link-crawl:news.cn 2026-11-19 ---
 
 # --- link-crawl:nextapple.com 2026-11-19 ---
-nextapple.tw
 
 # --- link-crawl:nffund.com 2026-11-19 ---
 
 # --- link-crawl:ngtc.com.cn 2026-11-19 ---
 
 # --- link-crawl:nikkei.com 2026-11-19 ---
-moneyworld.jp
-nikkei.co.jp
 nikkei.jp
-nikkei-cnbc.co.jp
-tv-tokyo.co.jp
-nikkeibp.co.jp
-nikkei-ps.co.jp
 
 # --- link-crawl:nintendo.co.jp 2026-11-19 ---
 
 # --- link-crawl:nissen.co.jp 2026-11-19 ---
-letro.jp
-nissen-life.co.jp
-nissen-r.jp
-nissen-ncs.jp
-nissen-hd.co.jp
-alinoma.jp
 
 # --- link-crawl:nokia.com.cn 2026-11-19 ---
 
@@ -1932,25 +1201,18 @@ tcn.tw
 # --- link-crawl:nsfocus.com 2026-11-19 ---
 
 # --- link-crawl:nts.go.kr 2026-11-19 ---
-govinnovationexpo.co.kr
 
 # --- link-crawl:ocbc.com 2026-11-19 ---
-sdic.org.sg
 
 # --- link-crawl:oceanengine.com 2026-11-19 ---
 
 # --- link-crawl:oceanpark.com.hk 2026-11-19 ---
-tripadvisor.com.hk
 
 # --- link-crawl:ocj.com.cn 2026-11-19 ---
 
 # --- link-crawl:oppein.com 2026-11-19 ---
 
 # --- link-crawl:oricon.co.jp 2026-11-19 ---
-uncn.jp
-oricon.jp
-jame.or.jp
-deview.co.jp
 
 # --- link-crawl:pagoda.com.cn 2026-11-19 ---
 
@@ -1959,15 +1221,7 @@ deview.co.jp
 # --- link-crawl:pcauto.com.cn 2026-11-19 ---
 
 # --- link-crawl:pchome.com.tw 2026-11-19 ---
-mamilove.com.tw
-pchomeprime.com.tw
-einsure.com.tw
-pchomepay.com.tw
-pchomeec.tw
 pchomebiz.com.tw
-cloudmax.com.tw
-pchome.tw
-gogopay.com.tw
 
 # --- link-crawl:people.com.cn 2026-11-19 ---
 
@@ -1976,10 +1230,8 @@ gogopay.com.tw
 # --- link-crawl:pku.edu.cn 2026-11-19 ---
 
 # --- link-crawl:polyu.edu.hk 2026-11-19 ---
-cevr.hk
 
 # --- link-crawl:posb.com.sg 2026-11-19 ---
-dbs.com.tw
 
 # --- link-crawl:processon.com 2026-11-19 ---
 
@@ -1997,18 +1249,10 @@ dbs.com.tw
 r10s.jp
 
 # --- link-crawl:rakuten.com.tw 2026-11-19 ---
-rakutenschool.com.tw
 
 # --- link-crawl:ralphlauren.cn 2026-11-19 ---
-ralphlauren.com.hk
-ralphlauren.co.jp
-ralphlauren.com.sg
-ralphlauren.com.tw
-ralphlauren.co.kr
 
 # --- link-crawl:reconstruction.go.jp 2026-11-19 ---
-f-rei.go.jp
-ndl.go.jp
 
 # --- link-crawl:redbull.com.cn 2026-11-19 ---
 
@@ -2025,31 +1269,20 @@ ndl.go.jp
 # --- link-crawl:samsung.com.cn 2026-11-19 ---
 
 # --- link-crawl:sankei.com 2026-11-19 ---
-sankei.jp
-sankei.co.jp
 
 # --- link-crawl:sanyuan.com.cn 2026-11-19 ---
 
 # --- link-crawl:saramin.co.kr 2026-11-19 ---
-saraminimage.co.kr
-saraminbanner.co.kr
 
 # --- link-crawl:sbstransit.com.sg 2026-11-19 ---
-moovemedia.com.sg
 
 # --- link-crawl:scmp.com 2026-11-19 ---
-cosmopolitan.com.hk
-elle.com.hk
-harpersbazaar.com.hk
-cosmart.hk
 
 # --- link-crawl:scol.com.cn 2026-11-19 ---
 
 # --- link-crawl:sdu.edu.cn 2026-11-19 ---
 
 # --- link-crawl:sega.co.jp 2026-11-19 ---
-sega.jp
-segasammy.co.jp
 
 # --- link-crawl:segmentfault.com 2026-11-19 ---
 
@@ -2057,104 +1290,41 @@ segasammy.co.jp
 
 # --- link-crawl:seoul.go.kr 2026-11-19 ---
 familyseoul.or.kr
-mcfamily.or.kr
-hanokmaeul.co.kr
-yangcheon.go.kr
 
 # --- link-crawl:septwolves.com 2026-11-19 ---
 
 # --- link-crawl:setn.com 2026-11-19 ---
-settv.com.tw
-iset.com.tw
 
 # --- link-crawl:sfc.hk 2026-11-19 ---
-ifec.org.hk
-pcpd.org.hk
 
 # --- link-crawl:sgix.sg 2026-11-19 ---
-dodo.ad.jp
-en.com.sg
 
 # --- link-crawl:sgzhan.com 2026-11-19 ---
-maimai.sg
-locanto.sg
-singaporepools.com.sg
-gentingrewards.com.sg
-ggg.sg
-zufang.com.sg
-zufang.sg
-soufang.sg
-gongzuo.sg
-indeed.com.sg
-monster.com.sg
-gv.com.sg
-shaw.sg
-cinemaonline.sg
 carnivalcinemas.sg
-companies.sg
 qoo10.sg
-ebay.com.sg
-zalora.sg
-popular.com.sg
-stcars.sg
-drive.sg
-cartimes.com.sg
-carro.sg
-chinaembassy.org.sg
-airchina.sg
-yellowpages.com.sg
-shengsiong.com.sg
-giant.sg
-dividends.sg
-tigerbrokers.com.sg
-hardwarezone.com.sg
-citibank.com.sg
-hsbc.com.sg
-zoo.com.sg
-acm.org.sg
-birdpark.com.sg
-nyp.edu.sg
-tp.edu.sg
-sbc.edu.sg
-np.edu.sg
 ketrade.com.sg
-limtan.com.sg
 
 # --- link-crawl:shanghai.gov.cn 2026-11-19 ---
 
 # --- link-crawl:shein.com 2026-11-19 ---
-shein.tw
-shein.com.hk
 
 # --- link-crawl:shimo.im 2026-11-19 ---
 
 # --- link-crawl:shobserver.com 2026-11-19 ---
 
 # --- link-crawl:shopline.hk 2026-11-19 ---
-shopline.tw
-shopline.sg
 
 # --- link-crawl:sina.com.cn 2026-11-19 ---
 
 # --- link-crawl:singaporetech.edu.sg 2026-11-19 ---
-giving.sg
-foodplant.com.sg
 
 # --- link-crawl:skbroadband.com 2026-11-19 ---
-bworld.co.kr
 
 # --- link-crawl:sktelecom.com 2026-11-19 ---
-tworld.co.kr
 
 # --- link-crawl:smartisan.com 2026-11-19 ---
 
 # --- link-crawl:smrt.com.sg 2026-11-19 ---
-stellarlifestyle.com.sg
-stridespremier.com.sg
-stridesmobility.sg
-strides.com.sg
-winkwink.sg
-stellarace.com.sg
 
 # --- link-crawl:smzdm.com 2026-11-19 ---
 
@@ -2167,8 +1337,6 @@ stellarace.com.sg
 # --- link-crawl:xinnet.com 2026-11-19 ---
 
 # --- link-crawl:xpeng.com 2026-11-19 ---
-xpeng.com.hk
-xpeng.com.sg
 
 # --- link-crawl:xserver.ne.jp 2026-11-19 ---
 
@@ -2179,15 +1347,11 @@ xpeng.com.sg
 # --- link-crawl:xunlei.com 2026-11-19 ---
 
 # --- link-crawl:yahoo.co.jp 2026-11-19 ---
-paypay-card.co.jp
 yahoo-net.jp
-lycorp.co.jp
 
 # --- link-crawl:yahoo.com.hk 2026-11-19 ---
 
 # --- link-crawl:yahoo.com.tw 2026-11-19 ---
-tmnewa.com.tw
-buyee.jp
 
 # --- link-crawl:yes24.com 2026-11-19 ---
 
@@ -2196,39 +1360,20 @@ buyee.jp
 # --- link-crawl:yiche.com 2026-11-19 ---
 
 # --- link-crawl:ymobile.jp 2026-11-19 ---
-paypay.ne.jp
-uliza.jp
 
 # --- link-crawl:yna.co.kr 2026-11-19 ---
-yhitf.co.kr
 
 # --- link-crawl:yomiuri.co.jp 2026-11-19 ---
-artexhibition.jp
-giants.jp
-brandstudio.jp
-chuko.co.jp
-ntv.co.jp
-yomiuri-is.co.jp
-yomiuri-ad.co.jp
-yomiuri-systec.co.jp
-yomiuri-hikari.or.jp
-shourikikouseikai.or.jp
-chukobi.co.jp
 
 # --- link-crawl:youzan.com 2026-11-19 ---
 
 # --- link-crawl:yuanfudao.com 2026-11-19 ---
 
 # --- link-crawl:yuantabank.com.tw 2026-11-19 ---
-yuantabank.com.hk
-aml-ba.org.tw
-lia-roc.org.tw
 
 # --- link-crawl:yuncha.com 2026-11-19 ---
 
 # --- link-crawl:zaobao.com.sg 2026-11-19 ---
-newslink.sg
-zaobao.sg
 
 # --- link-crawl:zhaopin.com 2026-11-19 ---
 
@@ -2247,17 +1392,13 @@ dbsdigibank.co.id
 pol.com
 
 # --- ip-neighbor:203.126.194.28 2026-11-23 ---
-ocbc.com.cn
-ocbc.com.my
 
 # --- ip-neighbor:47.100.36.170 2026-11-23 ---
-utsaas.com
 
 # --- ip-neighbor:175.129.0.103 2026-11-23 ---
 dion.ne.jp
 
 # --- ip-neighbor:175.45.32.75 2026-11-23 ---
-wharf-holdings.com
 
 # --- link-crawl:mom.gov.sg 2026-11-23 ---
 everesttech.net
@@ -2271,7 +1412,6 @@ plausible.io
 tailwindcss.com
 pttweb.cc
 ggpht.com
-ppt.cc
 ctwant.com
 biji.co
 kknews.cc
@@ -2280,7 +1420,6 @@ buzzorange.com
 olympic.org
 epochtimes.com
 wantgoo.com
-moneydj.com
 ntdtv.com
 sportsv.net
 newmobilelife.com
@@ -2288,7 +1427,6 @@ iscarmg.com
 engadget.com
 tribunnews.com
 theinitium.com
-eltaott.tv
 dwnews.com
 netflix.com
 iq.com
@@ -2305,7 +1443,6 @@ kkbox.events
 wfuapp.com
 disneyplus.com
 gomaji.com
-17life.com
 ihergo.com
 flyingv.cc
 zeczec.com
@@ -2341,19 +1478,16 @@ elle.com
 toptoon.net
 nexlab.ai
 lalamove.com
-agoda.com
 booking.com
 nextmgz.com
 urcosme.com
 yoke918.com
 top1health.com
 overdope.com
-webtoons.com
 cartoonmad.com
 taiwan17go.com
 mlb.com
 styletc.com
-ggogo.com
 hotels.com
 wowprime.com
 fami.life
@@ -2404,10 +1538,8 @@ bignox.com
 bluestacks.com
 wakuoo.com
 memuplay.com
-tstartel.com
 kingautos.net
 carnews.com
-jorsindo.com
 hahow.in
 hexschool.com
 tibame.com
@@ -2423,7 +1555,6 @@ claude.com
 flexii.net
 ovideo.ai
 updf.com
-fubonguardians.com
 tsghawks.com
 walkbell-awards.com
 midjourney.com
@@ -2490,7 +1621,6 @@ taggbox.com
 sitefinity.com
 
 # --- link-crawl:ptt.cc 2026-11-23 ---
-ptt2.cc
 
 # --- link-crawl:rthk.hk 2026-11-23 ---
 matomo.cloud
@@ -2509,7 +1639,6 @@ npttech.com
 pressreader.com
 scmplearn.com
 esquirehk.com
-oschk.org
 youngpostclub.com
 
 # --- link-crawl:sentosa.com.sg 2026-11-23 ---
@@ -2519,7 +1648,6 @@ visualstudio.com
 pse.is
 
 # --- link-crawl:sfc.hk 2026-11-23 ---
-rednote.com
 
 # --- link-crawl:sgix.sg 2026-11-23 ---
 datatables.net
@@ -2539,7 +1667,6 @@ addthis.com
 
 # --- link-crawl:shopee.sg 2026-11-23 ---
 susercontent.com
-shopeemobile.com
 
 # --- link-crawl:singaporetech.edu.sg 2026-11-23 ---
 acquia-sites.com
@@ -2555,8 +1682,6 @@ gostaytion.com
 kaltura.com
 
 # --- link-crawl:sanyuan.com.cn 2026-11-23 ---
-sanyuanbaobao.com
-tangshansanyuan.com
 
 # --- link-crawl:saramin.co.kr 2026-11-23 ---
 feedburner.com
@@ -2568,11 +1693,7 @@ omguk.com
 nameshield.com
 
 # --- link-crawl:scol.com.cn 2026-11-23 ---
-scfzbs.com
-hrnewspaper.com
 huaxia.com
-scgh.org
-cnjiwang.com
 
 # --- link-crawl:sebastianprofessional.cn 2026-11-23 ---
 sebastianprofessional.com
@@ -2586,29 +1707,15 @@ apache.org
 ones.com
 
 # --- link-crawl:sensetime.com 2026-11-23 ---
-xiaohuanxiong.com
 sensemartgo.com
 senserobotchess.com
 
 # --- link-crawl:seoul.go.kr 2026-11-23 ---
-smc.seoul.kr
-sba.seoul.kr
-welfare.seoul.kr
 museum.seoul.kr
-smile.seoul.kr
-gangseo.seoul.kr
-junggu.seoul.kr
-seoulbiennale.org
-seoulfoodstartup.org
-bikeseoul.com
-koreasmartcard.com
 sssmuseum.org
-seoulchildrensmuseum.org
-visitseoul.net
 acecounter.com
 
 # --- link-crawl:septwolves.com 2026-11-23 ---
-septwolves-group.com
 
 # --- link-crawl:sgzhan.com 2026-11-23 ---
 shichengbbs.com
@@ -2631,7 +1738,6 @@ shichengzufang.com
 sgnews.co
 photos18.com
 nvsheng.com
-xinsilu.com
 jobstreet.com
 job-q.com
 singaporelovelinks.com
@@ -2644,29 +1750,21 @@ moyu.one
 xdyqw.com
 sxcnw.net
 flyscoot.com
-ceair.com
-csair.com
 jetstar.com
 reddotinc.com
 yoursingapore.com
 tankfullyfresh.com
-zz123.com
-9ku.com
 qianqian.com
 mli.im
-futunn.com
 shareinvestor.com
 investingnote.com
 uobgroup.com
 dachu.co
 meishichina.com
-xiachufang.com
 hungrygowhere.com
 satours.com
 ci-ntu.com
 ftchinese.com
-moomoo.com
-laohu8.com
 chatgpt.com
 perplexity.ai
 you.com
@@ -2683,14 +1781,6 @@ gemini.com
 bitkeep.com
 
 # --- link-crawl:shanghai.gov.cn 2026-11-23 ---
-shzgd.org
-shyouth.net
-accsh.org
-shiac.org
-962222.net
-shanghaidaily.com
-ciie.org
-shang-ma.com
 
 # --- link-crawl:shein.com 2026-11-23 ---
 ltwebstatic.com
@@ -2702,7 +1792,6 @@ shein.in
 shein.co.uk
 
 # --- link-crawl:shimo.im 2026-11-23 ---
-shimo.net
 
 # --- link-crawl:shopline.hk 2026-11-23 ---
 shopline.com.vn
@@ -2717,27 +1806,21 @@ shoplineimg.com
 siemens.com
 
 # --- link-crawl:sina.com.cn 2026-11-23 ---
-lejucaijing.com
-wan68.com
-rccaijing.com
 
 # --- link-crawl:sk.co.kr 2026-11-23 ---
 skcareers.com
-sk-inc.com
 
 # --- link-crawl:smartnews.com 2026-11-23 ---
 bestapp.com
 
 # --- link-crawl:smilegate.com 2026-11-23 ---
 onstove.com
-redwhistle.org
 smilegatemegaport.com
 smilegatewest.com
 smilegatevn.com
 smilegatebarcelona.com
 smilegateinvestment.com
 smilegate.ai
-heemangstudio.org
 futurelab.center
 smilegatefoundation.org
 
@@ -2746,27 +1829,17 @@ creativecommons.org
 html5up.net
 
 # --- link-crawl:smtown.com 2026-11-23 ---
-smtownandstore.com
 smentertainment.com
 abit.ly
 lottie.host
 
 # --- link-crawl:smzdm.com 2026-11-23 ---
-zdmimg.com
-zhidemai.com
-qianlima.com
-huangye88.com
 
 # --- link-crawl:snu.ac.kr 2026-11-23 ---
 elsevierpure.com
-snumall.com
-snumoa.org
 ifworlddesignguide.com
 
 # --- link-crawl:so.com 2026-11-23 ---
-360tres.com
-qhimgs4.com
-qhupdate.com
 
 # --- link-crawl:technews.tw 2026-11-23 ---
 oup.com
@@ -3164,3 +2237,518 @@ balance.go.kr
 # --- link-crawl:gfan.com 2026-12-07 ---
 evolife.cn
 3elife.net
+
+# --- ip-neighbor:121.37.49.12 2026-12-14 ---
+1d4.fun
+3p.work
+fyd-e.com
+nuanxin.de
+huaweiterdenken.de
+
+# --- ip-neighbor:8.147.111.36 2026-12-14 ---
+modao.cn
+
+# --- ip-neighbor:218.188.222.174 2026-12-14 ---
+gratia.edu.hk
+
+# --- link-crawl:hangseng.com 2026-12-14 ---
+awswaf.com
+
+# --- link-crawl:hk01.com 2026-12-14 ---
+uidapi.com
+
+# --- link-crawl:hkapa.edu 2026-12-14 ---
+instructure.com
+w3award.com
+erb.org
+
+# --- link-crawl:hkcd.com.hk 2026-12-14 ---
+ombudsman.hk
+hkcna.hk
+bau.com.hk
+infinitus.com.cn
+szsgby.com
+gaubau.com
+dyswlt.com
+globalnews-union.com
+cntaiping.com
+hktdc.com
+discoverhongkong.com
+
+# --- link-crawl:hkct.edu.hk 2026-12-14 ---
+zdassets.com
+
+# --- link-crawl:hkexpress.com 2026-12-14 ---
+mybag.aero
+concentrix.com
+hcaptcha.com
+hongkongairport.com
+
+# --- link-crawl:hkia.com.hk 2026-12-14 ---
+udomain.com
+
+# --- link-crawl:hkjc.com 2026-12-14 ---
+beijingclubhouse.com
+
+# --- link-crawl:hksh-hospital.com 2026-12-14 ---
+hksh.com
+
+# --- link-crawl:hkt.com 2026-12-14 ---
+hkt.ai
+
+# --- link-crawl:hktvmall.com 2026-12-14 ---
+theplace.shop
+zendesk.com
+
+# --- link-crawl:hsbc.com.hk 2026-12-14 ---
+hsbcnet.com
+hsbcprivatebank.com
+
+# --- link-crawl:iftm.edu.mo 2026-12-14 ---
+utm.edu.mo
+
+# --- link-crawl:lazada.sg 2026-12-14 ---
+lazcdn.com
+slatic.net
+aliexpress.ru
+daraz.pk
+daraz.com.bd
+daraz.lk
+shop.com.mm
+daraz.com.np
+
+# --- link-crawl:ln.edu.hk 2026-12-14 ---
+aalau.org
+timeshighereducation.com
+
+# --- link-crawl:lta.gov.sg 2026-12-14 ---
+adobedtm.com
+facebook.net
+
+# --- link-crawl:m1.com.sg 2026-12-14 ---
+zolaz.com.sg
+maxxonline.sg
+m1.sg
+
+# --- link-crawl:macaobbs.com 2026-12-14 ---
+dismall.com
+
+# --- link-crawl:macaonews.org 2026-12-14 ---
+activehosted.com
+thebaycreative.com
+
+# --- link-crawl:macaoticket.com 2026-12-14 ---
+cotai.travel
+
+# --- link-crawl:macau-airport.com 2026-12-14 ---
+camacau.com
+
+# --- link-crawl:macau.com 2026-12-14 ---
+rome.com
+madrid.com
+turkey.com
+brazil.com
+tokyo.com
+russia.com
+london.com
+japan.com
+spain.com
+singapore.com
+yelp.com
+paris.com
+
+# --- link-crawl:macaudailytimes.com.mo 2026-12-14 ---
+wp.me
+
+# --- link-crawl:cctvplus.com 2026-12-14 ---
+amsp.link
+videomediaforum.com
+
+# --- link-crawl:cdnmaster.cn 2026-12-14 ---
+mininglamp.com
+
+# --- link-crawl:census.go.kr 2026-12-14 ---
+census100museum.kr
+chungnam.net
+
+# --- link-crawl:cere.cc 2026-12-14 ---
+faiusr.com
+eb-ind.com
+
+# --- link-crawl:cesp.com.cn 2026-12-14 ---
+cesp.cn
+cpzs.org
+hrbcbs.com
+hjjyzz.com
+hxwater.com
+
+# --- link-crawl:cffexdt.com.cn 2026-12-14 ---
+cffexit.com.cn
+
+# --- link-crawl:cflac.org.cn 2026-12-14 ---
+alac.org.cn
+art1995.cn
+pop-photo.com.cn
+cca1981.org.cn
+21caa.org.cn
+ctaa.org.cn
+cflas.com.cn
+zhongguoquyi.cn
+caanet.org.cn
+chnmusic.org.cn
+peopletrip.cn
+chinatheatre.org.cn
+cfa1949.org.cn
+cpanet.org.cn
+bjwl.org.cn
+tjswl.cn
+hbswl.org.cn
+sxwyw.com.cn
+imflac.org.cn
+lnwyw.org.cn
+jlpflac.org.cn
+hljswl.org.cn
+zjwenyi.cn
+ahwl.org.cn
+hnwy.org.cn
+hbwy.org.cn
+gdwyw.cn
+ynwy.org.cn
+sxwl.org.cn
+gsarts.org.cn
+qhwyw.org.cn
+nxwl.org.cn
+xinjiangwenyi.cn
+qdwl.org.cn
+sz-art.cn
+dlswl.com.cn
+sywy.org.cn
+gzwl.org.cn
+cdwenyi.org.cn
+hrbswl.org.cn
+nbwl.org.cn
+artnchina.com
+wyzyz.org
+cdanet.org
+cyol.com
+zgwypl.com
+jswyw.com
+jxflac.com
+sdwenlian.com
+gxwenlian.com
+hnwenyi.net
+cqwl.org
+xzwenyi.net
+hzswl.com
+whswl.com
+xmwenlian.com
+jnswl.com
+
+# --- link-crawl:cgws.com 2026-12-14 ---
+trs.cn
+alltrust.com.cn
+smppw.com
+bcqhgs.com
+hngtrust.com
+
+# --- link-crawl:chaindd.net 2026-12-14 ---
+aicoin.cn
+tuoluocaijing.cn
+lianquan.cn
+ipfs.cn
+liandede.com
+sixphoton.com
+bsnbase.com
+chaindd.com
+businessblockchain.org
+mytokencap.com
+tokeninsight.com
+bitkan.com
+block360.pro
+heizuan.com
+blockob.com
+johnwick.io
+tonekj.com
+oxbtc.com
+qkl123.com
+qkljw.com
+shenliancaijing.com
+dataqin.com
+uduncloud.com
+uucj.com
+zhiguf.com
+hqz.com
+panewslab.com
+readblocks.com
+bibei.pro
+citahub.com
+maoqio.com
+120btc.com
+btcfans.com
+dyqklw.com
+oklink.com
+bitexch.io
+sosob.com
+aleox.io
+168abc.com
+
+# --- link-crawl:changsha.cn 2026-12-14 ---
+image1.cn
+
+# --- link-crawl:chanjingnet.com 2026-12-14 ---
+hkong.cn
+xkb.com.cn
+njnews.cn
+northnews.cn
+nxnet.cn
+bjhyn.cn
+popcj.com
+qx162.com
+southeconomy.com
+haosou.com
+youdiancms.com
+
+# --- link-crawl:chaoxing.com 2026-12-14 ---
+cldisk.com
+wisweb.com
+
+# --- link-crawl:chat2db-ai.com 2026-12-14 ---
+chat2db.ai
+benchcouncil.org
+
+# --- link-crawl:chato.cn 2026-12-14 ---
+mirav.cn
+
+# --- link-crawl:chc.org.cn 2026-12-14 ---
+tiens.com.cn
+shczt.com.cn
+amway.com.cn
+uechairs.cn
+chenland.cn
+wsf.cn
+herbalife.cn
+foherb.cn
+5dgz.com
+perfect99.com
+besunyen.com
+nuskin.com
+sino-peptide.com
+ddzhen-ao.com
+se-run.com
+szeastroc.com
+shansong.com
+ygingredients.com
+zjsenyu.com
+dongfangxingfu.com
+hzsmbio.com
+zgyyzn2004.com
+zgyxcx.com
+dangdaiyiyao.com
+
+# --- link-crawl:chengdu.cn 2026-12-14 ---
+cdrb.com.cn
+gochengdu.cn
+mjscswh.cn
+kunming.cn
+jznews.com.cn
+xsnet.cn
+xinjiangnet.com.cn
+ahwang.cn
+sjzdaily.com.cn
+ycen.com.cn
+tynews.com.cn
+lanzhou.cn
+ncnews.com.cn
+qzweb.com.cn
+cnxz.com.cn
+yznews.com.cn
+hj.cn
+aqnews.com.cn
+leshan.cn
+dpcm.cn
+jjxw.cn
+hlbrdaily.com.cn
+tznews.cn
+wfcmw.cn
+gdzjdaily.com.cn
+wuhunews.cn
+ch365.com.cn
+shjnet.cn
+ijntv.cn
+zgzyw.com.cn
+lzbs.com.cn
+lyd.com.cn
+whnews.cn
+hongshannet.cn
+gyxww.cn
+cn3x.com.cn
+jmnews.cn
+xgrb.cn
+xyxww.com.cn
+0515yc.cn
+xtol.cn
+ctws.com.cn
+cdvolunteer.com
+2021chengdu.com
+cdmgiml.com
+cdsb.com
+itanzi.com
+hubpd.com
+cmgchengdu.com
+cd12371.com
+longhoo.net
+gndaily.com
+hkwb.net
+changchunews.com
+hf365.com
+xiancn.com
+yb983.com
+2500sz.com
+dehua.net
+dqdaily.com
+hz66.com
+srxww.com
+ijjnews.com
+foshannews.net
+tongliaowang.com
+hanchc.com
+bzcm.net
+010lf.com
+cdyee.com
+1545ts.com
+hynews.net
+hldbtv.com
+chinashishi.net
+cnjxol.com
+sun0769.com
+guilinlife.com
+lyg01.net
+tielingcn.com
+ybxww.com
+ntjoy.com
+hunchunnet.com
+hscbw.com
+wj001.com
+hhhtnews.com
+weihai.tv
+zkxww.com
+zjknews.com
+txdzw.com
+ilinyi.net
+aksxw.com
+e0734.com
+xzxw.com
+baojinews.com
+tlfw.net
+chinarjw.com
+66lc.com
+zgkashi.com
+qianhuaweb.com
+snxw.com
+cdnet110.com
+
+# --- link-crawl:chenxinews.cn 2026-12-14 ---
+0745news.cn
+xddkj.cn
+
+# --- link-crawl:chest.or.kr 2026-12-14 ---
+1365.go.kr
+daumcdn.net
+
+# --- link-crawl:chickpt.com.tw 2026-12-14 ---
+quickchart.io
+
+# --- link-crawl:chinabank.com.cn 2026-12-14 ---
+paynews.net
+
+# --- link-crawl:chinahlj.cn 2026-12-14 ---
+googleapis.cn
+hljpic.cn
+hljzy.org.cn
+mengniu.com.cn
+
+# --- link-crawl:chinakongzi.org 2026-12-14 ---
+kzbwg.cn
+mzyjy.cn
+kongziyjy.org
+
+# --- link-crawl:chinanews.com 2026-12-14 ---
+cns.com.cn
+ecns.cn
+inewsweek.cn
+chinacourt.cn
+chinaqw.com
+cnsphoto.com
+com.cnhttps
+hwjyw.com
+thebeijingnews.com
+sctv.com
+
+# --- link-crawl:chinaott.com 2026-12-14 ---
+7moor.com
+95ykf.com
+chinaott.net
+
+# --- link-crawl:chinatourdepot.com 2026-12-14 ---
+qnly.com
+
+# --- link-crawl:chinatraveldepot.com 2026-12-14 ---
+chinatraveldepotstatic.com
+rakutabichina.com
+chinadventuretours.com
+
+# --- link-crawl:chinayjdzej.cn 2026-12-14 ---
+cmgb.com.cn
+cmgb3.cn
+cmgbsd.cn
+csbcmgb.com.cn
+cmgbxbj.com.cn
+cmgbr.com.cn
+geoexp.cn
+chinayjeky.cn
+geniuses.com.cn
+cags.ac.cn
+chinamining.com.cn
+geosociety.org.cn
+chinaexplore.com.cn
+dawuhanapp.com
+iziran.net
+zykyj.com
+fjytkc.com
+solibase.com
+cnhxf.com
+jingridiamond.com
+cnzimc.com
+
+# --- link-crawl:chosunhnb.com 2026-12-14 ---
+cafe24.com
+moa-studio.com
+
+# --- link-crawl:chunichi-shakaijigyo.jp 2026-12-14 ---
+aobagakuen.or.jp
+
+# --- link-crawl:cidf.net 2026-12-14 ---
+k618img.cn
+
+# --- link-crawl:cifm.com 2026-12-14 ---
+51fund.com
+
+# --- link-crawl:cignacmb.com 2026-12-14 ---
+cigna.com.hk
+cigna.com.tw
+lina.co.kr
+cigna.co.th
+cignattkinsurance.in
+cigna.co.nz
+cigna.com.tr
+cigna.be
+cigna.cl
+cignaeurope.com
+cigna.es
+cigna.com
+
+# --- link-crawl:cio.go.kr 2026-12-14 ---
+kics.go.kr
+cio-whistleblower.go.kr
+kdaa.or.kr
+bizspring.net

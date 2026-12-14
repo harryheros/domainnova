@@ -1,6 +1,7 @@
 # DomainNova - SG domains
-# Generated: 2026-12-07T10:55:39Z
-# Count: 125
+# Generated: 2026-12-14T16:45:50Z
+# Count: 131
+168abc.com
 8world.com
 99.co
 9939.com
@@ -22,6 +23,10 @@ comfortdelgro.com
 cpf.gov.sg
 csa.gov.sg
 ctsho.com
+daraz.com.bd
+daraz.com.np
+daraz.lk
+daraz.pk
 dbs.com.sg
 edb.gov.sg
 fairprice.com.sg
@@ -33,6 +38,7 @@ grab.com
 gxrcu.com
 hangseng.com.cn
 hdb.gov.sg
+hksh.com
 hsbcjt.cn
 huatian.net
 ica.gov.sg
@@ -42,7 +48,6 @@ innity.com
 iras.gov.sg
 jobstreet.com.sg
 judiciary.gov.sg
-kalebooster.com
 lazada.co.id
 lazada.co.th
 lazada.com
@@ -56,6 +61,7 @@ lta.gov.sg
 m1.com.sg
 marmot-cloud.com
 mas.gov.sg
+memuplay.com
 mfa.gov.sg
 mha.gov.sg
 mingdong.com
@@ -92,6 +98,7 @@ sentosa.com.sg
 sgix.sg
 sgnic.sg
 sgx.com
+shop.com.mm
 shopee.sg
 shopeemobile.com
 shuanghui.com
@@ -107,7 +114,6 @@ spgroup.com.sg
 sphdigital.com.sg
 starhub.com
 starteamec.com
-stnn.cc
 straitstimes.com
 streetdirectory.com
 sutd.edu.sg

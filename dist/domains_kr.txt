@@ -1,10 +1,11 @@
 # DomainNova - KR domains
-# Generated: 2026-12-07T10:55:39Z
-# Count: 905
+# Generated: 2026-12-14T16:45:50Z
+# Count: 913
 110.go.kr
 11st.co.kr
 120dasan.or.kr
 129.go.kr
+1365.go.kr
 2028ulsanexpo.or.kr
 29sfilm.com
 50plus.or.kr
@@ -43,6 +44,7 @@ bikeseoul.com
 bitgaram.go.kr
 bitown.or.kr
 bizinfo.go.kr
+bizspring.net
 boho.or.kr
 bojo.go.kr
 bokjiro.go.kr
@@ -52,6 +54,7 @@ bukgucouncil.daegu.kr
 bunjang.co.kr
 bus.go.kr
 busan.go.kr
+cafe24.com
 car365.go.kr
 cartuning.kr
 ccourt.go.kr
@@ -66,6 +69,8 @@ chosun.com
 chosunhnb.com
 chungbuk.go.kr
 chungnam.go.kr
+chungnam.net
+cio-whistleblower.go.kr
 cio.go.kr
 ciss.go.kr
 civicedu.go.kr
@@ -447,6 +452,7 @@ kcc.go.kr
 kcg.go.kr
 kcmf.or.kr
 kcpass.or.kr
+kdaa.or.kr
 kdca.go.kr
 kdissw.or.kr
 kead.or.kr
@@ -473,6 +479,7 @@ kiat.or.kr
 kic.kr
 kicet.re.kr
 kicox.or.kr
+kics.go.kr
 kidp.or.kr
 kihasa.re.kr
 kintex.com
@@ -598,6 +605,7 @@ mk.co.kr
 mkhealth.co.kr
 mma.go.kr
 mnd.go.kr
+moa-studio.com
 modooground.com
 mods.go.kr
 moe.go.kr

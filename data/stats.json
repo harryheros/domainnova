@@ -1,14 +1,14 @@
 {
-  "total_domains": 6847,
-  "dist_domains": 5186,
+  "total_domains": 7220,
+  "dist_domains": 5478,
   "seed_domains": 1308,
-  "extended_domains": 1439,
-  "discovery_domains": 4100,
+  "extended_domains": 3838,
+  "discovery_domains": 2074,
   "score_bands": {
-    "cn_dns": 2953,
-    "cn_tld": 298,
-    "seed_forced": 1935,
-    "non_cn": 1661
+    "cn_dns": 3208,
+    "cn_tld": 306,
+    "seed_forced": 1964,
+    "non_cn": 1742
   },
   "source_counts": {
     "seed_cn": 577,
@@ -18,68 +18,68 @@
     "seed_jp": 155,
     "seed_kr": 162,
     "seed_sg": 73,
-    "extended": 1439,
-    "discovery": 4100
+    "extended": 3838,
+    "discovery": 2074
   },
   "buckets": {
     "cn": {
-      "included": 3312,
+      "included": 3575,
       "gray": 0,
-      "no_signal": 7,
-      "total": 3319
+      "no_signal": 9,
+      "total": 3584
     },
     "hk": {
-      "included": 212,
+      "included": 225,
       "gray": 0,
-      "no_signal": 42,
-      "total": 254
+      "no_signal": 44,
+      "total": 269
     },
     "mo": {
-      "included": 85,
+      "included": 87,
       "gray": 0,
       "no_signal": 3,
-      "total": 88
+      "total": 90
     },
     "tw": {
       "included": 268,
       "gray": 0,
-      "no_signal": 166,
-      "total": 434
+      "no_signal": 167,
+      "total": 435
     },
     "jp": {
       "included": 279,
       "gray": 0,
-      "no_signal": 130,
-      "total": 409
+      "no_signal": 132,
+      "total": 411
     },
     "kr": {
-      "included": 905,
+      "included": 913,
       "gray": 0,
-      "no_signal": 66,
-      "total": 971
+      "no_signal": 68,
+      "total": 981
     },
     "sg": {
-      "included": 125,
+      "included": 131,
       "gray": 0,
-      "no_signal": 90,
-      "total": 215
+      "no_signal": 95,
+      "total": 226
     },
-    "unclassified": 1157
+    "unclassified": 1224
   },
   "resolver": {
-    "own": 6427,
+    "own": 6786,
     "public": 21,
-    "fallback": 5,
-    "unresolved": 394
+    "fallback": 3,
+    "unresolved": 410
   },
-  "generated_at": "2026-12-07T10:55:39Z",
-  "auto_purged": 24,
-  "auto_promoted": 2399,
+  "generated_at": "2026-12-14T16:45:50Z",
+  "auto_purged": 854,
+  "auto_promoted": 73,
   "auto_dead_removed": 0,
   "processing_errors": 0,
-  "sticky_retained": 166,
+  "sticky_retained": 169,
   "workers": 20,
-  "discovery_checked": 4100,
+  "discovery_checked": 2074,
   "seeds_needing_review": 1,
   "state_restored": {
     "domains_csv": true,
@@ -92,11 +92,11 @@
       "180.163.151.0/24",
       "202.101.48.0/24",
       "220.181.174.0/24",
-      "52.131.37.0/24",
-      "58.63.233.0/24"
+      "52.131.37.0/24"
     ],
     "demoted": [
-      "265.com"
+      "265.com",
+      "googleapis.cn"
     ]
   },
   "offshore": {
@@ -131,7 +131,7 @@
       "KR": 0,
       "SG": 0
     },
-    "checked": 1230,
+    "checked": 1239,
     "seeds": {
       "HK": {
         "checked": 126,
@@ -139,11 +139,11 @@
       },
       "MO": {
         "checked": 76,
-        "local": 40
+        "local": 39
       },
       "TW": {
         "checked": 139,
-        "local": 87
+        "local": 89
       },
       "JP": {
         "checked": 155,
@@ -165,12 +165,11 @@
       },
       "MO": {
         "not-local": 33,
-        "follows-asker": 3
+        "follows-asker": 3,
+        "unresolved": 1
       },
       "TW": {
-        "not-local": 50,
-        "unresolved": 1,
-        "follows-asker": 1
+        "not-local": 50
       },
       "JP": {
         "not-local": 116
@@ -207,6 +206,9 @@
           "dsat.gov.mo",
           "dsi.gov.mo",
           "iam.gov.mo"
+        ],
+        "unresolved": [
+          "three.com.mo"
         ]
       },
       "TW": {
@@ -216,12 +218,6 @@
           "acer.com",
           "bnext.com.tw",
           "bot.com.tw"
-        ],
-        "unresolved": [
-          "matsu.gov.tw"
-        ],
-        "follows-asker": [
-          "shopee.tw"
         ]
       },
       "JP": {
@@ -253,7 +249,7 @@
       }
     },
     "verdicts": {
-      "not-local": 449,
+      "not-local": 458,
       "unresolved": 38,
       "cn-view-elsewhere": 12
     },

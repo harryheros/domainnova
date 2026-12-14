@@ -1,70 +1,70 @@
 {
-  "checked_at": "2026-12-07T10:45:40Z",
+  "checked_at": "2026-12-14T16:35:59Z",
   "results": {
     "seed_cn.txt": {
       "region": "CN",
       "sampled": 20,
-      "consistent": 14,
-      "rate": 0.875,
+      "consistent": 18,
+      "rate": 0.9,
       "status": "ok",
-      "resolved": 16,
-      "resolve_rate": 0.8,
+      "resolved": 20,
+      "resolve_rate": 1.0,
       "resolve_status": "ok",
       "identity_overrides": 0,
-      "dns_consistent": 14,
-      "via_www": 4
+      "dns_consistent": 18,
+      "via_www": 3
     },
     "seed_hk.txt": {
       "region": "HK",
       "sampled": 20,
-      "consistent": 16,
-      "rate": 0.8,
+      "consistent": 14,
+      "rate": 0.7,
       "status": "ok",
       "resolved": 20,
       "resolve_rate": 1.0,
       "resolve_status": "ok",
-      "identity_overrides": 15,
-      "dns_consistent": 1,
-      "via_www": 2
+      "identity_overrides": 11,
+      "dns_consistent": 3,
+      "via_www": 0
     },
     "seed_mo.txt": {
       "region": "MO",
       "sampled": 20,
-      "consistent": 17,
-      "rate": 0.85,
+      "consistent": 12,
+      "rate": 0.6316,
       "status": "ok",
-      "resolved": 20,
-      "resolve_rate": 1.0,
+      "resolved": 19,
+      "resolve_rate": 0.95,
       "resolve_status": "ok",
-      "identity_overrides": 15,
-      "dns_consistent": 2,
-      "via_www": 7
+      "identity_overrides": 11,
+      "dns_consistent": 1,
+      "via_www": 8
     },
     "seed_tw.txt": {
       "region": "TW",
       "sampled": 20,
-      "consistent": 17,
-      "rate": 0.85,
+      "consistent": 19,
+      "rate": 0.95,
       "status": "ok",
       "resolved": 20,
       "resolve_rate": 1.0,
       "resolve_status": "ok",
-      "identity_overrides": 16,
-      "dns_consistent": 1,
-      "via_www": 4
+      "identity_overrides": 19,
+      "dns_consistent": 0,
+      "via_www": 8
     },
     "seed_jp.txt": {
       "region": "JP",
       "sampled": 20,
-      "consistent": 17,
-      "rate": 0.85,
+      "consistent": 20,
+      "rate": 1.0,
       "status": "ok",
       "resolved": 20,
       "resolve_rate": 1.0,
       "resolve_status": "ok",
-      "identity_overrides": 16,
-      "dns_consistent": 1,
-      "via_www": 9
+      "identity_overrides": 20,
+      "dns_consistent": 0,
+      "via_www": 12
     },
     "seed_kr.txt": {
       "region": "KR",
@@ -75,21 +75,21 @@
       "resolved": 20,
       "resolve_rate": 1.0,
       "resolve_status": "ok",
-      "identity_overrides": 11,
-      "dns_consistent": 5,
+      "identity_overrides": 10,
+      "dns_consistent": 6,
       "via_www": 0
     },
     "seed_sg.txt": {
       "region": "SG",
       "sampled": 20,
-      "consistent": 15,
-      "rate": 0.75,
+      "consistent": 14,
+      "rate": 0.7,
       "status": "ok",
       "resolved": 20,
       "resolve_rate": 1.0,
       "resolve_status": "ok",
       "identity_overrides": 14,
-      "dns_consistent": 1,
+      "dns_consistent": 0,
       "via_www": 1
     }
   }
