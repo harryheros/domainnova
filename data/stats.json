@@ -1,14 +1,14 @@
 {
-  "total_domains": 7220,
-  "dist_domains": 5478,
+  "total_domains": 6634,
+  "dist_domains": 5536,
   "seed_domains": 1308,
-  "extended_domains": 3838,
-  "discovery_domains": 2074,
+  "extended_domains": 3911,
+  "discovery_domains": 1415,
   "score_bands": {
-    "cn_dns": 3208,
-    "cn_tld": 306,
-    "seed_forced": 1964,
-    "non_cn": 1742
+    "cn_dns": 3222,
+    "cn_tld": 305,
+    "seed_forced": 2009,
+    "non_cn": 1098
   },
   "source_counts": {
     "seed_cn": 577,
@@ -18,69 +18,69 @@
     "seed_jp": 155,
     "seed_kr": 162,
     "seed_sg": 73,
-    "extended": 3838,
-    "discovery": 2074
+    "extended": 3911,
+    "discovery": 1415
   },
   "buckets": {
     "cn": {
-      "included": 3575,
+      "included": 3588,
       "gray": 0,
-      "no_signal": 9,
-      "total": 3584
+      "no_signal": 6,
+      "total": 3594
     },
     "hk": {
-      "included": 225,
+      "included": 226,
       "gray": 0,
-      "no_signal": 44,
-      "total": 269
+      "no_signal": 25,
+      "total": 251
     },
     "mo": {
       "included": 87,
       "gray": 0,
-      "no_signal": 3,
-      "total": 90
+      "no_signal": 1,
+      "total": 88
     },
     "tw": {
-      "included": 268,
+      "included": 266,
       "gray": 0,
-      "no_signal": 167,
-      "total": 435
+      "no_signal": 125,
+      "total": 391
     },
     "jp": {
-      "included": 279,
+      "included": 281,
       "gray": 0,
-      "no_signal": 132,
-      "total": 411
+      "no_signal": 24,
+      "total": 305
     },
     "kr": {
-      "included": 913,
+      "included": 955,
       "gray": 0,
-      "no_signal": 68,
-      "total": 981
+      "no_signal": 23,
+      "total": 978
     },
     "sg": {
-      "included": 131,
+      "included": 133,
       "gray": 0,
-      "no_signal": 95,
-      "total": 226
+      "no_signal": 20,
+      "total": 153
     },
-    "unclassified": 1224
+    "unclassified": 874
   },
   "resolver": {
-    "own": 6786,
-    "public": 21,
-    "fallback": 3,
-    "unresolved": 410
+    "own": 6186,
+    "public": 23,
+    "fallback": 4,
+    "unresolved": 421
   },
-  "generated_at": "2026-12-14T16:45:50Z",
-  "auto_purged": 854,
-  "auto_promoted": 73,
+  "generated_at": "2026-12-21T08:15:56Z",
+  "auto_purged": 444,
+  "auto_promoted": 97,
   "auto_dead_removed": 0,
   "processing_errors": 0,
-  "sticky_retained": 169,
+  "sticky_retained": 107,
   "workers": 20,
-  "discovery_checked": 2074,
-  "seeds_needing_review": 1,
+  "discovery_checked": 1415,
+  "seeds_needing_review": 0,
   "state_restored": {
     "domains_csv": true,
     "discovery_stats": true
@@ -90,9 +90,9 @@
     "networks": [
       "113.108.239.0/24",
       "180.163.151.0/24",
-      "202.101.48.0/24",
       "220.181.174.0/24",
-      "52.131.37.0/24"
+      "52.130.75.0/24",
+      "58.63.233.0/24"
     ],
     "demoted": [
       "265.com",
@@ -131,23 +131,23 @@
       "KR": 0,
       "SG": 0
     },
-    "checked": 1239,
+    "checked": 945,
     "seeds": {
       "HK": {
         "checked": 126,
-        "local": 56
+        "local": 55
       },
       "MO": {
         "checked": 76,
-        "local": 39
+        "local": 38
       },
       "TW": {
         "checked": 139,
-        "local": 89
+        "local": 88
       },
       "JP": {
         "checked": 155,
-        "local": 39
+        "local": 37
       },
       "KR": {
         "checked": 162,
@@ -160,22 +160,24 @@
     },
     "seed_verdicts": {
       "HK": {
-        "not-local": 69,
+        "not-local": 70,
         "unresolved": 1
       },
       "MO": {
-        "not-local": 33,
+        "not-local": 34,
         "follows-asker": 3,
         "unresolved": 1
       },
       "TW": {
-        "not-local": 50
+        "not-local": 50,
+        "unresolved": 1
       },
       "JP": {
-        "not-local": 116
+        "not-local": 118
       },
       "KR": {
-        "not-local": 52
+        "not-local": 51,
+        "unresolved": 1
       },
       "SG": {
         "not-local": 70
@@ -218,6 +220,9 @@
           "acer.com",
           "bnext.com.tw",
           "bot.com.tw"
+        ],
+        "unresolved": [
+          "matsu.gov.tw"
         ]
       },
       "JP": {
@@ -236,6 +241,9 @@
           "baemin.com",
           "banksalad.com",
           "bunjang.co.kr"
+        ],
+        "unresolved": [
+          "tvn.co.kr"
         ]
       },
       "SG": {
@@ -249,9 +257,9 @@
       }
     },
     "verdicts": {
-      "not-local": 458,
-      "unresolved": 38,
-      "cn-view-elsewhere": 12
+      "not-local": 165,
+      "unresolved": 39,
+      "cn-view-elsewhere": 10
     },
     "controls": {
       "checked": 114,

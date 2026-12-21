@@ -1,6 +1,6 @@
 # DomainNova - HK domains
-# Generated: 2026-12-14T16:45:50Z
-# Count: 225
+# Generated: 2026-12-21T08:15:56Z
+# Count: 226
 163.net
 163vip.com
 313.com
@@ -53,6 +53,7 @@ cuhkmc.hk
 cxexpress.com
 dahsing.com
 dbs.com.hk
+ddzhen-ao.com
 dimbuy.com
 directel.mo
 discuss.com.hk
@@ -123,6 +124,7 @@ hongkongairlines.com
 hongkongdaily.net
 hongkongpost.hk
 hsbc.com.hk
+hunchunnet.com
 huoche.net
 hxblzt.com
 hyab.gov.hk
@@ -171,7 +173,7 @@ openrice.com
 paopaoche.net
 pccw.com
 polyu.edu.hk
-qbaobei.com
+qianggen.com
 qiuyi.cn
 rthk.hk
 sb.gov.hk
@@ -181,6 +183,7 @@ sfc.hk
 sfu.edu.hk
 singtao.com
 smartone.com
+snowbeer.cn
 snsnb.com
 starworldmacau.com
 staticfile.org
@@ -214,14 +217,12 @@ winbaicai.com
 winglungbank.com
 wse.org
 xiaohei.com
-xpcha.com
 xsjk.net
 xtep.com.hk
 yadvertising.com.hk
 yahoo.com.hk
 yata.hk
 yesstyle.com
-ys137.com
 za.group
 zatech.com
 zjsenyu.com

@@ -1,6 +1,6 @@
 # DomainNova - JP domains
-# Generated: 2026-12-14T16:45:50Z
-# Count: 279
+# Generated: 2026-12-21T08:15:56Z
+# Count: 281
 2023rokpisummit.kr
 2026wbc.jp
 4gamer.net
@@ -8,7 +8,6 @@ airregi.jp
 amazon.co.jp
 ameba.jp
 ana.co.jp
-anadf.com
 anime-manga.jp
 aobagakuen.or.jp
 asahi.com
@@ -51,14 +50,15 @@ e-gov.go.jp
 e-ninbai.jp
 env.go.jp
 eposcard.co.jp
+eurokn.com
 expomikke.jp
 ezweb.ne.jp
 fastretailing.com
 fsa.go.jp
 fujitsu.com
 geniee.jp
+geocities.jp
 gjdsc.or.kr
-gjsad.or.kr
 golf-jalan.net
 gov-online.go.jp
 gurunavi.com
@@ -261,8 +261,10 @@ xn--wgv71a119e.jp
 xserver.co.jp
 xserver.ne.jp
 yahoo.co.jp
+yahoo.jp
 yamada-denki.jp
 yc1.co.jp
+yj.pn
 yjtag.jp
 ymobile.jp
 ync.ne.jp

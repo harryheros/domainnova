@@ -1,11 +1,12 @@
 # DomainNova - KR domains
-# Generated: 2026-12-14T16:45:50Z
-# Count: 913
+# Generated: 2026-12-21T08:15:56Z
+# Count: 955
 110.go.kr
 11st.co.kr
 120dasan.or.kr
 129.go.kr
 1365.go.kr
+2027nonsanexpo.or.kr
 2028ulsanexpo.or.kr
 29sfilm.com
 50plus.or.kr
@@ -28,6 +29,7 @@ ansan.go.kr
 anseong.go.kr
 anyang.go.kr
 arte.co.kr
+asan.go.kr
 assembly.go.kr
 auction.co.kr
 baemin.com
@@ -40,6 +42,7 @@ better.go.kr
 bgdc.co.kr
 bgnmh.go.kr
 bhc.co.kr
+bhm.or.kr
 bikeseoul.com
 bitgaram.go.kr
 bitown.or.kr
@@ -48,28 +51,39 @@ bizspring.net
 boho.or.kr
 bojo.go.kr
 bokjiro.go.kr
+brcn.go.kr
 bucheon.go.kr
 buk.daegu.kr
 bukgucouncil.daegu.kr
 bunjang.co.kr
 bus.go.kr
 busan.go.kr
+buyeo.go.kr
+cacf.or.kr
 cafe24.com
+camc.or.kr
 car365.go.kr
 cartuning.kr
+ccon.kr
 ccourt.go.kr
 ccrs.or.kr
 cct.go.kr
 census.go.kr
+cepa.or.kr
 cgv.co.kr
+cheonan.go.kr
 cheongwon.go.kr
+cheongyang.go.kr
 chest.or.kr
 childcare.go.kr
 chosun.com
 chosunhnb.com
 chungbuk.go.kr
+chungcheong2027.com
+chungcheongmu.go.kr
 chungnam.go.kr
 chungnam.net
+cihc.or.kr
 cio-whistleblower.go.kr
 cio.go.kr
 ciss.go.kr
@@ -79,8 +93,16 @@ cjonstyle.com
 clean.go.kr
 cleanbudongsan.go.kr
 cleaneye.go.kr
+clehrd.or.kr
 clien.net
+cn119.go.kr
+cnbms.or.kr
+cncidc.kr
+cndc.kr
+cni.re.kr
 cnmh.go.kr
+cnsinbo.co.kr
+cnsu.ac.kr
 codil.or.kr
 comwel.or.kr
 consumer.go.kr
@@ -90,6 +112,7 @@ counterscam112.go.kr
 coupang.com
 coupangplay.com
 crms.go.kr
+ctp.or.kr
 cuk.edu
 curlysue.co.kr
 customs.go.kr
@@ -106,6 +129,7 @@ dalseocouncil.daegu.kr
 dalseong.daegu.kr
 dalseong.go.kr
 danawa.com
+dangjin.go.kr
 dapa.go.kr
 data.go.kr
 daum.net
@@ -147,7 +171,6 @@ dudc.or.kr
 dww.kr
 e-gen.or.kr
 e-health.go.kr
-e-himart.co.kr
 e-inteco.co.kr
 e-policy.or.kr
 eais.go.kr
@@ -216,6 +239,7 @@ genie.co.kr
 geomdan.go.kr
 geps.or.kr
 geumcheon.go.kr
+geumsan.go.kr
 gfgf.kr
 gfi.or.kr
 gfspi.or.kr
@@ -255,6 +279,8 @@ gjf.or.kr
 gji.re.kr
 gjjobgo.com
 gjlabor.org
+gjmc.or.kr
+gjsad.or.kr
 gjsinbo.or.kr
 gjtic.go.kr
 gjto.or.kr
@@ -268,6 +294,7 @@ gmcc.co.kr
 gmhc.kr
 gmr.or.kr
 gojobs.go.kr
+gongju.go.kr
 gongyoungshop.kr
 goodprice.go.kr
 gosi.go.kr
@@ -303,6 +330,7 @@ gwcouncil.kr
 gwd.go.kr
 gwff.kr
 gyeongnam.go.kr
+gyeryong.go.kr
 gyeyang.go.kr
 haier.co.kr
 hana-aamc.com
@@ -351,10 +379,13 @@ hmall.com
 hnsmall.com
 homeplus.co.kr
 hometax.go.kr
+hongseong.go.kr
 hrdkorea.or.kr
 hsad.co.kr
 hscity.go.kr
+hsmc.or.kr
 humanrights.go.kr
+hunet.co.kr
 hybecorp.com
 hyotown.or.kr
 hyundai.com
@@ -382,6 +413,7 @@ ifwf.or.kr
 igc.or.kr
 ih.co.kr
 ii.re.kr
+ikcc.or.kr
 ilovegohyang.go.kr
 incheon.go.kr
 incheonairport.kr
@@ -394,6 +426,7 @@ interpark.com
 investkorea.org
 investseoul.kr
 ips.go.kr
+islandbiennale.or.kr
 ismartcity.co.kr
 isms-p.or.kr
 isplus.com
@@ -671,6 +704,8 @@ nlobbygo.kr
 nmc.or.kr
 nmhc.go.kr
 nonghyup.com
+nongsarang.co.kr
+nonsan.go.kr
 nosmokeguide.go.kr
 nowon.kr
 nps.or.kr
@@ -710,6 +745,7 @@ pstatic.net
 purmee.kr
 pyeongtaek.go.kr
 rda.go.kr
+realtyprice.kr
 reb.or.kr
 recycling-info.or.kr
 redcross.or.kr
@@ -741,9 +777,12 @@ sejong.go.kr
 sejongpac.or.kr
 sekh.or.kr
 seniorro.or.kr
+seocheon.go.kr
 seocho.go.kr
 seohae.go.kr
 seongnam.go.kr
+seosan.go.kr
+seosanmc.or.kr
 seoul.go.kr
 seoul1366.or.kr
 seoulaihub.kr
@@ -818,6 +857,8 @@ suseong.kr
 suwanenergy.co.kr
 suwon.go.kr
 swr.or.kr
+taean.go.kr
+tago.go.kr
 tesat.or.kr
 thehyundai.com
 themusical.co.kr
@@ -868,6 +909,7 @@ wadiz.kr
 weather.go.kr
 webtoons.com
 webwatch.or.kr
+weihai.tv
 welfare.seoul.kr
 wemakeprice.com
 wetax.go.kr
@@ -879,7 +921,6 @@ wooribank.com
 wooricard.com
 wooricredit.com
 woorifcapital.com
-woorifg.com
 woorifis.com
 woorifoundation.or.kr
 woorifs.co.kr
@@ -901,6 +942,7 @@ yeongjong.go.kr
 yeonsu.go.kr
 yeosun1019.go.kr
 yes24.com
+yesan.go.kr
 yessign.or.kr
 yestrade.go.kr
 ygentertainment.com

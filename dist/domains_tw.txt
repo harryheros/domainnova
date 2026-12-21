@@ -1,6 +1,6 @@
 # DomainNova - TW domains
-# Generated: 2026-12-14T16:45:50Z
-# Count: 268
+# Generated: 2026-12-21T08:15:56Z
+# Count: 266
 100.com.tw
 104.com.tw
 1111.com.tw
@@ -174,7 +174,6 @@ phototaiwan.com
 piapp.com.tw
 pixnet.net
 post.gov.tw
-ppt.cc
 president.gov.tw
 pthg.gov.tw
 pts.org.tw
@@ -184,11 +183,11 @@ quanta.com.tw
 railway.gov.tw
 rakuya.com.tw
 richart.tw
-rimg.com.tw
 rocsf.org.tw
 rti.org.tw
 ruten.com.tw
 scsb.com.tw
+scupio.com
 setn.com
 shopee.tw
 sinica.edu.tw
@@ -219,7 +218,6 @@ tasker.com.tw
 tavis.tw
 tca.org.tw
 tcb-bank.com.tw
-tcn.tw
 teema.org.tw
 thsrc.com.tw
 tkec.com.tw

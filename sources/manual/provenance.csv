@@ -156,8 +156,10 @@ domain,origin,origin_detail,nominated
 57616.com,link-crawl,drivergenius.com,2026-11-19
 58cdn.com.cn,manual,added by hand,2026-03-28
 58che.com,link-crawl,wuba.com,2026-11-19
+58wos.com.cn,link-crawl,chinahr.com,2026-11-30
 5any.com,link-crawl,cqu.edu.cn,2026-11-19
 5fen.com,link-crawl,tieyou.com,2026-11-19
+5moban.com,link-crawl,cn-huahai.com,2026-11-30
 5thhospital.com,link-crawl,fudan.edu.cn,2026-11-19
 6.cn,link-crawl,sgzhan.com,2026-11-19
 618xz.com,ip-neighbor,120.48.6.179,2026-10-27
@@ -255,6 +257,7 @@ affcensus.go.kr,link-crawl,kostat.go.kr,2026-11-19
 agentone.cn,link-crawl,umeng.com,2026-11-19
 agoda.com,link-crawl,mylink.com.tw,2026-11-23
 agrant.cn,link-crawl,ralphlauren.cn,2026-11-19
+agromarket.kr,link-crawl,daegu.go.kr,2026-11-30
 ahrcu.com,manual,"first extended.txt, curated by hand",2026-03-27
 ai-bot.cn,link-crawl,processon.com,2026-11-19
 aia.com.cn,ct-logs,%.cn,2026-07-01
@@ -279,6 +282,7 @@ akmall.com,manual,added by hand,2026-04-29
 alcasset.com,link-crawl,aliyun.com,2026-11-19
 aleenote.cn,ip-neighbor,124.251.34.141,2026-11-03
 aleenote.com,ip-neighbor,124.251.34.141,2026-11-03
+ali213.hk,link-crawl,ali213.net,2026-11-19
 ali213.net,manual,added by hand,2026-04-10
 alibaba.cn,manual,added by hand,2026-03-28
 alibaba.com,ip-neighbor,203.119.169.227,2026-11-03
@@ -404,6 +408,7 @@ baomihua.com,manual,"first extended.txt, curated by hand",2026-03-27
 baomitu.com,link-crawl,fotile.com,2026-11-19
 baoyan.com,link-crawl,enorth.com.cn,2026-11-19
 barrons.com.cn,link-crawl,tmtpost.com,2026-11-19
+bbnjxiamen.cn,link-crawl,chinadaily.com.cn,2026-11-30
 bbtnews.com.cn,manual,added by hand,2026-04-10
 bceg.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 bdfund.cn,link-crawl,1234567.com.cn,2026-11-19
@@ -411,6 +416,7 @@ bear-electric.com,manual,"first extended.txt, curated by hand",2026-03-27
 bear20.com,ip-neighbor,120.48.6.179,2026-10-27
 beareyes.com.cn,link-crawl,mydrivers.com,2026-11-19
 beauty-works.cn,ct-logs,%.cn,2026-07-01
+beautyindaegu.com,link-crawl,daegu.go.kr,2026-11-30
 beibei.com,manual,added by hand,2026-04-10
 beihuxinwen.cn,link-crawl,rednet.cn,2026-11-19
 beijingliwu.com.cn,link-crawl,visitbeijing.com.cn,2026-11-19
@@ -506,6 +512,8 @@ bthotels.com,manual,"first extended.txt, curated by hand",2026-03-27
 btime.com,manual,added by hand,2026-03-28
 bucheon.go.kr,link-crawl,gg.go.kr,2026-11-19
 bugu120.com,link-crawl,39.net,2026-11-19
+buk.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
+bukgucouncil.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
 bus.go.kr,link-crawl,seoul.go.kr,2026-11-19
 buy123.com.tw,manual,added by hand,2026-04-21
 buydk.cn,ct-logs,%.cn,2026-07-01
@@ -526,6 +534,7 @@ bytedns.net,manual,added by hand,2026-03-28
 c-ctrip.com,link-crawl,tieyou.com,2026-11-19
 c114.com.cn,link-crawl,ithome.com,2026-11-19
 c5game.com,link-crawl,9377.com,2026-11-19
+ca-pgc.org,link-crawl,chinadaily.com.cn,2026-11-30
 cacdtsc.cn,link-crawl,cac.gov.cn,2026-11-19
 cace-ns.org.cn,ip-neighbor,219.239.97.52,2026-10-27
 cachet.com.cn,link-crawl,aoyou.com,2026-11-19
@@ -680,6 +689,7 @@ childcare.go.kr,link-crawl,ulsan.go.kr,2026-11-19
 childrenshospital.org.cn,manual,"first extended.txt, curated by hand",2026-03-27
 china-greenfund.com,link-crawl,1234567.com.cn,2026-11-19
 china-hxwj.com,link-crawl,www.china-hzz.com,2026-11-19
+china-hzz.com,link-crawl,china-hxwj.com,2026-11-30
 china-invs.cn,ct-logs,%.cn,2026-07-01
 china-look.com.cn,ip-neighbor,202.130.245.42,2026-11-19
 china-online.com.cn,ip-neighbor,202.130.245.42,2026-11-19
@@ -708,9 +718,11 @@ chinanews.com,link-crawl,bjnews.com.cn,2026-11-19
 chinanews.com.cn,manual,added by hand,2026-03-28
 chinansc.cn,link-crawl,mee.gov.cn,2026-11-19
 chinansecpa.cn,link-crawl,mee.gov.cn,2026-11-19
+chinaopticsvalley.com,link-crawl,chinadaily.com.cn,2026-11-30
 chinaott.com,link-crawl,cctv.com,2026-11-19
 chinapay.com,manual,added by hand,2026-03-28
 chinasilk.com,manual,"first extended.txt, curated by hand",2026-03-27
+chinasme.cn,link-crawl,chinahr.com,2026-11-30
 chinaso.com,manual,added by hand,2026-04-10
 chinastock.com,manual,"first extended.txt, curated by hand",2026-03-27
 chinastock.com.cn,link-crawl,1234567.com.cn,2026-11-19
@@ -816,6 +828,7 @@ cnfm.org.cn,link-crawl,visitbeijing.com.cn,2026-11-19
 cnfol.com,link-crawl,fg001.com,2026-11-19
 cngold.com.cn,link-crawl,stockstar.com,2026-11-19
 cngongji.cn,link-crawl,news.cn,2026-11-19
+cnhcty.com,link-crawl,china-hxwj.com,2026-11-30
 cnhnb.com,link-crawl,familydoctor.com.cn,2026-11-19
 cnht.com.cn,ct-logs,%.cn,2026-07-01
 cnhubei.com,link-crawl,douyu.com,2026-11-19
@@ -865,6 +878,7 @@ coreshub.cn,link-crawl,qingcloud.com,2026-11-19
 cosco.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 coscoshipping.com,manual,"first extended.txt, curated by hand",2026-03-27
 costco.com.tw,manual,added by hand,2026-04-21
+counterscam112.go.kr,link-crawl,daegu.go.kr,2026-11-30
 cpbl.com.tw,link-crawl,mylink.com.tw,2026-11-19
 cpiccdn.com,link-crawl,www.aaic.com.cn,2026-11-19
 cpicfunds.com,link-crawl,www.aaic.com.cn,2026-11-19
@@ -906,11 +920,14 @@ csfunds.com.cn,link-crawl,1234567.com.cn,2026-11-19
 csic.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 csindex.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 cssn.cn,link-crawl,whu.edu.cn,2026-11-19
+csstoday.cn,link-crawl,cssn.cn,2026-11-30
+csstoday.net,link-crawl,cssn.cn,2026-11-30
 cstcloud.cn,ip-neighbor,159.226.27.40,2026-10-28
 cstcloud.org,ip-neighbor,159.226.27.40,2026-10-28
 cstnet.net.cn,ip-neighbor,159.226.27.40,2026-10-28
 ct10000.com,manual,added by hand,2026-03-28
 ctdf.org.cn,link-crawl,www.chsi.cn,2026-11-19
+ctfdam.com,link-crawl,chowtaifook.com,2026-11-30
 ctfmall.com,link-crawl,chowtaifook.com,2026-11-19
 ctfund.com,link-crawl,1234567.com.cn,2026-11-19
 ctgoodjobs.hk,manual,added by hand,2026-04-29
@@ -939,17 +956,26 @@ cybersac.cn,link-crawl,cac.gov.cn,2026-11-19
 cydf.org.cn,link-crawl,39.net,2026-11-19
 cyts.cn,manual,"first extended.txt, curated by hand",2026-03-27
 cyts.com,link-crawl,aoyou.com,2026-11-19
+cytsbiz.com,link-crawl,aoyou.com,2026-11-19
 czbank.com,manual,"first extended.txt, curated by hand",2026-03-27
 czbank.com.cn,link-crawl,czbank.com,2026-11-19
 czcb.com.cn,ct-logs,%.cn,2026-07-01
 cztv.com,link-crawl,fjsen.com,2026-11-19
 d.cn,link-crawl,appchina.com,2026-11-19
 dabdub.cn,link-crawl,ilovegoogle.cn,2026-11-19
+daegucidcp.kr,link-crawl,daegu.go.kr,2026-11-30
+daegucitytour.com,link-crawl,daegu.go.kr,2026-11-30
+daegumc.co.kr,link-crawl,daegu.go.kr,2026-11-30
+dafco.or.kr,link-crawl,daegu.go.kr,2026-11-30
 dafund.com,manual,"first extended.txt, curated by hand",2026-03-27
 dahe.cn,manual,"first extended.txt, curated by hand",2026-03-27
 daikin-china.com.cn,ct-logs,%.cn,2026-07-01
 daitda.or.kr,link-crawl,gwangju.go.kr,2026-11-19
 dali-foods.com,manual,"first extended.txt, curated by hand",2026-03-27
+dalseo.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
+dalseocouncil.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
+dalseong.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
+dalseong.go.kr,link-crawl,daegu.go.kr,2026-11-30
 danews.cc,link-crawl,vgtime.com,2026-11-19
 dangbei.com,link-crawl,drivergenius.com,2026-11-19
 dangjian.cn,link-crawl,cac.gov.cn,2026-11-19
@@ -1000,7 +1026,15 @@ dfcfs.com,link-crawl,18.com.cn,2026-11-19
 dfcfw.com,link-crawl,trade.1234567.com.cn,2026-11-19
 dfgou.cn,link-crawl,ocj.com.cn,2026-11-19
 dfham.com,link-crawl,1234567.com.cn,2026-11-19
+dge.go.kr,link-crawl,daegu.go.kr,2026-11-30
+dgfc.or.kr,link-crawl,daegu.go.kr,2026-11-30
+dgfca.or.kr,link-crawl,daegu.go.kr,2026-11-30
+dghealth.or.kr,link-crawl,daegu.go.kr,2026-11-30
 dgmif.re.kr,link-crawl,mohw.go.kr,2026-11-19
+dgparking.or.kr,link-crawl,daegu.go.kr,2026-11-30
+dgs.go.kr,link-crawl,daegu.go.kr,2026-11-30
+dgscouncil.go.kr,link-crawl,daegu.go.kr,2026-11-30
+dgwater.go.kr,link-crawl,daegu.go.kr,2026-11-30
 dgzq.com.cn,link-crawl,1234567.com.cn,2026-11-19
 dhsz.cn,link-crawl,sina.com.cn,2026-11-19
 diantuo.com,link-crawl,3dmgame.com,2026-11-19
@@ -1012,9 +1046,11 @@ dimins.com.cn,ct-logs,%.com.cn,2026-03-28
 dingding.xin,ip-neighbor,106.11.43.160,2026-11-19
 dingtalk.jp,link-crawl,taobao.com,2026-11-19
 dingtalkapps.com,ip-neighbor,106.11.43.160,2026-11-19
+dip.or.kr,link-crawl,daegu.go.kr,2026-11-30
 diqua.com,link-crawl,whirlpool.com.cn,2026-11-19
 directel.mo,link-crawl,directel.com.mo,2026-11-19
 directhr.cn,ct-logs,%.cn,2026-07-01
+discuz.vip,link-crawl,chiphell.com,2026-11-30
 ditan.org.cn,manual,"first extended.txt, curated by hand",2026-03-27
 diyiyou.com,link-crawl,9game.cn,2026-11-19
 djxrmyy.com,link-crawl,gog.cn,2026-11-19
@@ -1033,10 +1069,12 @@ docuchina.cn,link-crawl,cctv.com,2026-11-19
 dom.com.cn,link-crawl,define.com.cn,2026-11-19
 domain.cn,link-crawl,rockwell.com.cn,2026-11-19
 doname.com,link-crawl,dns.la,2026-11-19
+dong.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
 dongcaijijin.com,link-crawl,1234567.com.cn,2026-11-19
 dongchedi.com,manual,"first extended.txt, curated by hand",2026-03-27
 dongfeng.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 donggu.kr,link-crawl,gwangju.go.kr,2026-11-19
+donggucl.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
 donghaifunds.com,link-crawl,1234567.com.cn,2026-11-19
 dongjak.go.kr,link-crawl,seoul.go.kr,2026-11-19
 dongyingnews.cn,link-crawl,enorth.com.cn,2026-11-19
@@ -1055,6 +1093,8 @@ douyucdn2.cn,link-crawl,douyu.com,2026-11-19
 downxia.com,link-crawl,ali213.net,2026-11-19
 downza.cn,manual,added by hand,2026-04-10
 doyo.cn,link-crawl,3dmgame.com,2026-11-19
+dpfc.or.kr,link-crawl,daegu.go.kr,2026-11-30
+dpi.re.kr,link-crawl,daegu.go.kr,2026-11-30
 dpm.org.cn,link-crawl,visitbeijing.com.cn,2026-11-19
 dps.org.hk,link-crawl,citibank.com.hk,2026-11-19
 dragonfly.fm,manual,"first extended.txt, curated by hand",2026-03-27
@@ -1064,13 +1104,16 @@ driverdr.com,manual,added by hand,2026-04-10
 drivergenius.com,manual,added by hand,2026-04-10
 dscitroen.com.cn,ct-logs,%.com.cn,2026-03-28
 dswxyjy.org.cn,link-crawl,cac.gov.cn,2026-11-19
+dtro.or.kr,link-crawl,daegu.go.kr,2026-11-30
 dtstudyclub.cn,ct-logs,%.cn,2026-07-01
 duba.com,link-crawl,drivergenius.com,2026-11-19
 duba.net,link-crawl,drivergenius.com,2026-11-19
+dudc.or.kr,link-crawl,daegu.go.kr,2026-11-30
 duote.com,manual,added by hand,2026-04-10
 duotegame.com,link-crawl,ali213.net,2026-11-19
 duowan.com,manual,"first extended.txt, curated by hand",2026-03-27
 duxiu.com,manual,"first extended.txt, curated by hand",2026-03-27
+dww.kr,link-crawl,daegu.go.kr,2026-11-30
 dwzq.com.cn,link-crawl,1234567.com.cn,2026-11-19
 dxamc.cn,link-crawl,1234567.com.cn,2026-11-19
 dxrm.org.cn,link-crawl,rednet.cn,2026-11-19
@@ -1094,6 +1137,7 @@ e-policy.or.kr,link-crawl,motie.go.kr,2026-11-19
 e1988.com,link-crawl,bookschina.com,2026-11-19
 e23.cn,link-crawl,dzwww.com,2026-11-19
 e7play.com.tw,link-crawl,mylink.com.tw,2026-11-19
+eais.go.kr,link-crawl,daegu.go.kr,2026-11-30
 east.net,link-crawl,waterclean.cn,2026-11-19
 eastday.com,manual,"first extended.txt, curated by hand",2026-03-27
 eastlady.cn,link-crawl,familydoctor.com.cn,2026-11-19
@@ -1156,6 +1200,7 @@ enlight.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 enn.cn,manual,"first extended.txt, curated by hand",2026-03-27
 enongxian.com,ip-neighbor,220.196.85.123,2026-03-28
 enorth.com.cn,manual,added by hand,2026-04-10
+enviagro.go.kr,link-crawl,daegu.go.kr,2026-11-30
 eoc.org.hk,link-crawl,hkapa.edu,2026-11-19
 eol.cn,link-crawl,cernet.edu.cn,2026-11-19
 ep.go.kr,link-crawl,seoul.go.kr,2026-11-19
@@ -1178,6 +1223,7 @@ etao.com,manual,"first extended.txt, curated by hand",2026-03-27
 etmall.com.tw,manual,added by hand,2026-04-21
 etoote.com,ip-neighbor,103.107.217.26,2026-11-19
 eum.go.kr,link-crawl,gg.go.kr,2026-11-19
+ev.or.kr,link-crawl,daegu.go.kr,2026-11-30
 evaluation.go.kr,link-crawl,motie.go.kr,2026-11-19
 evask360.com,link-crawl,chinabyte.com,2026-11-19
 evebattery.com,manual,"first extended.txt, curated by hand",2026-03-27
@@ -1185,6 +1231,7 @@ everdns.com,link-crawl,22.cn,2026-11-19
 everhub.cn,ip-neighbor,123.206.4.34,2026-11-09
 ex.co.kr,link-crawl,ulsan.go.kr,2026-11-19
 exam.gov.tw,manual,added by hand,2026-04-21
+exco.co.kr,link-crawl,daegu.go.kr,2026-11-30
 expomikke.jp,link-crawl,city.yokohama.lg.jp,2026-11-19
 export119.go.kr,link-crawl,moef.go.kr,2026-11-19
 expreview.com,link-crawl,vgtime.com,2026-11-19
@@ -1267,6 +1314,7 @@ fjtv.net,link-crawl,fjsen.com,2026-11-19
 fjweijian.cn,link-crawl,fujian.gov.cn,2026-11-19
 fjwyw.com,link-crawl,fjsen.com,2026-11-19
 flash.cn,link-crawl,2144.cn,2026-11-19
+floodmap.go.kr,link-crawl,daegu.go.kr,2026-11-30
 fltrp.com,link-crawl,bfsu.edu.cn,2026-11-19
 flyme.cn,ip-neighbor,119.147.162.254,2026-10-27
 flyme.com,ip-neighbor,119.147.162.254,2026-10-27
@@ -1285,6 +1333,7 @@ foshanlighting.com,manual,"first extended.txt, curated by hand",2026-03-27
 fossilchina.cn,ct-logs,%.cn,2026-07-01
 foton.com,manual,"first extended.txt, curated by hand",2026-03-27
 founderff.com,link-crawl,1234567.com.cn,2026-11-19
+founderfx.cn,link-crawl,cssn.cn,2026-11-30
 foundersc.com,link-crawl,1234567.com.cn,2026-11-19
 foxitsoftware.cn,link-crawl,processon.com,2026-11-19
 foxmail.com.cn,ip-neighbor,175.178.31.185,2026-10-27
@@ -1334,6 +1383,7 @@ gameark.cn,link-crawl,kunlun.com,2026-11-19
 gamedog.cn,link-crawl,3dmgame.com,2026-11-19
 gameres.com,link-crawl,a9vg.com,2026-11-19
 gamersky.com,manual,added by hand,2026-04-10
+gamersky.hk,link-crawl,gamersky.com,2026-11-19
 ganfeng.com,manual,"first extended.txt, curated by hand",2026-03-27
 gangbuk.go.kr,link-crawl,seoul.go.kr,2026-11-19
 gangdong.go.kr,link-crawl,seoul.go.kr,2026-11-19
@@ -1430,6 +1480,7 @@ gill.or.kr,link-crawl,gg.go.kr,2026-11-19
 gimpo.go.kr,link-crawl,gg.go.kr,2026-11-19
 giro.or.kr,link-crawl,mohw.go.kr,2026-11-19
 gis-heritage.go.kr,link-crawl,gg.go.kr,2026-11-19
+gis.go.kr,link-crawl,daegu.go.kr,2026-11-30
 gitcafe.com,ip-neighbor,42.192.175.15,2026-06-08
 gitcode.com,manual,"first extended.txt, curated by hand",2026-03-27
 gitee-ai.com,ip-neighbor,180.76.198.225,2026-10-28
@@ -1476,6 +1527,7 @@ godwithus.cn,ct-logs,%.cn,2026-07-01
 gog.cn,manual,added by hand,2026-04-10
 gogbuy.com,link-crawl,gog.cn,2026-11-19
 gogoslim.com.cn,ct-logs,%.cn,2026-07-01
+gojobs.go.kr,link-crawl,daegu.go.kr,2026-11-30
 goldlion.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 golf-jalan.net,link-crawl,suumo.jp,2026-11-19
 golingo.cn,link-crawl,bfsu.edu.cn,2026-11-19
@@ -1488,7 +1540,9 @@ gotion.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 goubuli.com,manual,"first extended.txt, curated by hand",2026-03-27
 govwza.cn,link-crawl,www.lueyang.gov.cn,2026-11-19
 gowinamc.com,link-crawl,1234567.com.cn,2026-11-19
+gowuxi.com,link-crawl,chinadaily.com.cn,2026-11-30
 goyang.go.kr,link-crawl,gg.go.kr,2026-11-19
+gozhangye.com.cn,link-crawl,chinadaily.com.cn,2026-11-30
 gp.go.kr,link-crawl,gg.go.kr,2026-11-19
 gpbfair.kr,link-crawl,incheon.go.kr,2026-11-19
 gphqw.cn,link-crawl,familydoctor.com.cn,2026-11-19
@@ -1525,6 +1579,7 @@ guangmingdaily.cn,link-crawl,hust.edu.cn,2026-11-19
 guangyuanol.cn,link-crawl,familydoctor.com.cn,2026-11-19
 guazi.com,manual,"first extended.txt, curated by hand",2026-03-27
 gunpo.go.kr,link-crawl,gg.go.kr,2026-11-19
+gunwi.go.kr,link-crawl,daegu.go.kr,2026-11-30
 guodu.com,link-crawl,1234567.com.cn,2026-11-19
 guokr.com,manual,added by hand,2026-04-10
 guokr.net,link-crawl,guokr.com,2026-11-19
@@ -1538,6 +1593,7 @@ gwangjucfc.kr,link-crawl,gwangju.go.kr,2026-11-19
 gwangjujob.org,link-crawl,gwangju.go.kr,2026-11-19
 gwangjusports.org,link-crawl,gwangju.go.kr,2026-11-19
 gwangsan.go.kr,link-crawl,gwangju.go.kr,2026-11-19
+gwcouncil.kr,link-crawl,daegu.go.kr,2026-11-30
 gwd.go.kr,link-crawl,gg.go.kr,2026-11-19
 gwff.kr,link-crawl,gg.go.kr,2026-11-19
 gwpst.com,link-crawl,greatwall.com.cn,2026-11-19
@@ -1563,6 +1619,7 @@ haday.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 haers.com,manual,"first extended.txt, curated by hand",2026-03-27
 haidii.com,link-crawl,dict.cn,2026-11-19
 haier.co.kr,link-crawl,haier.com,2026-11-19
+hairuibo.com,link-crawl,cn-huahai.com,2026-11-30
 haiwainet.cn,link-crawl,people.com.cn,2026-11-19
 hakone-ekiden.jp,link-crawl,yomiuri.co.jp,2026-11-19
 hana-aamc.com,link-crawl,hanabank.com,2026-11-19
@@ -1630,6 +1687,7 @@ hellotw.com,link-crawl,cnr.cn,2026-11-19
 henanxuexi.com,ip-neighbor,122.193.250.58,2026-06-16
 hengdian.com,manual,"first extended.txt, curated by hand",2026-03-27
 hengshannews.com.cn,link-crawl,rednet.cn,2026-11-19
+hengshuitaotong.com,link-crawl,wanghuaxiangsu.com,2026-11-19
 hengyuefund.com,link-crawl,1234567.com.cn,2026-11-19
 herborist.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 heritage.go.kr,link-crawl,gg.go.kr,2026-11-19
@@ -1672,7 +1730,9 @@ hktv.com.hk,link-crawl,hktvmall.com,2026-11-19
 hljnews.cn,link-crawl,scol.com.cn,2026-11-19
 hlunet.cn,link-crawl,rednet.cn,2026-11-19
 hlxxww.cn,link-crawl,rednet.cn,2026-11-19
+hm-chitiao.com,link-crawl,china-hxwj.com,2026-11-30
 hmall.com,link-crawl,danawa.com,2026-11-19
+hmtpty.com,link-crawl,china-hxwj.com,2026-11-30
 hn12377.cn,link-crawl,rednet.cn,2026-11-19
 hncb.com.tw,link-crawl,family.com.tw,2026-11-19
 hnchasing.com,link-crawl,1234567.com.cn,2026-11-19
@@ -1709,6 +1769,7 @@ hotjob.cn,link-crawl,lining.com,2026-11-19
 hotpepper.jp,link-crawl,suumo.jp,2026-11-19
 housefun.com.tw,link-crawl,mylink.com.tw,2026-11-19
 howxm.com,link-crawl,ucloud.cn,2026-11-19
+hprc.org.cn,link-crawl,cssn.cn,2026-11-30
 hps.com.cn,ct-logs,%.com.cn,2026-03-28
 hqrw.com.cn,link-crawl,people.com.cn,2026-11-19
 hrdkorea.or.kr,link-crawl,ulsan.go.kr,2026-11-19
@@ -1848,6 +1909,7 @@ integrity-funds.com,link-crawl,1234567.com.cn,2026-11-19
 intel.cn,link-crawl,mydrivers.com,2026-11-19
 internationjms.cn,link-crawl,hongkongdaily.net,2026-11-19
 invesco.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
+investkorea.org,link-crawl,daegu.go.kr,2026-11-30
 investor.org.cn,link-crawl,nffund.com,2026-11-19
 investorchina.cn,link-crawl,stockstar.com,2026-11-19
 investseoul.kr,link-crawl,seoul.go.kr,2026-11-19
@@ -1905,6 +1967,7 @@ jhnews.com.cn,link-crawl,zjol.com.cn,2026-11-19
 jhxww.cn,link-crawl,rednet.cn,2026-11-19
 jia.com,link-crawl,17k.com,2026-11-19
 jiahexinwen.cn,link-crawl,rednet.cn,2026-11-19
+jiankang.com,link-crawl,familydoctor.com.cn,2026-11-19
 jiankang114.com,link-crawl,familydoctor.com.cn,2026-11-19
 jianlibao.com,manual,"first extended.txt, curated by hand",2026-03-27
 jianshu.com,manual,added by hand,2026-03-28
@@ -1967,7 +2030,9 @@ jumei.com,manual,"first extended.txt, curated by hand",2026-03-27
 juminegov.go.kr,link-crawl,ulsan.go.kr,2026-11-19
 jun2020.com,ip-neighbor,43.137.211.13,2026-03-28
 juneyaoair.com,link-crawl,elong.com,2026-11-19
+jung.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
 junggu.seoul.kr,link-crawl,seoul.go.kr,2026-11-23
+junggucouncil.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
 jungnang.go.kr,link-crawl,seoul.go.kr,2026-11-19
 junlebao.com,manual,"first extended.txt, curated by hand",2026-03-27
 juyuwang.cn,link-crawl,ip138.com,2026-11-19
@@ -2193,6 +2258,7 @@ lexy.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 lfmall.co.kr,link-crawl,danawa.com,2026-11-19
 lg.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 lgbr.co.kr,link-crawl,lg.co.kr,2026-11-19
+lh.or.kr,link-crawl,daegu.go.kr,2026-11-30
 li-auto.com,manual,"first extended.txt, curated by hand",2026-03-27
 li-ning.com,ip-neighbor,106.14.197.85,2026-10-27
 li-ning.com.cn,ip-neighbor,106.14.197.85,2026-10-27
@@ -2235,6 +2301,7 @@ lmjx.cn,link-crawl,xcmg.com,2026-11-19
 lnd.com.cn,link-crawl,dzwww.com,2026-11-19
 lnrcu.com,manual,"first extended.txt, curated by hand",2026-03-27
 loasis.co.kr,link-crawl,hanjin.com,2026-11-19
+localdata.kr,link-crawl,daegu.go.kr,2026-11-30
 lofin365.go.kr,link-crawl,gg.go.kr,2026-11-19
 lofter.com,link-crawl,wbpic.ws.netease.com,2026-11-19
 logger.co.kr,link-crawl,moef.go.kr,2026-11-19
@@ -2326,6 +2393,7 @@ mclcinema.com,manual,added by hand,2026-04-29
 mcst.go.kr,link-crawl,gg.go.kr,2026-11-19
 mediav.com,link-crawl,wbpic.ws.netease.com,2026-11-19
 medical.or.kr,link-crawl,gg.go.kr,2026-11-19
+medicitydaegu.com,link-crawl,daegu.go.kr,2026-11-30
 medlinker.com,link-crawl,familydoctor.com.cn,2026-11-19
 meescc.cn,link-crawl,mee.gov.cn,2026-11-19
 meet99.com,link-crawl,17u.cn,2026-11-19
@@ -2398,6 +2466,7 @@ mobage.cn,ct-logs,%.cn,2026-07-01
 mockplus.cn,link-crawl,processon.com,2026-11-19
 modaily.cn,link-crawl,cpttm.org.mo,2026-11-19
 modelers.cn,link-crawl,ctyun.cn,2026-11-19
+modooground.com,link-crawl,daegu.go.kr,2026-11-30
 mods.go.kr,link-crawl,gg.go.kr,2026-11-19
 moer.cn,link-crawl,jiemian.com,2026-11-19
 mof.go.kr,link-crawl,ulsan.go.kr,2026-11-19
@@ -2471,6 +2540,7 @@ naacc.go.kr,link-crawl,kostat.go.kr,2026-11-19
 nagoya-u.ac.jp,link-crawl,hatena.ne.jp,2026-11-19
 najumh.go.kr,link-crawl,mohw.go.kr,2026-11-19
 nakanohito.jp,link-crawl,tokyo-np.co.jp,2026-11-19
+nam.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
 namdong.go.kr,link-crawl,incheon.go.kr,2026-11-19
 nameschina.com,link-crawl,wey.com.cn,2026-11-19
 nameslink.com,link-crawl,u8.cn,2026-11-19
@@ -2494,6 +2564,7 @@ ncfund.com.cn,link-crawl,1234567.com.cn,2026-11-19
 nchc.org.tw,link-crawl,mylink.com.tw,2026-11-19
 nchu.edu.tw,manual,added by hand,2026-04-21
 ncmh.go.kr,link-crawl,mohw.go.kr,2026-11-19
+ncpssd.cn,link-crawl,cssn.cn,2026-11-30
 ncrc.or.kr,link-crawl,mohw.go.kr,2026-11-19
 ncsc.org.cn,link-crawl,mee.gov.cn,2026-11-19
 ncss.cn,link-crawl,www.chsi.cn,2026-11-19
@@ -2503,6 +2574,7 @@ ndmi.go.kr,link-crawl,ulsan.go.kr,2026-11-19
 ndwww.cn,link-crawl,fjsen.com,2026-11-19
 neca.re.kr,link-crawl,mohw.go.kr,2026-11-19
 neeq.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
+neigbuy.com,link-crawl,tvb.com,2026-11-19
 nen.com.cn,manual,added by hand,2026-04-10
 neoremind.com,manual,"first extended.txt, curated by hand",2026-03-27
 neptunus.com,manual,"first extended.txt, curated by hand",2026-03-27
@@ -2536,6 +2608,7 @@ nfzz.net.cn,link-crawl,southcn.com,2026-11-19
 ngacn.cc,manual,added by hand,2026-03-28
 ngdsb.cn,link-crawl,hinews.cn,2026-11-19
 ngdsh.org.cn,link-crawl,shanghai.gov.cn,2026-11-19
+ngii.go.kr,link-crawl,daegu.go.kr,2026-11-30
 nhncorp.cn,ct-logs,%.cn,2026-07-01
 nhri.cn,link-crawl,mwr.gov.cn,2026-11-19
 ni.com,link-crawl,emerson.com.cn,2026-11-19
@@ -2578,6 +2651,7 @@ nst.re.kr,link-crawl,kist.re.kr,2026-11-19
 nt-gt.com,link-crawl,www.china-hzz.com,2026-11-19
 ntmetro.com.tw,link-crawl,mylink.com.tw,2026-11-19
 ntnu.edu.tw,manual,added by hand,2026-04-21
+nttfty.com,link-crawl,china-hxwj.com,2026-11-30
 nuflare.co.jp,link-crawl,toshiba.com.cn,2026-11-19
 nuke666.cn,ip-neighbor,39.156.70.37,2026-06-08
 numpy.org.cn,link-crawl,leiphone.com,2026-11-19
@@ -2633,8 +2707,10 @@ osmb.go.kr,link-crawl,gg.go.kr,2026-11-19
 othink.cn,ip-neighbor,116.153.78.163,2026-04-12
 otsukastone.co.jp,link-crawl,city.yokohama.lg.jp,2026-11-19
 ottcn.com,ip-neighbor,116.153.78.163,2026-04-12
+ourtour.com,link-crawl,cits.com.cn,2026-11-30
 ovi.com.cn,ct-logs,%.cn,2026-07-01
 ow.mk,ip-neighbor,220.181.7.203,2026-06-08
+oxwork.cn,link-crawl,compshare.cn,2026-11-30
 p5w.net,manual,"first extended.txt, curated by hand",2026-03-27
 pa18.com,manual,"first extended.txt, curated by hand",2026-03-27
 pagoda.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
@@ -2712,6 +2788,7 @@ piyao.org.cn,link-crawl,wbpic.ws.netease.com,2026-11-19
 pjbest.com,ip-neighbor,14.119.64.131,2026-10-27
 pku.org.cn,link-crawl,pku.edu.cn,2026-11-19
 placehold.jp,link-crawl,ana.co.jp,2026-11-19
+plainkorean.kr,link-crawl,daegu.go.kr,2026-11-30
 platformchinaplp.mo,link-crawl,gov.mo,2026-11-19
 plurk.com,manual,added by hand,2026-04-21
 pmda.go.jp,link-crawl,mizuho.co.jp,2026-11-19
@@ -2749,6 +2826,7 @@ ptt2.cc,link-crawl,ptt.cc,2026-11-23
 ptxw.com,link-crawl,fujian.gov.cn,2026-11-19
 puercn.com,manual,"first extended.txt, curated by hand",2026-03-27
 purekindfund.com,link-crawl,1234567.com.cn,2026-11-19
+purmee.kr,link-crawl,daegu.go.kr,2026-11-30
 py-axa.com,link-crawl,1234567.com.cn,2026-11-19
 pyamc.com,link-crawl,1234567.com.cn,2026-11-19
 pyeongtaek.go.kr,link-crawl,gg.go.kr,2026-11-19
@@ -2879,6 +2957,7 @@ rosefinchfund.com,link-crawl,1234567.com.cn,2026-11-19
 rossini.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 rsc-web.jp,link-crawl,suumo.jp,2026-11-19
 rsdown.cn,link-crawl,yesky.com,2026-11-19
+rszdh.cn,link-crawl,china-hxwj.com,2026-11-30
 rtfund.com,link-crawl,1234567.com.cn,2026-11-19
 ruidaamc.com,link-crawl,1234567.com.cn,2026-11-19
 ruijie.co.jp,link-crawl,ruijie.com.cn,2026-11-19
@@ -2925,6 +3004,7 @@ sasatto.jp,link-crawl,yomiuri.co.jp,2026-11-19
 sb.go.kr,link-crawl,seoul.go.kr,2026-11-19
 sba.kr,link-crawl,seoul.go.kr,2026-11-19
 sba.seoul.kr,link-crawl,seoul.go.kr,2026-11-23
+sbiz.or.kr,link-crawl,daegu.go.kr,2026-11-30
 scdaily.cn,link-crawl,scol.com.cn,2026-11-19
 scdpf.org.cn,link-crawl,scol.com.cn,2026-11-19
 scdsjzx.cn,link-crawl,scol.com.cn,2026-11-19
@@ -2936,10 +3016,13 @@ scgh.org,link-crawl,scol.com.cn,2026-11-23
 schneider-electric.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 scholarin.cn,link-crawl,cas.cn,2026-11-19
 schroders.cn,link-crawl,1234567.com.cn,2026-11-19
+scia.com.cn,link-crawl,chinadaily.com.cn,2026-11-30
+sciencenet.cn,link-crawl,csu.edu.cn,2026-11-30
 sciencestation.or.kr,link-crawl,kist.re.kr,2026-11-19
 sciengine.com,link-crawl,cas.cn,2026-11-19
 scimedia.cn,link-crawl,news.cn,2026-11-19
 scjx.cn,link-crawl,scol.com.cn,2026-11-19
+scoedu.cn,link-crawl,chinadaily.com.cn,2026-11-30
 scol.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 scph.cn,link-crawl,scol.com.cn,2026-11-19
 scpiyao.org.cn,link-crawl,tgbus.com,2026-11-19
@@ -3090,6 +3173,7 @@ skbank.com.tw,link-crawl,taishinbank.com.tw,2026-11-19
 skccsystems.cn,ct-logs,%.cn,2026-07-01
 skl.com.tw,link-crawl,taishinbank.com.tw,2026-11-19
 sklccc.com.cn,link-crawl,people.com.cn,2026-11-19
+sklib.cn,link-crawl,cssn.cn,2026-11-30
 skstoa.com,link-crawl,danawa.com,2026-11-19
 skycn.com,manual,added by hand,2026-04-10
 sm.cn,manual,added by hand,2026-03-28
@@ -3180,8 +3264,10 @@ sto.or.kr,link-crawl,seoul.go.kr,2026-11-19
 stocke.com.cn,link-crawl,1234567.com.cn,2026-11-19
 stockstar.com,manual,"first extended.txt, curated by hand",2026-03-27
 stone-export.cn,ct-logs,%.cn,2026-07-01
+study.daegu.kr,link-crawl,daegu.go.kr,2026-11-30
 studytimes.cn,link-crawl,cac.gov.cn,2026-11-19
 subaonet.com,link-crawl,dzwww.com,2026-11-19
+suido-pro.kanagawa.jp,link-crawl,city.yokohama.lg.jp,2026-11-30
 suishenyun.cn,ct-logs,%.cn,2026-07-01
 summerhome.cn,link-crawl,ilovegoogle.cn,2026-11-19
 sunac.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
@@ -3197,6 +3283,8 @@ sunwodafoundation.com,link-crawl,sunwoda.com,2026-11-19
 suofeiya.com,manual,"first extended.txt, curated by hand",2026-03-27
 superatm.tw,link-crawl,yuantabank.com.tw,2026-11-19
 surgerycast.com,ip-neighbor,116.153.78.163,2026-04-12
+surveys.kr,link-crawl,daegu.go.kr,2026-11-30
+suseong.kr,link-crawl,daegu.go.kr,2026-11-30
 susingfund.com,link-crawl,1234567.com.cn,2026-11-19
 suwanenergy.co.kr,link-crawl,gwangju.go.kr,2026-11-19
 suwon.go.kr,link-crawl,gg.go.kr,2026-11-19
@@ -3224,6 +3312,7 @@ szfw.org,link-crawl,17u.cn,2026-11-19
 szitic.com,manual,"first extended.txt, curated by hand",2026-03-27
 sznews.com,link-crawl,fjsen.com,2026-11-19
 szte.com,link-crawl,sse.org.cn,2026-11-19
+szzkb.com,link-crawl,china-hxwj.com,2026-11-30
 tabroom.jp,link-crawl,suumo.jp,2026-11-19
 taetea.com,manual,"first extended.txt, curated by hand",2026-03-27
 tagtic.cn,link-crawl,tgbus.com,2026-11-19
@@ -3287,6 +3376,7 @@ thehyundai.com,link-crawl,danawa.com,2026-11-19
 themusical.co.kr,link-crawl,yes24.com,2026-11-19
 thenewslens.com,manual,added by hand,2026-04-21
 theorychina.org,link-crawl,cac.gov.cn,2026-11-19
+theorychina.org.cn,link-crawl,cssn.cn,2026-11-30
 theplazamacao.com,link-crawl,venetianmacao.com,2026-11-19
 thfund.com.cn,link-crawl,1234567.com.cn,2026-11-19
 three-squirrels.com,manual,"first extended.txt, curated by hand",2026-03-27
@@ -3370,6 +3460,8 @@ tsingtao.com.cn,ct-logs,%.com.cn,2026-03-28
 tsit.com.tw,link-crawl,taishinbank.com.tw,2026-11-19
 tssco.com.tw,link-crawl,taishinbank.com.tw,2026-11-19
 tstartel.com,link-crawl,mylink.com.tw,2026-11-23
+ttg.co.kr,link-crawl,daegu.go.kr,2026-11-30
+ttp.org,link-crawl,daegu.go.kr,2026-11-30
 ttv.com.tw,manual,added by hand,2026-04-21
 ttvshopping.com.tw,link-crawl,ttv.com.tw,2026-11-19
 tudou.com,manual,added by hand,2026-03-28
@@ -3480,6 +3572,7 @@ w-shopping.co.kr,link-crawl,danawa.com,2026-11-19
 w1.or.kr,link-crawl,ulsan.go.kr,2026-11-19
 wa.or.kr,link-crawl,wooribank.com,2026-11-19
 wagmap.jp,link-crawl,city.sapporo.jp,2026-11-19
+wakool.net,link-crawl,yahoo.com.tw,2026-11-30
 walkerland.com.tw,link-crawl,mylink.com.tw,2026-11-19
 wallstreetcn.com,manual,added by hand,2026-04-10
 wan68.com,link-crawl,sina.com.cn,2026-11-23
@@ -3611,6 +3704,7 @@ xiaguan.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 xialv.com,link-crawl,17u.cn,2026-11-19
 xiami.com,link-crawl,etao.com,2026-11-19
 xiancity.cn,link-crawl,www.hsw.cn,2026-11-19
+xiangxizhou.net.cn,link-crawl,chinadaily.com.cn,2026-11-30
 xianzhaiwang.cn,link-crawl,familydoctor.com.cn,2026-11-19
 xiaoduxz.com,ip-neighbor,120.48.6.179,2026-10-27
 xiaohei.com,link-crawl,appchina.com,2026-11-19
@@ -3820,8 +3914,11 @@ yzmg.com,link-crawl,appchina.com,2026-11-19
 yzz.cn,link-crawl,37wan.com,2026-11-19
 z5k.com.cn,link-crawl,zhaopin.com,2026-11-19
 zaoqianglanbao.com,link-crawl,wanghuaxiangsu.com,2026-11-19
+zatech.com,link-crawl,za.group,2026-11-30
+zaticdn.com,link-crawl,za.group,2026-11-30
 zbbank.com.cn,manual,"first extended.txt, curated by hand",2026-03-27
 zbom.com,manual,"first extended.txt, curated by hand",2026-03-27
+zbstatic5.com,link-crawl,zaobao.com.sg,2026-11-30
 zcool.com.cn,link-crawl,meitu.com,2026-11-19
 zdlh.com,link-crawl,39.net,2026-11-19
 zdmimg.com,link-crawl,smzdm.com,2026-11-23
