@@ -86,4 +86,4 @@ Add domains to `sources/manual/seed_{region}.txt` or `sources/manual/extended.tx
 - **Commercial use** (SaaS, API resale, redistribution, paid products, use inside a company beyond research): requires prior written authorization — see [COMMERCIAL_LICENSE.md](./COMMERCIAL_LICENSE.md), or ask at [novaod.com/licensing](https://novaod.com/licensing).
 - `sources/third_party/public_suffix_list.dat` is the [Public Suffix List](https://publicsuffix.org/), under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/); see [sources/third_party/README.md](sources/third_party/README.md).
 
-Part of the [Nova infrastructure toolkit](https://github.com/harryheros).
+Part of the [Nova family](https://github.com/harryheros).

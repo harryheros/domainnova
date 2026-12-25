@@ -1,4 +1,4 @@
-"""README checks: header, badges, links and the toolkit line.
+"""README checks: header, badges, links and the family line.
 
 The README is the project's front page, so its links must work and its
 version badge must never go stale (it follows the latest GitHub release).
@@ -16,8 +16,8 @@ REPO = "domainnova"
 NAME = "DomainNova"
 COMMERCIAL = True  # sold under a commercial license through novaod
 EXTRA_DOCS = ["docs/how-it-works.md"]  # other Markdown files whose links are checked
-TOOLKIT_LINE = (
-    "Part of the [Nova infrastructure toolkit](https://github.com/harryheros)."
+FAMILY_LINE = (
+    "Part of the [Nova family](https://github.com/harryheros)."
 )
 
 
@@ -104,8 +104,8 @@ class TestReadme(unittest.TestCase):
         self.assertIn(f"img.shields.io/badge/version-v{newest}-blue", self.text)
         self.assertNotIn("img.shields.io/github/", self.text)
 
-    def test_ends_with_the_toolkit_line(self):
-        self.assertEqual(self.text.rstrip().splitlines()[-1], TOOLKIT_LINE)
+    def test_ends_with_the_family_line(self):
+        self.assertEqual(self.text.rstrip().splitlines()[-1], FAMILY_LINE)
 
     def test_licensing_link(self):
         if COMMERCIAL:
