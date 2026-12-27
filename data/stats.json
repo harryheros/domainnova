@@ -1,14 +1,14 @@
 {
-  "total_domains": 6634,
-  "dist_domains": 5536,
+  "total_domains": 9211,
+  "dist_domains": 7795,
   "seed_domains": 1308,
-  "extended_domains": 3911,
-  "discovery_domains": 1415,
+  "extended_domains": 4008,
+  "discovery_domains": 3895,
   "score_bands": {
-    "cn_dns": 3222,
-    "cn_tld": 305,
-    "seed_forced": 2009,
-    "non_cn": 1098
+    "cn_dns": 3976,
+    "cn_tld": 419,
+    "seed_forced": 3400,
+    "non_cn": 1416
   },
   "source_counts": {
     "seed_cn": 577,
@@ -18,68 +18,75 @@
     "seed_jp": 155,
     "seed_kr": 162,
     "seed_sg": 73,
-    "extended": 3911,
-    "discovery": 1415
+    "extended": 4008,
+    "discovery": 3895
   },
   "buckets": {
     "cn": {
-      "included": 3588,
+      "included": 4456,
       "gray": 0,
-      "no_signal": 6,
-      "total": 3594
+      "no_signal": 2,
+      "total": 4458
     },
     "hk": {
-      "included": 226,
+      "included": 193,
       "gray": 0,
-      "no_signal": 25,
-      "total": 251
+      "no_signal": 70,
+      "total": 263
     },
     "mo": {
-      "included": 87,
+      "included": 88,
       "gray": 0,
-      "no_signal": 1,
-      "total": 88
+      "no_signal": 6,
+      "total": 94
     },
     "tw": {
-      "included": 266,
+      "included": 310,
       "gray": 0,
-      "no_signal": 125,
-      "total": 391
+      "no_signal": 221,
+      "total": 531
     },
     "jp": {
-      "included": 281,
+      "included": 391,
       "gray": 0,
-      "no_signal": 24,
-      "total": 305
+      "no_signal": 228,
+      "total": 619
     },
     "kr": {
-      "included": 955,
+      "included": 2223,
       "gray": 0,
-      "no_signal": 23,
-      "total": 978
+      "no_signal": 288,
+      "total": 2511
     },
     "sg": {
-      "included": 133,
+      "included": 134,
       "gray": 0,
-      "no_signal": 20,
-      "total": 153
+      "no_signal": 103,
+      "total": 237
     },
-    "unclassified": 874
+    "unclassified": 498
   },
   "resolver": {
-    "own": 6186,
-    "public": 23,
-    "fallback": 4,
-    "unresolved": 421
+    "own": 8655,
+    "public": 67,
+    "fallback": 10,
+    "unresolved": 479
   },
-  "generated_at": "2026-12-21T08:15:56Z",
-  "auto_purged": 444,
-  "auto_promoted": 97,
+  "generated_at": "2026-12-27T02:02:47Z",
+  "auto_purged": 0,
+  "auto_promoted": 0,
   "auto_dead_removed": 0,
   "processing_errors": 0,
-  "sticky_retained": 107,
+  "sticky_retained": 22,
+  "placement_basis": {
+    "seed": 1308,
+    "dns": 6070,
+    "cn_tld": 215,
+    "cn_tld_no_answer": 184,
+    "kept": 18
+  },
   "workers": 20,
-  "discovery_checked": 1415,
+  "discovery_checked": 3895,
   "seeds_needing_review": 0,
   "state_restored": {
     "domains_csv": true,
@@ -91,13 +98,9 @@
       "113.108.239.0/24",
       "180.163.151.0/24",
       "220.181.174.0/24",
-      "52.130.75.0/24",
-      "58.63.233.0/24"
+      "52.130.75.0/24"
     ],
-    "demoted": [
-      "265.com",
-      "googleapis.cn"
-    ]
+    "demoted": []
   },
   "offshore": {
     "demoted": [
@@ -131,23 +134,23 @@
       "KR": 0,
       "SG": 0
     },
-    "checked": 945,
+    "checked": 1641,
     "seeds": {
       "HK": {
         "checked": 126,
-        "local": 55
+        "local": 37
       },
       "MO": {
         "checked": 76,
-        "local": 38
+        "local": 39
       },
       "TW": {
         "checked": 139,
-        "local": 88
+        "local": 87
       },
       "JP": {
         "checked": 155,
-        "local": 37
+        "local": 35
       },
       "KR": {
         "checked": 162,
@@ -155,32 +158,33 @@
       },
       "SG": {
         "checked": 73,
-        "local": 3
+        "local": 2
       }
     },
     "seed_verdicts": {
       "HK": {
-        "not-local": 70,
+        "not-local": 88,
         "unresolved": 1
       },
       "MO": {
-        "not-local": 34,
+        "not-local": 33,
         "follows-asker": 3,
         "unresolved": 1
       },
       "TW": {
-        "not-local": 50,
+        "not-local": 51,
         "unresolved": 1
       },
       "JP": {
-        "not-local": 118
+        "not-local": 119,
+        "unresolved": 1
       },
       "KR": {
         "not-local": 51,
         "unresolved": 1
       },
       "SG": {
-        "not-local": 70
+        "not-local": 71
       }
     },
     "seed_examples": {
@@ -231,7 +235,10 @@
           "ameba.jp",
           "ana.co.jp",
           "asahi.com",
-          "bandainamco.co.jp"
+          "au.com"
+        ],
+        "unresolved": [
+          "nttdocomo.co.jp"
         ]
       },
       "KR": {
@@ -257,9 +264,9 @@
       }
     },
     "verdicts": {
-      "not-local": 165,
-      "unresolved": 39,
-      "cn-view-elsewhere": 10
+      "not-local": 754,
+      "unresolved": 139,
+      "cn-view-elsewhere": 17
     },
     "controls": {
       "checked": 114,

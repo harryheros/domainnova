@@ -1,6 +1,6 @@
 # DomainNova - TW domains
-# Generated: 2026-12-21T08:15:56Z
-# Count: 266
+# Generated: 2026-12-27T02:02:47Z
+# Count: 310
 100.com.tw
 104.com.tw
 1111.com.tw
@@ -20,12 +20,15 @@ addcn.com
 addcn.com.tw
 afasale.tw
 ali-nsa.net
+an-sin.com.tw
+anykinglife.com.tw
 aptg.com.tw
 asus.com
 attnt.org.tw
 auto-online.com.tw
 ba.org.tw
 bcc.com.tw
+bigcamera.com.tw
 biggo.com.tw
 bnext.com.tw
 books.com.tw
@@ -47,19 +50,26 @@ chttl.com.tw
 cki.com.tw
 click108.com.tw
 cmoney.tw
+cmy.tw
 cna.com.tw
 cnyes.com
+conn.tw
+cosmed.com.tw
 cpbl.com.tw
 cpc.com.tw
 ctbcbank.com
+ctv.com.tw
 cwa.gov.tw
 dcard.tw
+ddcar.com.tw
+demall.com.tw
 dgbas.gov.tw
 e-can.com.tw
 e7play.com.tw
 easycard.com.tw
 easytravel.com.tw
 edu.tw
+elta.com.tw
 eltaott.tv
 emic.com.tw
 eprice.com.tw
@@ -71,7 +81,9 @@ exam.gov.tw
 ey.gov.tw
 family.com.tw
 fareastone.com.tw
+fast-line.tw
 feebee.com.tw
+feebee.tw
 fetnet.net
 firstbank.com.tw
 fju.edu.tw
@@ -86,6 +98,7 @@ gamer.com.tw
 ggogo.com
 gigabyte.com
 gov.tw
+greendn.tw
 hccg.gov.tw
 hct.com.tw
 headhunt.com.tw
@@ -96,11 +109,15 @@ hncb.com.tw
 housefun.com.tw
 hsinchu.gov.tw
 hualien.gov.tw
+hyd.com.tw
 ibon.com.tw
 ieatpe.org.tw
+iii.org.tw
 immigration.gov.tw
+isunfar.com.tw
 jobforum.tw
 jobsalary.com.tw
+joietravel.com.tw
 jorsindo.com
 judicial.gov.tw
 kbro.com.tw
@@ -119,6 +136,8 @@ krtc.com.tw
 lbj.tw
 linebank.com.tw
 liontravel.com
+lishanlife.com.tw
+livinglife.com.tw
 ltn.com.tw
 ly.gov.tw
 mail2000.com.tw
@@ -138,6 +157,7 @@ moi.gov.tw
 momo.com.tw
 momoshop.com.tw
 moneydj.com
+moneyedu.org.tw
 moneyweekly.com.tw
 mops.twse.com.tw
 motc.gov.tw
@@ -146,6 +166,7 @@ must.org.tw
 mybank.com.tw
 myfone.com.tw
 mylink.com.tw
+myvehicle.com.tw
 myvideo.net.tw
 nantou.gov.tw
 nccc.com.tw
@@ -174,6 +195,7 @@ phototaiwan.com
 piapp.com.tw
 pixnet.net
 post.gov.tw
+postmall.com.tw
 president.gov.tw
 pthg.gov.tw
 pts.org.tw
@@ -186,6 +208,7 @@ richart.tw
 rocsf.org.tw
 rti.org.tw
 ruten.com.tw
+savesafe.com.tw
 scsb.com.tw
 scupio.com
 setn.com
@@ -193,25 +216,39 @@ shopee.tw
 sinica.edu.tw
 sinopac.com
 sinotrade.com.tw
+sinyi-rema.com.tw
 sinyi.com.tw
+sinyiculture.org.tw
+sinyinews.com.tw
+sinyischool.org.tw
 sipa.gov.tw
 skbank.com.tw
 skl.com.tw
 smeg.org.tw
+sogo.com.tw
 storm.mg
 stsp.gov.tw
+sunnygo.com.tw
 superatm.tw
+sysjust.com.tw
 t-cat.com.tw
 taichung.gov.tw
 tainan.gov.tw
+tainex.com.tw
 taipei.gov.tw
 taipower.com.tw
 taishinbank.com.tw
 taishinyouth.org.tw
+taitra.org.tw
 taitung.gov.tw
 taiwan.net.tw
+taiwan4718.tw
+taiwanbike.tw
+taiwancloud.com.tw
 taiwanlife.com
 taiwanmobile.com
+taiwanstay.net.tw
+taiwantrip.com.tw
 tami.org.tw
 taoyuan-airport.com
 tasker.com.tw
@@ -219,7 +256,9 @@ tavis.tw
 tca.org.tw
 tcb-bank.com.tw
 teema.org.tw
+tfn.net.tw
 thsrc.com.tw
+ticec.com.tw
 tkec.com.tw
 tku.edu.tw
 tm-safety.info
@@ -236,11 +275,14 @@ ttv.com.tw
 ttvshopping.com.tw
 tvbs.com.tw
 twca.com.tw
+twcafine.com.tw
 twdrp.tw
 twgrants.tw
 twia.org.tw
+twidrp.org.tw
 twmsolution.com
 twnic.tw
+twport.com.tw
 twse.com.tw
 twtc.com.tw
 tww.com.tw
@@ -250,10 +292,12 @@ udn.com
 udn.com.tw
 udngroup.com
 udngroup.com.tw
+vivatv.com.tw
 wakool.net
 walkerland.com.tw
 water.gov.tw
 watsons.com.tw
+win.org.tw
 yahoo.com.tw
 yes123.com.tw
 youbike.com.tw

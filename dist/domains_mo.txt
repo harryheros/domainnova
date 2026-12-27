@@ -1,6 +1,6 @@
 # DomainNova - MO domains
-# Generated: 2026-12-21T08:15:56Z
-# Count: 87
+# Generated: 2026-12-27T02:02:47Z
+# Count: 88
 abm.org.mo
 al.gov.mo
 amcm.gov.mo
@@ -54,6 +54,7 @@ macau-airport.com
 macau.com
 macaudaily.com
 macaudailytimes.com.mo
+macaugoodhands.com
 macauhub.com
 macaumemory.mo
 macaupass.com
