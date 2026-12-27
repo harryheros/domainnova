@@ -194,14 +194,23 @@ def validate(path: Path) -> dict:
 # Lightweight YAML writer (no PyYAML dependency)
 # ---------------------------------------------------------------------------
 def _yaml_str(value: str) -> str:
-    """Quote a string if it contains special YAML characters."""
-    if any(ch in value for ch in (':',  '#', "'", '"', '\n', '{')):
-        escaped = value.replace('"', '\\"')
-        return f'"{escaped}"'
-    return value
+    """The value as a double-quoted YAML string.
+
+    Every value is quoted (v3.9.5). Until 3.9.4 only those holding one of a
+    short list of characters were, and the list missed '%': the CT query
+    %.gov.cn in origin_detail made the whole file unreadable. Unquoted text
+    can also change type (no, null, 123).
+
+    A JSON string is a YAML double-quoted scalar, except that JSON leaves
+    some characters YAML does not allow as they are; those are escaped here.
+    """
+    return "".join(ch if ch == " " or ch.isprintable() else f"\\U{ord(ch):08x}"
+                   for ch in json.dumps(value, ensure_ascii=False))
 
 
 def entries_to_yaml(entries: list[DomainMeta]) -> str:
+    if not entries:
+        return "---\n[]\n"  # an empty list, as in the JSON; "---" alone is null
     lines = ["---"]
     for e in entries:
         lines.append(f"- domain:    {_yaml_str(e.domain)}")

@@ -1,3 +1,4 @@
 # DomainNova runtime dependencies
 # Install: pip install -r requirements.txt
 requests>=2.32.3
+PyYAML>=6.0.2  # only check_outputs.py and the tests: reads the finished YAML back

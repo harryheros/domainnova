@@ -14,6 +14,10 @@ on:
         description: "One-off: link crawl reads every known site, not the weekly slice (yes/no)"
         required: false
         default: "no"
+      allow_shrink:
+        description: "Publish even if a region's list lost 20% or more (yes/no)"
+        required: false
+        default: "no"
 
 # Never let two dataset builds race on the same branch (manual + scheduled).
 concurrency:
@@ -130,6 +134,18 @@ jobs:
       - name: Build quality page
         run: python sources/scripts/build_quality_report.py
 
+      # Reads every finished file back as its users do. From 2026-11-19 to
+      # 3.9.4 the weekly YAML could not be parsed, and nothing here noticed.
+      - name: Check the finished files
+        env:
+          ALLOW_SHRINK: ${{ github.event.inputs.allow_shrink }}
+        run: |
+          if [ "$ALLOW_SHRINK" = "yes" ]; then
+            python sources/scripts/check_outputs.py --allow-shrink
+          else
+            python sources/scripts/check_outputs.py
+          fi
+
       - name: Show stats
         run: |
           echo "=== Stats ==="
@@ -221,6 +237,7 @@ jobs:
               '- ipnova CIDR data unavailable or corrupted',
               '- Discovery agent failure',
               '- Unit tests or manual source validation failed',
+              '- The finished files failed their check (a region list that shrank by 20%, files that disagree)',
               '',
               'Please investigate the workflow logs and re-run manually if needed.',
             ].join('\n');

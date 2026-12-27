@@ -10,6 +10,9 @@ The full method behind the weekly build. The [README](../README.md) has the shor
 - **IPNova ranges**: each address is placed by the seven regions' [IPNova](https://github.com/harryheros/ipnova) lists. If one of them cannot be downloaded or looks truncated, the build stops and publishes nothing, rather than a list for that region with its seeds only; the next run tries again.
 - **Resolver counts**: `data/stats.json` → `resolver` counts the domains answered by our own resolver (`own`), a public resolver (`public`) or the last-resort fallback (`fallback`) in the latest build (per domain in a local run's `data/domains.csv`).
 
+- **No answer**: a placed domain that stops answering keeps its last placement for up to 28 days, then loses it. A `.cn` name stays in CN without an answer (the `.cn` fallback) for as long as the name exists: after 6 builds without one, a domain whose name no longer exists is removed from `extended.txt` or `discovery.txt`. How many placements rest on each of these is on the quality page.
+- **The finished files are read back** before they are published: the JSON, CSV and YAML must hold the same rows, every published domain must be in them, and no region's list may have lost 20% or more (a manual run with `allow_shrink=yes` accepts that). Otherwise the build stops and the last good files stay online.
+
 ### On trial: the regional view
 
 Asked as a client in China, many sites in the other regions do not answer from where they are hosted (geographic DNS sends Chinese users elsewhere), so those regions rely mostly on seeds. Each build also asks their seeds and ccTLD names as a client in their own region (a client subnet of the region's main consumer ISP), through public resolvers that pass the subnet on.
@@ -58,7 +61,7 @@ International editions, services built for users outside the regions covered her
 
 ### Promotion
 
-A candidate is published only after passing the same checks as the rest, and moves to `extended.txt` after passing in 4 different weeks, however often the build runs. Promotion pauses when `extended.txt` reaches 5,000 domains.
+A candidate is published only after passing the same checks as the rest, and moves to `extended.txt` after passing in 4 different weeks, however often the build runs; a week without an answer does not count. Promotion pauses when `extended.txt` reaches 5,000 domains.
 
 ### Provenance
 
@@ -68,7 +71,7 @@ Every domain records how it was first found, in the `origin` column of `domains_
 - Totals: `data/metadata_stats.json` → `by_origin`.
 - Domains removed by a later review are logged with the reason in [`sources/manual/removed.csv`](../sources/manual/removed.csv).
 
-Whatever the origin, a domain is published only on this build's own DNS and IP checks.
+Whatever the origin, a domain is published only by the rules above: a DNS and IP match with its region, the `.cn` fallback, or a last placement still kept.
 
 ### Seed review
 

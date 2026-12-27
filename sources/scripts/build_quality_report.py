@@ -28,6 +28,14 @@ ROOT = HERE.parents[1]
 REGIONS = ("cn", "hk", "mo", "tw", "jp", "kr", "sg")
 TIERS = ("seed", "extended", "discovery")
 ORIGINS = ("manual", "ip-neighbor", "link-crawl", "ct-logs")
+KEPT_DAYS = 28  # build_domains.STICKY_MAX_DAYS
+BASIS = (  # stats.json placement_basis, in the page's words
+    ("seed", "Curated by hand (seeds)"),
+    ("dns", "DNS and IP match in this build"),
+    ("cn_tld", "`.cn` name, answering from outside the CN ranges"),
+    ("cn_tld_no_answer", "`.cn` name, no answer in this build"),
+    ("kept", "Last placement kept, no answer in this build"),
+)
 REMOVAL_REASONS = {
     "shared-host": "found on a shared-hosting IP (20+ unrelated sites)",
     "covered-by": "a subdomain of a name already listed",
@@ -106,8 +114,10 @@ def build(root: Path = ROOT) -> str:
         "",
         "## Published domains, by tier",
         "",
-        ("Seeds are curated by hand and placed in their region directly; extended and "
-        "discovery domains are published only on this build's DNS and IP checks."),
+        ("Seeds are curated by hand and placed in their region directly. An extended or "
+        "discovery domain needs a DNS and IP match with its region, or a `.cn` name; one "
+        "that stops answering keeps its last placement for "
+        f"up to {KEPT_DAYS} days."),
         "",
     ]
     rows = []
@@ -117,6 +127,18 @@ def build(root: Path = ROOT) -> str:
     allc = Counter(tier(d) for v in dist.values() for d in v)
     rows.append(["**All**", f"**{_n(total)}**"] + [f"**{_n(allc[t])}**" for t in TIERS])
     L += _table(["Region", "Published", "Seed", "Extended", "Discovery"], rows)
+    no_tier = [d for v in dist.values() for d in v if tier(d) not in TIERS]
+    if no_tier:  # check_outputs.py stops a build like this
+        shown = ", ".join(f"`{d}`" for d in no_tier[:10]) + (", …" if len(no_tier) > 10 else "")
+        L += ["", f"Published but in no tier, having no row in `data/domains_metadata.*`: "
+              f"{_n(len(no_tier))} ({shown})."]
+
+    basis = stats.get("placement_basis", {})
+    if basis:
+        btotal = sum(basis.values())
+        L += ["", "## What each placement rests on", ""]
+        L += _table(["Basis", "Published", "Share"],
+                    [[label, _n(basis.get(k, 0)), _pct(basis.get(k, 0), btotal)] for k, label in BASIS])
 
     L += ["", "## How the published domains were found", "",
           ("`manual`: curated by hand. The others are the discovery agent that first "
@@ -221,7 +243,8 @@ def build(root: Path = ROOT) -> str:
         ["Promoted from discovery to extended", _n(stats.get("auto_promoted", 0))],
         ["Discovery domains removed after failing", _n(stats.get("auto_purged", 0))],
         ["Dead domains removed", _n(stats.get("auto_dead_removed", 0))],
-        ["Kept at their last placement (no answer this build)", _n(stats.get("sticky_retained", 0))],
+        ["Kept at their last placement, seeds included (no answer this build)",
+         _n(stats.get("sticky_retained", 0))],
         ["Seeds listed for manual review", _n(stats.get("seeds_needing_review", 0))],
     ])
 

@@ -11,9 +11,9 @@ A domain enters the dataset in one of three ways:
 
 The first nomination of every extended.txt domain is kept in
 sources/manual/provenance.csv (domain, origin, origin_detail, nominated).
-Whatever nominated a domain, it is published only on the strength of the
-build's own DNS and IP checks; the origin says how it was found, not why
-it is listed.
+Whatever nominated a domain, it is published only by the build's own rules
+(docs/how-it-works.md); the origin says how it was found, not why it is
+listed.
 """
 from __future__ import annotations
 

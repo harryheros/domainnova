@@ -4,6 +4,34 @@ Releases, newest first. The weekly data updates are the
 `chore: auto-update` commits; current statistics are in
 [data/stats.json](./data/stats.json).
 
+## 3.9.5 (2026-12-26)
+
+- **`domains_metadata.yaml` can be read again.** Since 2026-11-19, when it
+  gained `origin_detail`, a CT query such as `%.gov.cn` was written without
+  quotes, and a YAML reader stopped there: the whole file was unusable. Every
+  value is now quoted. The JSON and CSV were not affected, and hold the same
+  rows.
+- **The finished files are read back before they are published**
+  (`check_outputs.py`). The JSON, CSV and YAML must hold the same rows, every
+  published domain must be in them, `stats.json` must count what the lists
+  hold, and no region's list may have lost 20% or more since the last commit
+  (a manual run with `allow_shrink` set to `yes` accepts that). Otherwise the
+  build stops and the last good files stay online.
+- **A `.cn` name that no longer exists is removed.** `.cn` names are listed
+  in CN without a DNS match, and one that never answered was kept each week
+  as if it had been placed. That reset the count towards removal, so it was
+  never removed, and as a candidate it was promoted after four weeks. Only a
+  placement that once had an answer is now kept, and a week without one
+  counts neither for nor against a candidate. The next builds may remove some
+  `.cn` names; one that exists but does not answer us stays listed.
+- **A domain removed by a build is not published by it**, whatever the reason
+  for its removal.
+- **The quality page says what the placements rest on**: how many on a DNS
+  match in this build, on the `.cn` name alone, or on a last placement kept
+  for up to 28 days. It said every extended and discovery domain had been
+  checked in that build.
+- Tests: `sources/scripts/test_v395_reliability.py`.
+
 ## 3.9.4 (2026-12-02)
 
 - **International editions are not published in any region.** Some

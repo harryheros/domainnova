@@ -1933,10 +1933,14 @@ def process_domain(
     # sticky protection expires and the domain is dropped from dist on next
     # failed run. This prevents permanently unverifiable domains from
     # accumulating in the dist indefinitely.
+    # Only a placement that once had an answer is kept (v3.9.5: prev.dns_total).
+    # A .cn name scores 60 without any answer, so its row looked like a
+    # placement to keep; kept rows reset the dead-domain streak, and a .cn
+    # name that no longer exists was never removed.
     sticky_flag = 0
     if previous and not ips:
         prev = previous.get(domain)
-        if prev and prev.score >= INCLUDE_THRESHOLD:
+        if prev and prev.score >= INCLUDE_THRESHOLD and prev.dns_total:
             # Check sticky age — do not carry forward indefinitely
             try:
                 import datetime as _dt
@@ -2115,9 +2119,16 @@ def manage_discovery_lifecycle(
 
         if counted_week.get(domain) == week:
             continue  # already counted this week
+        published = row.bucket in REGION_ORDER and row.score >= INCLUDE_THRESHOLD
+        if published and (row.sticky or row.dns_total == 0):
+            # Published on its last placement or on .cn alone: without an
+            # answer the week is no evidence either way, so the counters stay
+            # (v3.9.5; it counted as a pass, and a .cn name that never
+            # answered was promoted after four weeks).
+            continue
         counted_week[domain] = week
 
-        if row.bucket in REGION_ORDER and row.score >= INCLUDE_THRESHOLD:
+        if published:
             # Passed regional check
             hit_counts[domain]  = hit_counts.get(domain, 0) + 1
             fail_counts.pop(domain, None)
@@ -2460,6 +2471,41 @@ def detect_dead_domains(
     stats["empty_counts"] = empty_counts
     save_discovery_stats(repo_root, stats)
     return confirmed_dead
+
+
+def drop_unlisted(repo_root: Path, rows: List[DomainRecord]) -> List[str]:
+    """Unpublish rows whose domain left the source files during this build
+    (purged, evicted or dead), so that every published domain has a row in
+    domains_metadata.*, which is built from those files afterwards."""
+    manual = repo_root / "sources" / "manual"
+    names = [name for name, _ in SEED_HEALTH_FILES] + ["extended.txt", "discovery.txt"]
+    listed = {d for name in names for d in load_file_domains(manual / name)}
+    dropped = []
+    for r in rows:
+        if r.domain not in listed:
+            if r.bucket in REGION_ORDER and r.score >= INCLUDE_THRESHOLD:
+                dropped.append(r.domain)
+            r.score = 0
+            r.bucket = ""
+    return sorted(dropped)
+
+
+def placement_basis(rows: List[DomainRecord]) -> Dict[str, int]:
+    """What the placement of each published domain rests on, for data/QUALITY.md."""
+    basis = {"seed": 0, "dns": 0, "cn_tld": 0, "cn_tld_no_answer": 0, "kept": 0}
+    for r in rows:
+        if r.bucket not in REGION_ORDER or r.score < INCLUDE_THRESHOLD:
+            continue
+        if r.source.startswith("seed_"):
+            key = "seed"
+        elif r.sticky:
+            key = "kept"
+        elif getattr(r, f"dns_{r.bucket.lower()}"):
+            key = "dns"
+        else:
+            key = "cn_tld" if r.dns_total else "cn_tld_no_answer"
+        basis[key] += 1
+    return basis
 
 
 # ---------------------------------------------------------------------------
@@ -2872,6 +2918,10 @@ def build(repo_root: Path) -> None:
     dead = detect_dead_domains(repo_root, rows, session)
     if dead:
         log(f"[+] Removed {len(dead)} dead domains (NS confirmed non-existent)")
+    unlisted = drop_unlisted(repo_root, rows)
+    if unlisted:
+        log(f"[+] {len(unlisted)} domains removed in this build are not published by it: "
+            f"{', '.join(unlisted[:20])}")
 
     local_view = run_local_view(repo_root, rows, region_cidrs_extra, region_lookup)
 
@@ -2884,6 +2934,7 @@ def build(repo_root: Path) -> None:
         "auto_dead_removed":  len(dead),
         "processing_errors":  errors,
         "sticky_retained":    sticky_count,
+        "placement_basis":    placement_basis(rows),
         "workers":            MAX_WORKERS,
         "discovery_checked":  sum(1 for r in rows if r.source == "discovery"),
         "seeds_needing_review": len(seed_review),

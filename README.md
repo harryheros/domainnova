@@ -2,7 +2,7 @@
 
 > Dataset of domains hosted on Asia-Pacific infrastructure, discovered, verified and retired every week.
 
-[![Version](https://img.shields.io/badge/version-v3.9.4-blue.svg)](https://github.com/harryheros/domainnova/releases)
+[![Version](https://img.shields.io/badge/version-v3.9.5-blue.svg)](https://github.com/harryheros/domainnova/releases)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](#license)
 [![Weekly build](https://github.com/harryheros/domainnova/actions/workflows/update.yml/badge.svg)](https://github.com/harryheros/domainnova/actions/workflows/update.yml)
 [![Data quality](https://img.shields.io/badge/data-quality%20report-brightgreen)](data/QUALITY.md)
@@ -51,7 +51,7 @@ Each domain is scored separately for every region; 60 points or more publishes i
 | `cn_tld` | +10 | `.cn`, together with `dns_cn` |
 | `.cn` fallback | 60 | `.cn` without a DNS match |
 
-The ccTLDs are `.hk` `.mo` `.tw` `.jp` `.kr` `.sg`. Only `.cn` has a fallback: ICP filing is a strong signal, and no other region has a mandatory filing system.
+The ccTLDs are `.hk` `.mo` `.tw` `.jp` `.kr` `.sg`. Only `.cn` has a fallback: ICP filing is a strong signal, and no other region has a mandatory filing system. A domain that stops answering keeps its last placement for up to 28 days.
 
 A domain under 60 stays in the build's working file `data/domains.csv` (every domain with all signals, score, region, provider and CDN flag), which a local run writes and the repository does not publish.
 
@@ -70,7 +70,7 @@ Every Monday the build resolves every domain, matches its addresses to IPNova's 
 
 ## Run it yourself
 
-- **Build**: `python sources/scripts/build_domains.py`, then `build_metadata.py --all`; check the hand-curated files with `validate_manual_sources.py`.
+- **Build**: `python sources/scripts/build_domains.py`, then `build_metadata.py --all` and `build_quality_report.py`; check the hand-curated files with `validate_manual_sources.py` and the finished ones with `check_outputs.py`.
 - **Tests**: `cd sources/scripts && python -m unittest discover -p "test_*.py"`.
 - **Our resolver**: with the repository secret `DOMAINNOVA_DOH_URL` set to a [DNSNova](https://github.com/harryheros/dnsnova) server's `ecs.client_path`, the build resolves through it; without it (a fork, a local run) the public resolvers are asked directly. `DOMAINNOVA_PUBLIC_DOH=off` turns the public resolvers off: a domain then keeps its last placement until our resolver answers again, and the regional view is skipped.
 - **Compare resolvers**: before turning public resolvers off, `python sources/scripts/compare_resolvers.py` resolves every published domain through ours and Google with the same client subnet, and reports in `data/resolver_compare.json` how often they place it in the same region and which domains differ.
