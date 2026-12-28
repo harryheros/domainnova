@@ -1,5 +1,5 @@
 # DomainNova - MO domains
-# Generated: 2026-12-27T02:02:47Z
+# Generated: 2026-12-28T09:12:39Z
 # Count: 88
 abm.org.mo
 al.gov.mo

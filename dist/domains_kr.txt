@@ -1,6 +1,6 @@
 # DomainNova - KR domains
-# Generated: 2026-12-27T02:02:47Z
-# Count: 2223
+# Generated: 2026-12-28T09:12:39Z
+# Count: 2222
 0404.go.kr
 100ssd.co.kr
 1029itaewondisaster.go.kr
@@ -2105,7 +2105,6 @@ website.co.kr
 webtoons.com
 webwatch.or.kr
 wee.go.kr
-weihai.tv
 welfare.seoul.kr
 well-dying.kr
 wemakeprice.com

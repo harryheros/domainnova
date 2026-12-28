@@ -1,6 +1,6 @@
 # DomainNova - JP domains
-# Generated: 2026-12-27T02:02:47Z
-# Count: 391
+# Generated: 2026-12-28T09:12:39Z
+# Count: 392
 2023rokpisummit.kr
 2026wbc.jp
 432860.jp
@@ -222,6 +222,7 @@ nintendo.jp
 nippon-kigyo.jp
 nippon-maru.or.jp
 nipponexpress.com
+nissen-hd.co.jp
 nissen.co.jp
 nitori-net.jp
 nittai-since1957.co.jp

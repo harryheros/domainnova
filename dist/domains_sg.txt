@@ -1,6 +1,6 @@
 # DomainNova - SG domains
-# Generated: 2026-12-27T02:02:47Z
-# Count: 134
+# Generated: 2026-12-28T09:12:39Z
+# Count: 132
 168abc.com
 8world.com
 99.co
@@ -22,7 +22,6 @@ csa.gov.sg
 ctsho.com
 dbs.com.sg
 douxie.com
-dps.org.hk
 edb.gov.sg
 fairprice.com.sg
 foodpanda.sg
@@ -92,7 +91,6 @@ sandsresortsmacao.com
 sandsrewards.com
 sbstransit.com.sg
 scdf.gov.sg
-sensemartgo.com
 sentosa.com.sg
 sgix.sg
 sgnic.sg
@@ -112,6 +110,7 @@ spgroup.com.sg
 sphdigital.com.sg
 starhub.com
 starteamec.com
+stnn.cc
 straitstimes.com
 streetdirectory.com
 sutd.edu.sg
@@ -125,7 +124,6 @@ tibettour.com
 tineco.com.sg
 todayonline.com
 trip.com
-ugc.edu.hk
 uob.com.sg
 ura.gov.sg
 visitsingapore.com
